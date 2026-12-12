@@ -1,0 +1,9 @@
+pfc: wall 286 s, warnings: none
+   vbus_pre = 400.090501869
+   pload_pre = 250.000057967
+   vbus_off = 399.62210548
+   vbus_10 = 363.141902199
+   vbus_20 = 322.569064139
+   vbus_30 = 276.097958127
+   vbus_40 = 220.010714374
+   pload_post = 249.999999967

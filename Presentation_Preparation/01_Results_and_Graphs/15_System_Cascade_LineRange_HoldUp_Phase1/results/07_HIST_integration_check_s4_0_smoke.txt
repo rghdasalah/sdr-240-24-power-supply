@@ -1,0 +1,54 @@
+S4 integration check for s4_0_smoke: every edit of a frozen-stage line (all others verbatim)
+[S2 removed] Bload BUS PGND I=Iload(time,V(BUS,PGND))
+[S2 directive replaced by S4's own] .param Vpk=Vrms*sqrt(2)
+[S2 test-source switch-off factor added] .func Vline(t) Vpk*sin(2*pi*fline*t)*limit((t-ton)/1e-6,0,1)*(t<toff)
+[S2 directive replaced by S4's own] .func Iload(t,v) Pload*(1+(kstep-1)*(t>tstep))*limit((t-tload)/1e-3,0,1)/max(v,Vmin)
+[S2 directive replaced by S4's own] .options plotwinsize=0
+[S2 directive replaced by S4's own] .options solver=alt
+[S2 directive replaced by S4's own] .param case=2
+[S2 directive replaced by S4's own] .param Vrms=table(case,1,230,2,230,3,115,4,115) fline=table(case,1,50,2,50,3,60,4,60) Ploa
+[S2 directive replaced by S4's own] .param VA0=table(case,1,2.91,2,3.51,3,4.37,4,5.58)
+[S2 directive replaced by S4's own] .param T0=table(case,1,56,2,85,3,85,4,126)
+[S2 directive replaced by S4's own] .param Rline=0.05 Lline=20e-6 ton=0 tload=0 Vmin=200 tcc=0 kstep=table(case,1,2,2,0.5,3,2,
+[S2 directive replaced by S4's own] .param N=12 tstop=N/fline tm1=(N-4)/fline tm0=(N-8)/fline
+[S2 directive replaced by S4's own] .ic V(BUS)=400 V(PGND)=0 V(VRECT)=0 V(RTN)=0 V(VAOUT)={VA0} V(VAZ)={VA0} V(VSNS)=7.5 V(VDI
+[S2 directive replaced by S4's own] .tran 0 {tstop} {tstep-2/fline} 0.2u
+[S2 directive replaced by S4's own] .save V(L) I(Lsrc) V(BUS) V(PGND) I(Bload) V(VAOUT) V(CAOUT) V(VRECT) V(RTN) I(D1) I(D2) I
+[S2 directive replaced by S4's own] .meas TRAN Vbus_pre AVG V(BUS,PGND) FROM {tstep-2/fline} TO {tstep}
+[S2 directive replaced by S4's own] .meas TRAN Vbus_max MAX V(BUS,PGND) FROM {tstep} TO {tstop}
+[S2 directive replaced by S4's own] .meas TRAN Vbus_min MIN V(BUS,PGND) FROM {tstep} TO {tstop}
+[S2 directive replaced by S4's own] .meas TRAN Vbus_end AVG V(BUS,PGND) FROM {tstop-2/fline} TO {tstop}
+[S2 directive replaced by S4's own] .meas TRAN VA_pre AVG V(VAOUT,PGND) FROM {tstep-2/fline} TO {tstep}
+[S2 directive replaced by S4's own] .meas TRAN VA_end AVG V(VAOUT,PGND) FROM {tstop-2/fline} TO {tstop}
+[S2 directive replaced by S4's own] .meas TRAN Iin_pk MAX abs(I(Lsrc)) FROM {tstep} TO {tstop}
+[S2 directive replaced by S4's own] .meas TRAN IL_max MAX I(Lboost) FROM {tstep} TO {tstop}
+[S2 directive replaced by S4's own] .meas TRAN Ibyp_max MAX I(Dbyp) FROM {tstep} TO {tstop}
+[S2 directive replaced by S4's own] .meas TRAN Vds_max MAX V(PFC_SW,PGND) FROM {tstep} TO {tstop}
+[S2 directive replaced by S4's own] .save V(VDIV) V(VSNS) V(OVPS) I(Rovt)
+[S3 removed (bus = PFC)] VBUS BUS 0 SINE(400 9.55 100) Rser=10m
+[S3 renamed/remapped] M§Q1 BUS GH SW SW IPB65R420CFD  ->  M§QH BUS GH SW SW IPB65R420CFD
+[S3 renamed/remapped] M§Q2 SW GL 0 0 IPB65R420CFD  ->  M§Q2 SW GL PGND PGND IPB65R420CFD
+[S3 renamed/remapped] BGL GLB 0 V=if(V(BST)<0.5 & V(SD,SGND)<0.5 & (V(PHI)-floor(V(PHI)))>0.5+Td*V(FSW)*1e3, 12, 0) tripdv=1 tripdt=5n  ->  BGL GLB PGND V=if(V(BST)<0.5 & V(SD,SGND)<0.5 & (V(PHI)-floor(V(PHI)))>0.5+Td*V(FSW)*1e3, 12, 0) tripdv=1 tripdt=5n
+[S3 renamed/remapped] Lp P 0 320µ Rser=0.15  ->  Lp P PGND 320µ Rser=0.15
+[S3 renamed/remapped] D1 S1 OUT1 RB238NS100  ->  DR1 S1 OUT1 RB238NS100
+[S3 renamed/remapped] D2 S2 OUT1 RB238NS100  ->  DR2 S2 OUT1 RB238NS100
+[S3 renamed/remapped] Cf OUT SGND 470µ Rser=30m  ->  Cfo OUT SGND 470µ Rser=30m
+[S3 duplicate/directive dropped] .model D D
+[S3 duplicate/directive dropped] .lib C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.dio
+[S3 duplicate/directive dropped] .model NMOS NMOS
+[S3 duplicate/directive dropped] .model PMOS PMOS
+[S3 duplicate/directive dropped] .lib C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.mos
+[S3 renamed/remapped] K1 Lp Ls1 Ls2 0.999  ->  KT Lp Ls1 Ls2 0.999
+[S3 param renamed (unused)] .param Vb=400 RL=2.4 Td=2.5e-07 tr=2e-08 T=1/fsw ton_llc=T/2-Td-tr
+[S3 renamed/remapped] Rz K ZZ 120k  ->  Rzl K ZZ 120k
+[S3 renamed/remapped] Cz ZZ REF 3.3n  ->  Czl ZZ REF 3.3n
+[S3 renamed/remapped] Cp K REF 22p  ->  Cpl K REF 22p
+[S3 renamed/remapped] Css FBT SS 0.33u  ->  Cssl FBT SSL 0.33u
+[S3 renamed/remapped] Dss SS REF 1N4148  ->  Dss SSL REF 1N4148
+[S3 renamed/remapped] Rss SS SGND 1Meg  ->  Rss SSL SGND 1Meg
+[S3 duplicate/directive dropped] .options solver=alt
+[S3 duplicate/directive dropped] .save V(OUT) V(OUT1) V(SGND) V(RTNS) V(K) V(REF) V(SS) V(FSW) V(BST) V(OCH) V(PSS) V(SD) V
+[S3 renamed/remapped] Scsr SS SGND SD SGND SWCS  ->  Scsr SSL SGND SD SGND SWCS
+[S3 duplicate/directive dropped] .options plotwinsize=0
+[S3 duplicate/directive dropped] .tran 0 {TST} 0 40n
+Element names checked for duplicates: 130 names, none duplicated.

@@ -1,0 +1,27 @@
+== S3b_LLC_feedback_frozen
+   source  : C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\S3b\S3b_adopted_reference.net
+   schematic: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\Schematics\S3b_LLC_feedback_frozen.asc
+   LTspice netlist: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\Schematics\S3b_LLC_feedback_frozen.net
+   elements: source 50, schematic 50; missing []; extra []; differing 0
+   directives: source 33, schematic 33; identical and in the same order: True
+   auto-generated model/lib lines identical: True
+   instance renames by the LTspice netlister (name only; no directive or source refers to them): ['X§X2', 'X§X1']
+   RESULT: IDENTICAL (electrically unchanged)
+== S3c_LLC_protection_frozen
+   source  : C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\S3c\c0_reg.net
+   schematic: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\Schematics\S3c_LLC_protection_frozen.asc
+   LTspice netlist: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\Schematics\S3c_LLC_protection_frozen.net
+   elements: source 82, schematic 82; missing []; extra []; differing 0
+   directives: source 39, schematic 39; identical and in the same order: True
+   auto-generated model/lib lines identical: True
+   instance renames by the LTspice netlister (name only; no directive or source refers to them): ['X§X2', 'X§X1', 'X§XP']
+   RESULT: IDENTICAL (electrically unchanged)
+== S4_one_way_cascade_r230
+   source  : C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S4_System\s4c_r230.net
+   schematic: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\Schematics\S4_one_way_cascade_r230.asc
+   LTspice netlist: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\Schematics\S4_one_way_cascade_r230.net
+   elements: source 82, schematic 82; missing []; extra []; differing 0
+   directives: source 43, schematic 43; identical and in the same order: True
+   auto-generated model/lib lines identical: True
+   instance renames by the LTspice netlister (name only; no directive or source refers to them): ['X§X2', 'X§X1', 'X§XP']
+   RESULT: IDENTICAL (electrically unchanged)

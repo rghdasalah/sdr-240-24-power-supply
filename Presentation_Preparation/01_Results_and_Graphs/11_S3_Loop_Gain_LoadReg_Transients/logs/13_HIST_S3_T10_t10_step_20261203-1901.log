@@ -1,0 +1,45 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\S3b\t10_step.net
+Start Time: Thu Dec  3 18:58:55 2026
+Options:solver=alt plotwinsize=0
+solver = Alternate
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 162.751 seconds.
+Total iterations: 9098916
+
+Files loaded:
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\S3b\t10_step.net
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\Users\pc\AppData\Local\LTspice\lib\sub\LT1431.sub
+C:\Users\pc\AppData\Local\LTspice\lib\sub\PC817.sub
+
+v_pre: AVG(V(OUT)-V(SGND))=24.0078631588 FROM 0.01 TO 0.02
+v_dip: MIN(V(OUT)-V(SGND))=23.8420734422 FROM 0.02 TO 0.035
+v_hi: AVG(V(OUT)-V(SGND))=24.0040995595 FROM 0.03 TO 0.035
+v_ovs: MAX(V(OUT)-V(SGND))=24.1638641462 FROM 0.035 TO 0.05
+v_post: AVG(V(OUT)-V(SGND))=24.0013031872 FROM 0.045 TO 0.05
+vo: AVG(V(OUT)-V(SGND))=24.0078781101 FROM 0.04 TO 0.05
+vo_prev: AVG(V(OUT)-V(SGND))=24.00459924 FROM 0.03 TO 0.04
+vo1: AVG(V(OUT1)-V(SGND))=24.0178716224 FROM 0.04 TO 0.05
+vo_pp: PP(V(OUT)-V(SGND))=0.0558185793957 FROM 0.04 TO 0.05
+vo_max: MAX(V(OUT)-V(SGND))=24.0356369155 FROM 0.04 TO 0.05
+vo_min: MIN(V(OUT)-V(SGND))=23.9798183361 FROM 0.04 TO 0.05
+io: AVG((V(OUT)-V(RTNS))/RL)=4.99851719819 FROM 0.04 TO 0.05
+fsw: AVG(V(FSW))=102.828391993 FROM 0.04 TO 0.05
+fsw_min: MIN(V(FSW))=93.6812057495 FROM 0.04 TO 0.05
+fsw_max: MAX(V(FSW))=111.428901672 FROM 0.04 TO 0.05
+bst_max: MAX(V(BST))=0 FROM 0.04 TO 0.05
+bst_avg: AVG(V(BST))=0 FROM 0.04 TO 0.05
+ik: AVG(I(Rled))=0.00140509628754 FROM 0.04 TO 0.05
+vk: AVG(V(K)-V(SGND))=7.2158070197 FROM 0.04 TO 0.05
+vk_min: MIN(V(K)-V(SGND))=7.03307150175 FROM 0.04 TO 0.05
+vk_max: MAX(V(K)-V(SGND))=7.42626428803 FROM 0.04 TO 0.05
+ibus: AVG(I(VBUS))=-0.309996005115 FROM 0.04 TO 0.05
+pbus: AVG(-V(BUS)*I(VBUS))=123.94018456 FROM 0.04 TO 0.05
+ilr_pk: MAX(abs(I(Lr)))=3.64561986923 FROM 0 TO 0.05
+idss_max: MAX(I(Dss))=4.43950739282e-06 FROM 0.04 TO 0.05

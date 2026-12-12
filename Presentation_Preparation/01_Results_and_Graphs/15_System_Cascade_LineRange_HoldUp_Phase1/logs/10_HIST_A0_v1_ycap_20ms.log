@@ -1,0 +1,112 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S4_System\A0_v1_ycap_20ms.net
+Start Time: Mon Dec  7 18:50:31 2026
+Options:plotwinsize=0 solver=alt
+solver = Alternate
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+WARNING: Node hol is floating and connected to current source xp:BHO.  It's .op solution is defined solely by a .ic statement.
+WARNING: Node hcc is floating and connected to current source xp:BHC.  It's .op solution is defined solely by a .ic statement.
+WARNING: Node tol is floating and connected to current source xp:BTO.  It's .op solution is defined solely by a .ic statement.
+WARNING: Node tcc is floating and connected to current source xp:BTC.  It's .op solution is defined solely by a .ic statement.
+WARNING: Node trs is floating and connected to current source xp:BTR.  It's .op solution is defined solely by a .ic statement.
+
+Direct Newton iteration succeeded in finding operating point.
+Warning: Simulation tolerance relaxed to achieve convergence from 9.4819037589779515e-03 to 9.4819037589779619e-03 seconds.
+Total elapsed time: 310.600 seconds.
+Total iterations: 5585467
+
+Files loaded:
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S4_System\A0_v1_ycap_20ms.net
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\Models\SDR240_models.lib
+C:\Users\pc\AppData\Local\LTspice\lib\sub\LT1248.sub
+C:\Users\pc\AppData\Local\LTspice\lib\sub\LT1431.sub
+C:\Users\pc\AppData\Local\LTspice\lib\sub\PC817.sub
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\S3c\S3c_prot.sub
+
+Fourier components of I(Lsrc)
+N-Period=1
+DC component:-0.0188684
+
+Harmonic	Frequency	 Fourier 	Normalized	 Phase  	Normalized
+ Number 	  [Hz]   	Component	 Component	[degree]	Phase [deg]
+    1   	 5.000e+01	 1.561e+00	 1.000e+00	   85.28°	    0.00°
+    2   	 1.000e+02	 3.865e-02	 2.475e-02	 -143.37°	 -228.65°
+    3   	 1.500e+02	 1.028e-01	 6.583e-02	 -134.79°	 -220.07°
+    4   	 2.000e+02	 3.683e-02	 2.359e-02	 -103.01°	 -188.29°
+    5   	 2.500e+02	 5.433e-02	 3.480e-02	 -119.48°	 -204.76°
+    6   	 3.000e+02	 3.316e-02	 2.124e-02	  -64.51°	 -149.79°
+    7   	 3.500e+02	 3.301e-02	 2.114e-02	  -81.33°	 -166.61°
+    8   	 4.000e+02	 2.836e-02	 1.817e-02	  -26.16°	 -111.43°
+    9   	 4.500e+02	 2.425e-02	 1.553e-02	  -39.63°	 -124.90°
+   10   	 5.000e+02	 2.267e-02	 1.452e-02	   12.21°	  -73.07°
+   11   	 5.500e+02	 1.662e-02	 1.065e-02	  -13.74°	  -99.01°
+   12   	 6.000e+02	 1.676e-02	 1.073e-02	   50.06°	  -35.21°
+   13   	 6.500e+02	 6.579e-03	 4.214e-03	  -10.38°	  -95.66°
+   14   	 7.000e+02	 1.109e-02	 7.100e-03	   88.80°	    3.52°
+   15   	 7.500e+02	 4.135e-03	 2.648e-03	 -104.48°	 -189.75°
+   16   	 8.000e+02	 5.896e-03	 3.776e-03	  130.22°	   44.95°
+   17   	 8.500e+02	 7.139e-03	 4.572e-03	 -112.39°	 -197.66°
+   18   	 9.000e+02	 1.925e-03	 1.233e-03	 -176.65°	 -261.92°
+   19   	 9.500e+02	 5.747e-03	 3.681e-03	  -97.95°	 -183.23°
+   20   	 1.000e+03	 1.135e-03	 7.269e-04	  -27.84°	 -113.12°
+   21   	 1.050e+03	 2.068e-03	 1.324e-03	  -86.89°	 -172.17°
+   22   	 1.100e+03	 2.217e-03	 1.420e-03	   30.49°	  -54.79°
+   23   	 1.150e+03	 1.511e-03	 9.675e-04	  159.00°	   73.72°
+   24   	 1.200e+03	 2.196e-03	 1.407e-03	   72.82°	  -12.46°
+   25   	 1.250e+03	 3.826e-03	 2.450e-03	  173.62°	   88.34°
+   26   	 1.300e+03	 1.273e-03	 8.151e-04	  111.01°	   25.73°
+   27   	 1.350e+03	 4.848e-03	 3.105e-03	 -159.27°	 -244.55°
+   28   	 1.400e+03	 4.671e-04	 2.992e-04	  -67.20°	 -152.48°
+   29   	 1.450e+03	 4.510e-03	 2.889e-03	 -130.37°	 -215.64°
+   30   	 1.500e+03	 2.085e-03	 1.335e-03	    3.39°	  -81.88°
+   31   	 1.550e+03	 2.839e-03	 1.818e-03	  -96.68°	 -181.96°
+   32   	 1.600e+03	 3.120e-03	 1.998e-03	   41.75°	  -43.53°
+   33   	 1.650e+03	 5.323e-04	 3.409e-04	  -52.34°	 -137.62°
+   34   	 1.700e+03	 3.643e-03	 2.333e-03	   77.30°	   -7.97°
+   35   	 1.750e+03	 1.173e-03	 7.514e-04	  143.48°	   58.20°
+   36   	 1.800e+03	 3.320e-03	 2.127e-03	  116.57°	   31.29°
+   37   	 1.850e+03	 1.998e-03	 1.280e-03	 -178.02°	 -263.30°
+   38   	 1.900e+03	 2.622e-03	 1.679e-03	  152.67°	   67.39°
+   39   	 1.950e+03	 1.669e-03	 1.069e-03	 -136.35°	 -221.63°
+   40   	 2.000e+03	 1.714e-03	 1.098e-03	 -158.16°	 -243.44°
+Partial Harmonic Distortion: 9.384503%
+Total Harmonic Distortion:   9.446025%
+
+pin: AVG(V(L)*I(Lsrc))=254.889875122 FROM 0.01 TO 0.02
+vin_rms: RMS(V(L))=229.94531259 FROM 0.01 TO 0.02
+iin_rms: RMS(I(Lsrc))=1.11613415741 FROM 0.01 TO 0.02
+pf: Pin/(Vin_rms*Iin_rms)=0.993142630645
+iin_pk: MAX(abs(I(Lsrc)))=1.6268504858 FROM 0.01 TO 0.02
+vbus_avg: AVG(V(BUS,PGND))=399.594714786 FROM 0.01 TO 0.02
+vbus_avg0: AVG(V(BUS,PGND))=399.770908842 FROM 0 TO 0.01
+vbus_max: MAX(V(BUS,PGND))=406.25819397 FROM 0.01 TO 0.02
+vbus_min: MIN(V(BUS,PGND))=387.335655212 FROM 0.01 TO 0.02
+vbus_t1: V(BUS,PGND)=399.074027192 at 0.01
+vbus_t2: V(BUS,PGND)=398.558231354 at 0.02
+vo: AVG(V(OUT)-V(SGND))=23.997858047 FROM 0.01 TO 0.02
+vo_avg0: AVG(V(OUT)-V(SGND))=23.9971477377 FROM 0 TO 0.01
+vo_pp: PP(V(OUT)-V(SGND))=0.0248646736145 FROM 0.01 TO 0.02
+vo_max: MAX(V(OUT)-V(SGND))=24.0109558105 FROM 0.01 TO 0.02
+vo_min: MIN(V(OUT)-V(SGND))=23.9860911369 FROM 0.01 TO 0.02
+vo1_t1: V(OUT1)-V(SGND)=24.0209335837 at 0.01
+vo1_t2: V(OUT1)-V(SGND)=24.0062866211 at 0.02
+io: AVG(V(OUT,RTNS)/RL)=9.98662424127 FROM 0.01 TO 0.02
+po: AVG(V(OUT,RTNS)*V(OUT,RTNS)/RL)=239.35841825 FROM 0.01 TO 0.02
+pbus: AVG(V(BUS,PGND)*Id(QH))=248.970373529 FROM 0.01 TO 0.02
+fsw: AVG(V(FSW))=100.724932333 FROM 0.01 TO 0.02
+fsw_min: MIN(V(FSW))=91.2484283447 FROM 0.01 TO 0.02
+fsw_max: MAX(V(FSW))=109.745048523 FROM 0.01 TO 0.02
+bst_avg: AVG(V(BST))=0 FROM 0.01 TO 0.02
+sd_max: MAX(V(SD,SGND))=0 FROM 0.01 TO 0.02
+och_max: MAX(V(OCH))=0 FROM 0.01 TO 0.02
+dok_min: MIN(V(DOK,SGND))=0.999984741211 FROM 0.01 TO 0.02
+va_avg: AVG(V(VAOUT,PGND))=3.51303877471 FROM 0.01 TO 0.02
+p_bias: AVG(-V(VCC,PGND)*I(Vcc))=0.163578349196 FROM 0.01 TO 0.02
+eta: Po/Pin=0.9390660109
+pgmin: MIN(V(PGND))=-323.176025391 FROM 0 TO 0.02
+pgmax: MAX(V(PGND))=2.49667048454 FROM 0 TO 0.02

@@ -1,0 +1,140 @@
+package_path,original_path_relative_to_project,bytes,note
+09_Reference_Files/Hardware_copy/check_netlist.py,Hardware/check_netlist.py,1977,copy of Hardware/
+09_Reference_Files/Hardware_copy/gen_bom.py,Hardware/gen_bom.py,3107,copy of Hardware/
+09_Reference_Files/Hardware_copy/gen_fp.py,Hardware/gen_fp.py,3776,copy of Hardware/
+09_Reference_Files/Hardware_copy/gen_libtables.py,Hardware/gen_libtables.py,2536,copy of Hardware/
+09_Reference_Files/Hardware_copy/gen_pcb.py,Hardware/gen_pcb.py,11456,copy of Hardware/
+09_Reference_Files/Hardware_copy/gen_sch.py,Hardware/gen_sch.py,18226,copy of Hardware/
+09_Reference_Files/Hardware_copy/import_ses.py,Hardware/import_ses.py,2383,copy of Hardware/
+09_Reference_Files/Hardware_copy/make_drawings.py,Hardware/make_drawings.py,17834,copy of Hardware/
+09_Reference_Files/Hardware_copy/make_drawings.sh,Hardware/make_drawings.sh,964,copy of Hardware/
+09_Reference_Files/Hardware_copy/make_outputs.sh,Hardware/make_outputs.sh,1410,copy of Hardware/
+09_Reference_Files/Hardware_copy/parts.py,Hardware/parts.py,20115,copy of Hardware/
+09_Reference_Files/Hardware_copy/BOM/SDR240_BOM.csv,Hardware/BOM/SDR240_BOM.csv,14058,copy of Hardware/
+09_Reference_Files/Hardware_copy/BOM/SDR240_BOM.md,Hardware/BOM/SDR240_BOM.md,14943,copy of Hardware/
+09_Reference_Files/Hardware_copy/FreeCAD/enclosure_datasheet_63x125x113.step,Hardware/FreeCAD/enclosure_datasheet_63x125x113.step,129155,copy of Hardware/
+09_Reference_Files/Hardware_copy/FreeCAD/enclosure_fit.txt,Hardware/FreeCAD/enclosure_fit.txt,224,copy of Hardware/
+09_Reference_Files/Hardware_copy/FreeCAD/enclosure_layout_envelope.step,Hardware/FreeCAD/enclosure_layout_envelope.step,129564,copy of Hardware/
+09_Reference_Files/Hardware_copy/FreeCAD/gen_enclosure.py,Hardware/FreeCAD/gen_enclosure.py,4252,copy of Hardware/
+09_Reference_Files/Hardware_copy/FreeCAD/SDR240_enclosure.FCStd,Hardware/FreeCAD/SDR240_enclosure.FCStd,473552,copy of Hardware/
+09_Reference_Files/Hardware_copy/FreeCAD/v2/dump_fp.py,Hardware/FreeCAD/v2/dump_fp.py,634,copy of Hardware/
+09_Reference_Files/Hardware_copy/FreeCAD/v2/enclosure_v2_report.txt,Hardware/FreeCAD/v2/enclosure_v2_report.txt,1135,copy of Hardware/
+09_Reference_Files/Hardware_copy/FreeCAD/v2/fp_positions.json,Hardware/FreeCAD/v2/fp_positions.json,7436,copy of Hardware/
+09_Reference_Files/Hardware_copy/FreeCAD/v2/gen_enclosure_v2.py,Hardware/FreeCAD/v2/gen_enclosure_v2.py,12404,copy of Hardware/
+09_Reference_Files/Hardware_copy/FreeCAD/v2/gen_v2.out,Hardware/FreeCAD/v2/gen_v2.out,4790,copy of Hardware/
+09_Reference_Files/Hardware_copy/FreeCAD/v2/SDR240_assembly_v2.step,Hardware/FreeCAD/v2/SDR240_assembly_v2.step,12738043,copy of Hardware/
+09_Reference_Files/Hardware_copy/FreeCAD/v2/SDR240_enclosure_v2.FCStd,Hardware/FreeCAD/v2/SDR240_enclosure_v2.FCStd,597058,copy of Hardware/
+09_Reference_Files/Hardware_copy/FreeCAD/v2/SDR240_enclosure_v2_base.step,Hardware/FreeCAD/v2/SDR240_enclosure_v2_base.step,612482,copy of Hardware/
+09_Reference_Files/Hardware_copy/FreeCAD/v2/SDR240_enclosure_v2_cover.step,Hardware/FreeCAD/v2/SDR240_enclosure_v2_cover.step,422646,copy of Hardware/
+09_Reference_Files/Hardware_copy/FreeCAD/v2/SDR240_Enclosure_v2_Drawing.pdf,Hardware/FreeCAD/v2/SDR240_Enclosure_v2_Drawing.pdf,200858,copy of Hardware/
+09_Reference_Files/Hardware_copy/FreeCAD/v2/_drawing_enclosure.html,Hardware/FreeCAD/v2/_drawing_enclosure.html,690026,copy of Hardware/
+09_Reference_Files/Hardware_copy/FreeCAD/v2/views/dims.json,Hardware/FreeCAD/v2/views/dims.json,264,copy of Hardware/
+09_Reference_Files/Hardware_copy/FreeCAD/v2/views/front_closed.json,Hardware/FreeCAD/v2/views/front_closed.json,9203,copy of Hardware/
+09_Reference_Files/Hardware_copy/FreeCAD/v2/views/front_open.json,Hardware/FreeCAD/v2/views/front_open.json,553354,copy of Hardware/
+09_Reference_Files/Hardware_copy/FreeCAD/v2/views/iso_closed.json,Hardware/FreeCAD/v2/views/iso_closed.json,23329,copy of Hardware/
+09_Reference_Files/Hardware_copy/FreeCAD/v2/views/iso_open.json,Hardware/FreeCAD/v2/views/iso_open.json,62678,copy of Hardware/
+09_Reference_Files/Hardware_copy/FreeCAD/v2/views/side.json,Hardware/FreeCAD/v2/views/side.json,590,copy of Hardware/
+09_Reference_Files/Hardware_copy/FreeCAD/v2/views/top.json,Hardware/FreeCAD/v2/views/top.json,12684,copy of Hardware/
+09_Reference_Files/Hardware_copy/KiCad/SDR240/1_Input.kicad_sch,Hardware/KiCad/SDR240/1_Input.kicad_sch,33129,copy of Hardware/
+09_Reference_Files/Hardware_copy/KiCad/SDR240/2_PFC.kicad_sch,Hardware/KiCad/SDR240/2_PFC.kicad_sch,73317,copy of Hardware/
+09_Reference_Files/Hardware_copy/KiCad/SDR240/3_LLC_Primary.kicad_sch,Hardware/KiCad/SDR240/3_LLC_Primary.kicad_sch,77451,copy of Hardware/
+09_Reference_Files/Hardware_copy/KiCad/SDR240/4_LLC_Secondary.kicad_sch,Hardware/KiCad/SDR240/4_LLC_Secondary.kicad_sch,60761,copy of Hardware/
+09_Reference_Files/Hardware_copy/KiCad/SDR240/5_Protection.kicad_sch,Hardware/KiCad/SDR240/5_Protection.kicad_sch,94508,copy of Hardware/
+09_Reference_Files/Hardware_copy/KiCad/SDR240/6_Aux_Supply.kicad_sch,Hardware/KiCad/SDR240/6_Aux_Supply.kicad_sch,31172,copy of Hardware/
+09_Reference_Files/Hardware_copy/KiCad/SDR240/drc_unrouted.rpt,Hardware/KiCad/SDR240/drc_unrouted.rpt,69228,copy of Hardware/
+09_Reference_Files/Hardware_copy/KiCad/SDR240/erc.rpt,Hardware/KiCad/SDR240/erc.rpt,541,copy of Hardware/
+09_Reference_Files/Hardware_copy/KiCad/SDR240/fp-lib-table,Hardware/KiCad/SDR240/fp-lib-table,1971,copy of Hardware/
+09_Reference_Files/Hardware_copy/KiCad/SDR240/freerouting.log,Hardware/KiCad/SDR240/freerouting.log,15882,copy of Hardware/
+09_Reference_Files/Hardware_copy/KiCad/SDR240/pcb_summary.json,Hardware/KiCad/SDR240/pcb_summary.json,614,copy of Hardware/
+09_Reference_Files/Hardware_copy/KiCad/SDR240/SDR240.dsn,Hardware/KiCad/SDR240/SDR240.dsn,160127,copy of Hardware/
+09_Reference_Files/Hardware_copy/KiCad/SDR240/SDR240.kicad_pcb,Hardware/KiCad/SDR240/SDR240.kicad_pcb,1217634,copy of Hardware/
+09_Reference_Files/Hardware_copy/KiCad/SDR240/SDR240.kicad_prl,Hardware/KiCad/SDR240/SDR240.kicad_prl,2293,copy of Hardware/
+09_Reference_Files/Hardware_copy/KiCad/SDR240/SDR240.kicad_pro,Hardware/KiCad/SDR240/SDR240.kicad_pro,13450,copy of Hardware/
+09_Reference_Files/Hardware_copy/KiCad/SDR240/SDR240.kicad_sch,Hardware/KiCad/SDR240/SDR240.kicad_sch,5154,copy of Hardware/
+09_Reference_Files/Hardware_copy/KiCad/SDR240/SDR240.kicad_sym,Hardware/KiCad/SDR240/SDR240.kicad_sym,38907,copy of Hardware/
+09_Reference_Files/Hardware_copy/KiCad/SDR240/SDR240.net,Hardware/KiCad/SDR240/SDR240.net,238686,copy of Hardware/
+09_Reference_Files/Hardware_copy/KiCad/SDR240/SDR240.ses,Hardware/KiCad/SDR240/SDR240.ses,109050,copy of Hardware/
+09_Reference_Files/Hardware_copy/KiCad/SDR240/SDR240.step,Hardware/KiCad/SDR240/SDR240.step,4024509,copy of Hardware/
+09_Reference_Files/Hardware_copy/KiCad/SDR240/SDR240_neckdown.ses.bak,Hardware/KiCad/SDR240/SDR240_neckdown.ses.bak,111538,copy of Hardware/
+09_Reference_Files/Hardware_copy/KiCad/SDR240/sym-lib-table,Hardware/KiCad/SDR240/sym-lib-table,155,copy of Hardware/
+09_Reference_Files/Hardware_copy/KiCad/SDR240/SDR240.pretty/L_CMC_20x22.kicad_mod,Hardware/KiCad/SDR240/SDR240.pretty/L_CMC_20x22.kicad_mod,1172,copy of Hardware/
+09_Reference_Files/Hardware_copy/KiCad/SDR240/SDR240.pretty/L_Drum_10mm.kicad_mod,Hardware/KiCad/SDR240/SDR240.pretty/L_Drum_10mm.kicad_mod,905,copy of Hardware/
+09_Reference_Files/Hardware_copy/KiCad/SDR240/SDR240.pretty/L_PQ26.kicad_mod,Hardware/KiCad/SDR240/SDR240.pretty/L_PQ26.kicad_mod,931,copy of Hardware/
+09_Reference_Files/Hardware_copy/KiCad/SDR240/SDR240.pretty/L_Toroid_33mm.kicad_mod,Hardware/KiCad/SDR240/SDR240.pretty/L_Toroid_33mm.kicad_mod,914,copy of Hardware/
+09_Reference_Files/Hardware_copy/KiCad/SDR240/SDR240.pretty/T_EE16_AUX.kicad_mod,Hardware/KiCad/SDR240/SDR240.pretty/T_EE16_AUX.kicad_mod,1360,copy of Hardware/
+09_Reference_Files/Hardware_copy/KiCad/SDR240/SDR240.pretty/T_PQ35_LLC.kicad_mod,Hardware/KiCad/SDR240/SDR240.pretty/T_PQ35_LLC.kicad_mod,1284,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/SDR240_gerbers.zip,Hardware/Outputs/SDR240_gerbers.zip,251767,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/SDR240_schematic.pdf,Hardware/Outputs/SDR240_schematic.pdf,557649,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/drawings/SDR240_PCB_Fab_Assembly_Drawings.pdf,Hardware/Outputs/drawings/SDR240_PCB_Fab_Assembly_Drawings.pdf,619562,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/drawings/_drawings_pcb.html,Hardware/Outputs/drawings/_drawings_pcb.html,16975,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/drawings/src/assembly_top_fab.svg,Hardware/Outputs/drawings/src/assembly_top_fab.svg,1447429,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/drawings/src/assembly_top_silk.svg,Hardware/Outputs/drawings/src/assembly_top_silk.svg,499269,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/drawings/src/drill_report.txt,Hardware/Outputs/drawings/src/drill_report.txt,1035,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/drawings/src/outline.svg,Hardware/Outputs/drawings/src/outline.svg,6035,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/drawings/src/SDR240-drl_map.svg,Hardware/Outputs/drawings/src/SDR240-drl_map.svg,227340,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/drawings/src/SDR240.drl,Hardware/Outputs/drawings/src/SDR240.drl,5632,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/gerbers/SDR240-B_Adhesive.gba,Hardware/Outputs/gerbers/SDR240-B_Adhesive.gba,465,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/gerbers/SDR240-B_Courtyard.gbr,Hardware/Outputs/gerbers/SDR240-B_Courtyard.gbr,438,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/gerbers/SDR240-B_Cu.gbl,Hardware/Outputs/gerbers/SDR240-B_Cu.gbl,34179,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/gerbers/SDR240-B_Fab.gbr,Hardware/Outputs/gerbers/SDR240-B_Fab.gbr,447,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/gerbers/SDR240-B_Mask.gbs,Hardware/Outputs/gerbers/SDR240-B_Mask.gbs,5781,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/gerbers/SDR240-B_Paste.gbp,Hardware/Outputs/gerbers/SDR240-B_Paste.gbp,466,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/gerbers/SDR240-B_Silkscreen.gbo,Hardware/Outputs/gerbers/SDR240-B_Silkscreen.gbo,467,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/gerbers/SDR240-Edge_Cuts.gm1,Hardware/Outputs/gerbers/SDR240-Edge_Cuts.gm1,583,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/gerbers/SDR240-F_Adhesive.gta,Hardware/Outputs/gerbers/SDR240-F_Adhesive.gta,465,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/gerbers/SDR240-F_Courtyard.gbr,Hardware/Outputs/gerbers/SDR240-F_Courtyard.gbr,32989,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/gerbers/SDR240-F_Cu.gtl,Hardware/Outputs/gerbers/SDR240-F_Cu.gtl,82449,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/gerbers/SDR240-F_Fab.gbr,Hardware/Outputs/gerbers/SDR240-F_Fab.gbr,753001,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/gerbers/SDR240-F_Mask.gts,Hardware/Outputs/gerbers/SDR240-F_Mask.gts,19167,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/gerbers/SDR240-F_Paste.gtp,Hardware/Outputs/gerbers/SDR240-F_Paste.gtp,14629,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/gerbers/SDR240-F_Silkscreen.gto,Hardware/Outputs/gerbers/SDR240-F_Silkscreen.gto,445535,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/gerbers/SDR240-job.gbrjob,Hardware/Outputs/gerbers/SDR240-job.gbrjob,4247,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/gerbers/SDR240-Margin.gbr,Hardware/Outputs/gerbers/SDR240-Margin.gbr,438,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/gerbers/SDR240-pos.csv,Hardware/Outputs/gerbers/SDR240-pos.csv,12061,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/gerbers/SDR240-User_1.gbr,Hardware/Outputs/gerbers/SDR240-User_1.gbr,438,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/gerbers/SDR240-User_2.gbr,Hardware/Outputs/gerbers/SDR240-User_2.gbr,438,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/gerbers/SDR240-User_3.gbr,Hardware/Outputs/gerbers/SDR240-User_3.gbr,438,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/gerbers/SDR240-User_4.gbr,Hardware/Outputs/gerbers/SDR240-User_4.gbr,438,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/gerbers/SDR240-User_Comments.gbr,Hardware/Outputs/gerbers/SDR240-User_Comments.gbr,39813,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/gerbers/SDR240-User_Drawings.gbr,Hardware/Outputs/gerbers/SDR240-User_Drawings.gbr,448,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/gerbers/SDR240-User_Eco1.gbr,Hardware/Outputs/gerbers/SDR240-User_Eco1.gbr,438,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/gerbers/SDR240-User_Eco2.gbr,Hardware/Outputs/gerbers/SDR240-User_Eco2.gbr,438,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/gerbers/SDR240.drl,Hardware/Outputs/gerbers/SDR240.drl,5632,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/pcb/drc.rpt,Hardware/Outputs/pcb/drc.rpt,33869,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/pcb/necked_tracks.txt,Hardware/Outputs/pcb/necked_tracks.txt,1017,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/pcb/place_top.png,Hardware/Outputs/pcb/place_top.png,47597,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/pcb/render_bottom.png,Hardware/Outputs/pcb/render_bottom.png,38513,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/pcb/render_iso.png,Hardware/Outputs/pcb/render_iso.png,238232,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/pcb/render_top.png,Hardware/Outputs/pcb/render_top.png,84958,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/pcb/SDR240.step,Hardware/Outputs/pcb/SDR240.step,4024509,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/pcb/SDR240_layers.pdf,Hardware/Outputs/pcb/SDR240_layers.pdf,262932,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/schematic_svg/index.html,Hardware/Outputs/schematic_svg/index.html,643,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/schematic_svg/SDR240-1_Input.svg,Hardware/Outputs/schematic_svg/SDR240-1_Input.svg,506787,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/schematic_svg/SDR240-2_PFC.svg,Hardware/Outputs/schematic_svg/SDR240-2_PFC.svg,945541,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/schematic_svg/SDR240-3_LLC_Primary.svg,Hardware/Outputs/schematic_svg/SDR240-3_LLC_Primary.svg,1048974,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/schematic_svg/SDR240-4_LLC_Secondary.svg,Hardware/Outputs/schematic_svg/SDR240-4_LLC_Secondary.svg,906720,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/schematic_svg/SDR240-5_Protection.svg,Hardware/Outputs/schematic_svg/SDR240-5_Protection.svg,1213602,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/schematic_svg/SDR240-6_Aux_Supply.svg,Hardware/Outputs/schematic_svg/SDR240-6_Aux_Supply.svg,595188,copy of Hardware/
+09_Reference_Files/Hardware_copy/Outputs/schematic_svg/SDR240.svg,Hardware/Outputs/schematic_svg/SDR240.svg,519122,copy of Hardware/
+02_Schematic_and_BOM/images/schematic_page_01.png,Presentation/assets/v2/sch/p01.png,117502,page render of Hardware/Outputs/SDR240_schematic.pdf (v2 deck asset)
+02_Schematic_and_BOM/images/schematic_page_02.png,Presentation/assets/v2/sch/p02.png,132957,page render of Hardware/Outputs/SDR240_schematic.pdf (v2 deck asset)
+02_Schematic_and_BOM/images/schematic_page_03.png,Presentation/assets/v2/sch/p03.png,192303,page render of Hardware/Outputs/SDR240_schematic.pdf (v2 deck asset)
+02_Schematic_and_BOM/images/schematic_page_04.png,Presentation/assets/v2/sch/p04.png,207723,page render of Hardware/Outputs/SDR240_schematic.pdf (v2 deck asset)
+02_Schematic_and_BOM/images/schematic_page_05.png,Presentation/assets/v2/sch/p05.png,179599,page render of Hardware/Outputs/SDR240_schematic.pdf (v2 deck asset)
+02_Schematic_and_BOM/images/schematic_page_06.png,Presentation/assets/v2/sch/p06.png,229128,page render of Hardware/Outputs/SDR240_schematic.pdf (v2 deck asset)
+02_Schematic_and_BOM/images/schematic_page_07.png,Presentation/assets/v2/sch/p07.png,151563,page render of Hardware/Outputs/SDR240_schematic.pdf (v2 deck asset)
+05_Assembly_and_Drawings/images/fab_assembly_sheet_1.png,Presentation/assets/v2/fab/p01.png,163082,page render of SDR240_PCB_Fab_Assembly_Drawings.pdf (v2 deck asset)
+05_Assembly_and_Drawings/images/fab_assembly_sheet_2.png,Presentation/assets/v2/fab/p02.png,161222,page render of SDR240_PCB_Fab_Assembly_Drawings.pdf (v2 deck asset)
+05_Assembly_and_Drawings/images/fab_assembly_sheet_3.png,Presentation/assets/v2/fab/p03.png,372811,page render of SDR240_PCB_Fab_Assembly_Drawings.pdf (v2 deck asset)
+05_Assembly_and_Drawings/images/fab_assembly_sheet_4.png,Presentation/assets/v2/fab/p04.png,229347,page render of SDR240_PCB_Fab_Assembly_Drawings.pdf (v2 deck asset)
+06_Mechanical_Enclosure/images/enclosure_sheet_1.png,Presentation/assets/v2/enc/p01.png,188796,page render of SDR240_Enclosure_v2_Drawing.pdf (v2 deck asset)
+06_Mechanical_Enclosure/images/enclosure_sheet_2.png,Presentation/assets/v2/enc/p02.png,277123,page render of SDR240_Enclosure_v2_Drawing.pdf (v2 deck asset)
+03_PCB_Design/images/render_top.png,Hardware/Outputs/pcb/render_top.png,84958,kicad-cli render (place_top = pre-routing placement)
+03_PCB_Design/images/render_bottom.png,Hardware/Outputs/pcb/render_bottom.png,38513,kicad-cli render (place_top = pre-routing placement)
+03_PCB_Design/images/render_iso.png,Hardware/Outputs/pcb/render_iso.png,238232,kicad-cli render (place_top = pre-routing placement)
+03_PCB_Design/images/place_top.png,Hardware/Outputs/pcb/place_top.png,47597,kicad-cli render (place_top = pre-routing placement)
+09_Reference_Files/docs/16_Hardware_KiCad_FreeCAD.md,Documentation/16_Hardware_KiCad_FreeCAD.md,11878,design document
+09_Reference_Files/docs/17_Phase2_Summary_and_Deliverables.md,Documentation/17_Phase2_Summary_and_Deliverables.md,7263,design document
+09_Reference_Files/docs/13_Hardware_Mapping.md,Documentation/13_Hardware_Mapping.md,15198,design document
+09_Reference_Files/docs/SDR240_Final_Project_Report_v2.pdf,Documentation/Final_Reports_v2/SDR240_Final_Project_Report_v2.pdf,1269300,final report v2 (sections 8-10 = hardware)
+09_Reference_Files/docs/SUBMISSION_INDEX.md,SUBMISSION_INDEX.md,3826,submission index

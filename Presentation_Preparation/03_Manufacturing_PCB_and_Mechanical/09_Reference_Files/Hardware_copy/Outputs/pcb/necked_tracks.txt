@@ -1,0 +1,10 @@
+BUS      class HV_400V  segments  17 length  194.6 mm  pads at necked ends: C1.1 D1.1 DBYP1.1 RTOP1.1 T2.1
+DKC      class Default  segments   9 length   41.6 mm  pads at necked ends: DDD5.1 RDD5.1
+GTDR     class Default  segments   2 length    4.8 mm  pads at necked ends: RG1.1
+ISEN     class Default  segments  13 length   82.6 mm  pads at necked ends: CISF2.1 RISF2.2 U2.6
+ISNS     class Default  segments  20 length   53.4 mm  pads at necked ends: CP1.2 CZ1.2 RISN1.1 U1.4
+OUT1     class OUT_10A  segments  28 length  189.7 mm  pads at necked ends: C20.1 C21.1 C22.1 D3.1 D4.1 L3.1 RDK15.1 RFBX3.2 ROV15.1
+PFC_SW   class HV_400V  segments   9 length   76.4 mm  pads at necked ends: D1.2 L1.2 Q1.2
+RTNS     class OUT_10A  segments  13 length  117.1 mm  pads at necked ends: J2.3 J2.4 RCCIN5.1 RSH3.1 U7.5
+VR       class Default  segments  13 length   31.4 mm  pads at necked ends: RCR15.1 U9.2
+VRECT    class HV_400V  segments  14 length  210.6 mm  pads at necked ends: BR1.1 CIN1.1 DBYP1.2 L1.1 RIAC1.1

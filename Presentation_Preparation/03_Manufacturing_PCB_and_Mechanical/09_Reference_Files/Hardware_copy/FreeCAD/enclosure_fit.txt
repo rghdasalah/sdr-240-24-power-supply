@@ -1,0 +1,3 @@
+datasheet enclosure inner 110.5 (depth) x 122.2 (height) mm; board 307.1 x 114.0 mm -> DOES NOT FIT
+layout envelope 63 x 121.0 x 314.1 mm (W x H x D)
+board STEP bbox 46.0 x 307.1 x 114.0 mm (component height incl. board)

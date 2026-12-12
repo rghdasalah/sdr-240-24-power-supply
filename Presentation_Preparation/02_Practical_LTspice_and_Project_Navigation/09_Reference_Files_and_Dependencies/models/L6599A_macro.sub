@@ -1,0 +1,92 @@
+* L6599A_macro.sub - datasheet-based macro-model of the ST L6599A resonant half-bridge controller.
+* Phase C (doc 15). Source: ST DocID15308 Rev 8 (Datasheet/Components/), typical values [A].
+* NOT a vendor model (none exists for LTspice). Behavioural, pin-accurate at the level used by the SDR-240 design.
+*
+* Pins (SO16 pin order, NC pin 13 omitted):
+*  1 CSS      soft-start: internal discharge switch (120 Ohm) to GND; R_SS to RFMIN and C_SS to GND are EXTERNAL parts
+*  2 DELAY    150 uA source while ISEN > 0.8 V or DELAY latched > 2.05 V; 3.5 V stop; restart < 0.33 V (C, R external)
+*  3 CF       timing-capacitor pin. MODEL SIMPLIFICATION: the oscillator uses the parameter CFV (= the value of the
+*             real external CF capacitor); the pin is only terminated (1 GOhm). Do not connect a CF capacitor in the bench.
+*  4 RFMIN    precise 2 V reference; f_osc = I_RFMIN / (6*CFV)  ( = 1/(3*CF*R) for a resistor R to GND [A] )
+*  5 STBY     burst: idle below 1.24 V, restart above 1.29 V (50 mV hysteresis), no soft-start
+*  6 ISEN     0.8 V (50 mV hyst) -> CSS discharge + DELAY charge; 1.5 V -> latch-off (reset by UVLO)
+*             LEB 250 ns not modelled (ISEN must be RC-filtered anyway, datasheet s7.4)
+*  7 LINE     1.24 V brown-out, 13 uA current sink while below (current hysteresis), not latched
+*             (LINE > 6 V clamp shutdown not modelled)
+*  8 DIS      > 1.85 V latch-off (reset by UVLO)
+*  9 PFCSTOP  open drain (130 Ohm) low when latched, in burst idle, or while DELAY > 2.05 V until < 0.33 V; open in UVLO
+* 10 GND
+* 11 LVG      low-side gate drive, 0 .. V(VCC)
+* 12 VCC      UVLO on 10.7 V / off 8.15 V; supply current 250 uA before turn-on, 3.5 mA on (gate charge NOT included)
+* 14 OUT      half-bridge mid-point (floating driver reference)
+* 15 HVG      high-side gate drive, 0 .. V(VBOOT,OUT)
+* 16 VBOOT    floating supply; integrated synchronous bootstrap diode (150 Ohm) from VCC while LVG is on
+* Parameters: CFV  timing capacitance (F); TD  dead time (s), 0.3 us typ. (0.2-0.4) [A]
+* Gate drivers: 10 Ohm output resistance [C] (datasheet: >= 0.3 A source / 0.8 A sink at Vcc 15 V)
+* Logic states: 0/1 V on internal nodes, 1 us RC filtered. Every decision uses the boolean (state > 0.5), so a state
+* passing through its RC cannot balance against a threshold (unit test U2 v1 stuck at DELAY = 0.33 V).
+.subckt L6599A CSS DELAY CF RFMIN STBY ISEN LINE DIS PFCSTOP GND LVG VCC OUT HVG VBOOT params: CFV=470p TD=300n
+RCF CF GND 1G
+* ---- supply, UVLO
+BUV UVN GND V=if(V(VCC,GND)>10.7, 1, if(V(VCC,GND)<8.15, 0, V(UV,GND)>0.5))
+RUV UVN UV 1k
+CUV UV GND 1n
+BICC VCC GND I=if(V(UV,GND)>0.5, 3.5m, 250u)*limit(V(VCC,GND),0,1)
+* ---- 2 V reference and oscillator
+VREF RFMIN GND 2
+BFS FSW GND V=max(-I(VREF),0)/(6*CFV)*1e-3
+* FSW in kHz (monitor: V(<inst>:fsw))
+BPH GND PH I=if(time>0 & V(RUN,GND)>0.5 & V(BUR,GND)<0.5, V(FSW,GND)*1e3, 0)
+CPH PH GND 1
+RPH PH GND 1e15
+* ---- LINE: comparator + 13 uA hysteresis sink
+BLN LNN GND V=if(V(LINE,GND)>1.24, 1, 0)
+RLN LNN LOK 1k
+CLN LOK GND 1n
+BLH LINE GND I=if(V(LOK,GND)<0.5, 13u, 0)*limit(V(LINE,GND)/0.05,0,1)
+* ---- STBY burst state (BUR = 1: idle)
+BBU BUN GND V=if(V(STBY,GND)<1.24, 1, if(V(STBY,GND)>1.29, 0, V(BUR,GND)>0.5))
+RBU BUN BUR 1k
+CBU BUR GND 1n
+* ---- ISEN 0.8 V comparator (50 mV hysteresis) and latch-off (ISEN 1.5 V or DIS 1.85 V), cleared in UVLO
+BOC OCN GND V=if(V(ISEN,GND)>0.8, 1, if(V(ISEN,GND)<0.75, 0, V(OC1,GND)>0.5))
+ROC OCN OC1 1k
+COC OC1 GND 1n
+BLT LTN GND V=if(V(UV,GND)<0.5, 0, if(V(ISEN,GND)>1.5 | V(DIS,GND)>1.85, 1, V(LAT,GND)>0.5))
+RLT LTN LAT 1k
+CLT LAT GND 1n
+* ---- DELAY: forced-fmax state DFX (set 2.05 V, clear 0.33 V) and stop state DST (set 3.5 V, clear 0.33 V)
+BDF DFN GND V=if(V(DELAY,GND)>2.05, 1, if(V(DELAY,GND)<0.33, 0, V(DFX,GND)>0.5))
+RDF DFN DFX 1k
+CDF DFX GND 1n
+BDS DSN GND V=if(V(DELAY,GND)>3.5, 1, if(V(DELAY,GND)<0.33, 0, V(DST,GND)>0.5))
+RDS DSN DST 1k
+CDS DST GND 1n
+* pre-run enable (supply, line, no latch)
+BPR PRE GND V=if(V(UV,GND)>0.5 & V(LOK,GND)>0.5 & V(LAT,GND)<0.5, 1, 0)
+BDL GND DELAY I=if(V(PRE,GND)>0.5 & (V(OC1,GND)>0.5 | V(DFX,GND)>0.5) & V(DST,GND)<0.5, 150u, 0)*limit((5-V(DELAY,GND))/0.5,0,1)
+* RUN = 1: allowed to switch (burst idle handled separately)
+BRN RUN GND V=if(V(PRE,GND)>0.5 & V(DST,GND)<0.5, 1, 0)
+* ---- CSS discharge switch: chip off, DELAY forced state, or ISEN comparator
+BCS CSD GND V=if(V(RUN,GND)<0.5 | V(DFX,GND)>0.5 | V(OC1,GND)>0.5, 1, 0)
+SCS CSS GND CSD GND SWCS6599
+.model SWCS6599 SW(Ron=120 Roff=1G Vt=0.5 Vh=0)
+* ---- PFC_STOP open drain
+BPS PSD GND V=if(V(UV,GND)>0.5 & (V(LAT,GND)>0.5 | V(BUR,GND)>0.5 | V(DFX,GND)>0.5), 1, 0)
+SPS PFCSTOP GND PSD GND SWPS6599
+.model SWPS6599 SW(Ron=130 Roff=1G Vt=0.5 Vh=0)
+* ---- gate commands with dead time TD (phase-fraction method, as the validated S3 behavioural model)
+BHC HCM GND V=if(V(RUN,GND)>0.5 & V(BUR,GND)<0.5 & (V(PH,GND)-floor(V(PH,GND)))>TD*V(FSW,GND)*1e3 & (V(PH,GND)-floor(V(PH,GND)))<0.5, 1, 0) tripdv=0.5 tripdt=5n
+BLC LCM GND V=if(V(RUN,GND)>0.5 & V(BUR,GND)<0.5 & (V(PH,GND)-floor(V(PH,GND)))>0.5+TD*V(FSW,GND)*1e3, 1, 0) tripdv=0.5 tripdt=5n
+* ---- drivers: one output resistance 10 Ohm [C] (between the 7 Ohm sink and 20 Ohm source estimates;
+*      single resistor chosen for numerical robustness)
+BHD HDI OUT V=V(HCM,GND)*max(V(VBOOT,OUT),0)
+RHD HDI HVG 10
+BLD LDI GND V=V(LCM,GND)*max(V(VCC,GND),0)
+RLD LDI LVG 10
+.model DID6599 D(Ron=1m Roff=1G Vfwd=0)
+* ---- integrated synchronous bootstrap diode (on while the low-side command is on)
+SBT VCC BT1 LCM GND SWBT6599
+.model SWBT6599 SW(Ron=150 Roff=1G Vt=0.5 Vh=0)
+DBT BT1 VBOOT DID6599
+.ends L6599A

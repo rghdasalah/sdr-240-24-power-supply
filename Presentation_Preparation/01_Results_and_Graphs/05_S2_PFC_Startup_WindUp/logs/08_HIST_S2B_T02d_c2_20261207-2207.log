@@ -1,0 +1,35 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S2_PFC\B\B_T02d_c2.net
+Start Time: Mon Dec  7 22:00:31 2026
+Options:plotwinsize=0 solver=alt
+solver = Alternate
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+Total elapsed time: 402.057 seconds.
+Total iterations: 19532333
+
+Files loaded:
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S2_PFC\B\B_T02d_c2.net
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\Models\SDR240_models.lib
+C:\Users\pc\AppData\Local\LTspice\lib\sub\LT1248.sub
+
+iinrush_pk: MAX(abs(I(Lsrc)))=40.3192901611 FROM 0 TO 0.0875
+vbus_precharge: AVG(V(BUS,PGND))=159.547748941 FROM 0.0775 TO 0.0875
+vbus_max: MAX(V(BUS,PGND))=437.931640625 FROM 0.0875 TO 0.3375
+t390: V(BUS,PGND)=390 AT 0.121015298066
+t_rise: t390-tcc=0.0335152980661
+iin_pk_start: MAX(abs(I(Lsrc)))=6.16959095001 FROM 0.0875 TO 0.2375
+il_max_start: MAX(I(Lboost))=21.2855262756 FROM 0.0875 TO 0.2375
+vds_max: MAX(V(PFC_SW,PGND))=431.21131897 FROM 0.0875 TO 0.3375
+vbus_min_load: MIN(V(BUS,PGND))=383.320233345 FROM 0.2375 TO 0.3375
+vbus_end: AVG(V(BUS,PGND))=400.527961102 FROM 0.304166666667 TO 0.3375
+ibyp_after: MAX(I(Dbyp))=6.13139009476 FROM 0.1875 TO 0.3375
+vss_end: V(SS,PGND)=17.9738483429 at 0.3375

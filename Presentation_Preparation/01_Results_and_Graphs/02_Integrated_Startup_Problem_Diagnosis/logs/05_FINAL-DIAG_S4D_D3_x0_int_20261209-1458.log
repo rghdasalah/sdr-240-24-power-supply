@@ -1,0 +1,86 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S4_System\D\D3_x0_int.net
+Start Time: Wed Dec  9 14:56:54 2026
+Options:gminsteps=0 srcsteps=0 plotwinsize=0 solver=alt
+solver = Alternate
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration failed to find operating point.
+Gmin stepping method for .op point skipped.
+Source stepping method for .op point skipped.
+Gmin stepping method for .op point skipped.
+Source stepping method for .op point skipped.
+Pseudo Transient failed to find the operating point at 27.9341 s
+Pseudo Transient level 2 failed to find the operating point at 27.9986 s
+Trouble finding operating point....skipping operating point for Transient analysis.
+Total elapsed time: 100.341 seconds.
+Total iterations: 1312141
+
+Files loaded:
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S4_System\D\D3_x0_int.net
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\Models\SDR240_models.lib
+C:\Users\pc\AppData\Local\LTspice\lib\sub\LT1248.sub
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\Users\pc\AppData\Local\LTspice\lib\sub\LT1431.sub
+C:\Users\pc\AppData\Local\LTspice\lib\sub\PC817.sub
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S4_System\D\bias\merged.nodeset
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\Models\L6599A_macro.sub
+C:\Users\pc\AppData\Local\LTspice\lib\sub\LTC.lib
+C:\Users\pc\AppData\Local\LTspice\lib\sub\LTC3.lib
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\C\C4_secprot.sub
+
+Fourier components of I(Lsrc)
+N-Period=1
+DC component:1.79139
+
+Harmonic	Frequency	 Fourier 	Normalized	 Phase  	Normalized
+ Number 	  [Hz]   	Component	 Component	[degree]	Phase [deg]
+    1   	 5.000e+01	 3.398e+00	 1.000e+00	   64.64°	    0.00°
+    2   	 1.000e+02	 1.835e+00	 5.401e-01	  116.48°	   51.83°
+    3   	 1.500e+02	 1.266e+00	 3.725e-01	 -159.90°	 -224.54°
+    4   	 2.000e+02	 3.998e-01	 1.177e-01	 -178.27°	 -242.91°
+    5   	 2.500e+02	 3.800e-01	 1.118e-01	  103.99°	   39.34°
+    6   	 3.000e+02	 2.930e-01	 8.624e-02	 -129.78°	 -194.42°
+    7   	 3.500e+02	 2.652e-01	 7.804e-02	 -125.57°	 -190.21°
+    8   	 4.000e+02	 1.134e-01	 3.339e-02	  142.28°	   77.63°
+    9   	 4.500e+02	 9.428e-02	 2.774e-02	 -150.89°	 -215.54°
+   10   	 5.000e+02	 7.599e-02	 2.236e-02	 -137.22°	 -201.87°
+   11   	 5.500e+02	 4.013e-02	 1.181e-02	  174.48°	  109.84°
+   12   	 6.000e+02	 1.089e-01	 3.204e-02	 -117.54°	 -182.19°
+   13   	 6.500e+02	 7.427e-02	 2.186e-02	 -127.25°	 -191.90°
+   14   	 7.000e+02	 3.216e-02	 9.465e-03	  148.34°	   83.69°
+   15   	 7.500e+02	 4.194e-02	 1.234e-02	 -118.28°	 -182.93°
+   16   	 8.000e+02	 4.477e-02	 1.318e-02	 -124.12°	 -188.77°
+   17   	 8.500e+02	 3.644e-02	 1.072e-02	 -140.38°	 -205.03°
+   18   	 9.000e+02	 5.920e-02	 1.742e-02	 -106.90°	 -171.55°
+   19   	 9.500e+02	 2.000e-02	 5.886e-03	 -121.38°	 -186.03°
+   20   	 1.000e+03	 1.886e-02	 5.550e-03	  155.78°	   91.13°
+   21   	 1.050e+03	 4.483e-02	 1.319e-02	 -114.38°	 -179.02°
+   22   	 1.100e+03	 3.944e-02	 1.161e-02	 -105.30°	 -169.95°
+   23   	 1.150e+03	 1.558e-02	 4.585e-03	 -114.83°	 -179.48°
+   24   	 1.200e+03	 2.449e-02	 7.206e-03	 -116.26°	 -180.90°
+   25   	 1.250e+03	 1.936e-02	 5.697e-03	 -140.12°	 -204.77°
+   26   	 1.300e+03	 1.839e-02	 5.413e-03	 -117.93°	 -182.58°
+   27   	 1.350e+03	 3.335e-02	 9.813e-03	  -92.58°	 -157.22°
+   28   	 1.400e+03	 1.689e-02	 4.971e-03	 -116.87°	 -181.52°
+   29   	 1.450e+03	 1.616e-02	 4.755e-03	 -141.93°	 -206.57°
+   30   	 1.500e+03	 2.461e-02	 7.243e-03	 -102.86°	 -167.50°
+   31   	 1.550e+03	 1.217e-02	 3.581e-03	  -97.77°	 -162.42°
+   32   	 1.600e+03	 1.299e-02	 3.822e-03	 -117.45°	 -182.09°
+   33   	 1.650e+03	 2.666e-02	 7.846e-03	 -106.90°	 -171.54°
+   34   	 1.700e+03	 1.576e-02	 4.637e-03	 -108.66°	 -173.30°
+   35   	 1.750e+03	 8.268e-03	 2.433e-03	 -103.83°	 -168.48°
+   36   	 1.800e+03	 1.462e-02	 4.303e-03	 -104.39°	 -169.03°
+   37   	 1.850e+03	 1.516e-02	 4.462e-03	 -118.90°	 -183.55°
+   38   	 1.900e+03	 1.845e-02	 5.429e-03	 -100.75°	 -165.39°
+   39   	 1.950e+03	 1.694e-02	 4.986e-03	  -87.74°	 -152.39°
+   40   	 2.000e+03	 6.041e-03	 1.778e-03	 -140.53°	 -205.18°
+Partial Harmonic Distortion: 69.000354%
+Total Harmonic Distortion:   124.150295%
+
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S4_System\D\D3_x0_int.net(198): Voltage not found.
+.meas TRAN Io AVG (V(OUT)-V(RTNS))/RL FROM {tm1} TO {tstop}
+                          ^^^^^^^

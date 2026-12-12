@@ -1,0 +1,45 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\S3b\t08_start.net
+Start Time: Thu Dec  3 19:01:45 2026
+Options:solver=alt plotwinsize=0
+solver = Alternate
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 1312.072 seconds.
+Total iterations: 61799422
+
+Files loaded:
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\S3b\t08_start.net
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\Users\pc\AppData\Local\LTspice\lib\sub\LT1431.sub
+C:\Users\pc\AppData\Local\LTspice\lib\sub\PC817.sub
+
+t10: V(OUT)-V(SGND)=2.4 AT 0.000382290953157
+t90: V(OUT)-V(SGND)=21.6 AT 0.0598233619156
+t99: V(OUT)-V(SGND)=23.76 AT 0.11007589978
+vmax: MAX(V(OUT)-V(SGND))=24.0242690985 FROM 0 TO 0.2
+fmin_st: MIN(V(FSW))=55.5195617676 FROM 0.001 TO 0.2
+vo: AVG(V(OUT)-V(SGND))=23.9979110264 FROM 0.19 TO 0.2
+vo_prev: AVG(V(OUT)-V(SGND))=23.997893267 FROM 0.18 TO 0.19
+vo1: AVG(V(OUT1)-V(SGND))=24.0178883986 FROM 0.19 TO 0.2
+vo_pp: PP(V(OUT)-V(SGND))=0.0530109372242 FROM 0.19 TO 0.2
+vo_max: MAX(V(OUT)-V(SGND))=24.0242690985 FROM 0.19 TO 0.2
+vo_min: MIN(V(OUT)-V(SGND))=23.9712581613 FROM 0.19 TO 0.2
+io: AVG((V(OUT)-V(RTNS))/RL)=9.98664628647 FROM 0.19 TO 0.2
+fsw: AVG(V(FSW))=101.15885304 FROM 0.19 TO 0.2
+fsw_min: MIN(V(FSW))=89.5377197266 FROM 0.19 TO 0.2
+fsw_max: MAX(V(FSW))=111.769996643 FROM 0.19 TO 0.2
+bst_max: MAX(V(BST))=0 FROM 0.19 TO 0.2
+bst_avg: AVG(V(BST))=0 FROM 0.19 TO 0.2
+ik: AVG(I(Rled))=0.00139282915149 FROM 0.19 TO 0.2
+vk: AVG(V(K)-V(SGND))=7.24976144425 FROM 0.19 TO 0.2
+vk_min: MIN(V(K)-V(SGND))=7.01378346312 FROM 0.19 TO 0.2
+vk_max: MAX(V(K)-V(SGND))=7.5455317576 FROM 0.19 TO 0.2
+ibus: AVG(I(VBUS))=-0.62221874587 FROM 0.19 TO 0.2
+pbus: AVG(-V(BUS)*I(VBUS))=248.787123861 FROM 0.19 TO 0.2
+ilr_pk: MAX(abs(I(Lr)))=11.2725191116 FROM 0 TO 0.2
+idss_max: MAX(I(Dss))=6.96917368259e-06 FROM 0.19 TO 0.2

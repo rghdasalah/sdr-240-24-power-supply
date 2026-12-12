@@ -1,0 +1,26 @@
+r230: PWL {'t_start': 0.16, 'points': 102001, 'vmin': 392.89046797614634, 'vmax': 406.66704968964405, 'vavg': 400.1110944439437} built in 4 s
+r230: wall 289 s, warnings: ["WARNING: Node hol is floating and connected to current source xp:BHO.  It's .op solution is defined solely by a .ic statement.", "WARNING: Node hcc is floating and connected to current source xp:BHC.  It's .op solution is defined solely by a .ic statement.", "WARNING: Node tol is floating and connected to current source xp:BTO.  It's .op solution is defined solely by a .ic statement.", "WARNING: Node tcc is floating and connected to current source xp:BTC.  It's .op solution is defined solely by a .ic statement.", "WARNING: Node trs is floating and connected to current source xp:BTR.  It's .op solution is defined solely by a .ic statement."]
+   vo = 23.9979063786
+   vo_prev = 23.9979077235
+   vo1 = 24.0178780369
+   vo_pp = 0.0253810824831
+   vo_max = 24.011358251
+   vo_min = 23.9859771686
+   io = 9.98664435227
+   fsw = 101.171218561
+   fsw_min = 92.1010131836
+   fsw_max = 110.046333313
+   bst_max = 0.0
+   bst_avg = 0.0
+   ik = 0.00139308765094
+   vk = 7.24901134575
+   vk_min = 7.04451655564
+   vk_max = 7.48435497529
+   ibus = -0.621825816509
+   pbus = 248.789210958
+   ilr_pk = 4.79315185547
+   idss_max = 3.9464589463e-06
+   po = 239.359382907
+   eta_llc = 0.962097118218
+   vbus_avg = 400.158839636
+   vbus_pp = 13.3811340332

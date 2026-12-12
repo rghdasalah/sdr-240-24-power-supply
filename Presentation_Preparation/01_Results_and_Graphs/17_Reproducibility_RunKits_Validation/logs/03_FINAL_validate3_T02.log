@@ -1,0 +1,49 @@
+== S2_T02_Startup.asc ... 670 s
+    Measurement: iinrush_pk
+      step	MAX(abs(I(Lsrc)))	FROM	TO
+      1	81.2969665527	0	0.095
+      2	40.3199958801	0	0.0875
+    Measurement: vbus_precharge
+      step	AVG(V(BUS,PGND))	FROM	TO
+      1	321.6335752	0.085	0.095
+      2	159.547713521	0.0775	0.0875
+    Measurement: vbus_max
+      step	MAX(V(BUS,PGND))	FROM	TO
+      1	443.259048462	0.095	0.345
+      2	442.324666977	0.0875	0.3375
+    Measurement: t390
+      step	V(BUS,PGND)=390
+      1	0.115652418538
+      2	0.118721037184
+    Measurement: t_rise
+      step	t390-tcc
+      1	0.0206524185382
+      2	0.0312210371839
+    Measurement: iin_pk_start
+      step	MAX(abs(I(Lsrc)))	FROM	TO
+      1	10.9106864929	0.095	0.245
+      2	9.76667022705	0.0875	0.2375
+    Measurement: il_max_start
+      step	MAX(I(Lboost))	FROM	TO
+      1	22.7081832886	0.095	0.245
+      2	24.6054935455	0.0875	0.2375
+    Measurement: vds_max
+      step	MAX(V(PFC_SW,PGND))	FROM	TO
+      1	432.499603271	0.095	0.345
+      2	431.616531372	0.0875	0.3375
+    Measurement: vbus_min_load
+      step	MIN(V(BUS,PGND))	FROM	TO
+      1	386.80718708	0.245	0.345
+      2	389.49809134	0.2375	0.3375
+    Measurement: vbus_end
+      step	AVG(V(BUS,PGND))	FROM	TO
+      1	417.247139117	0.305	0.345
+      2	421.096914068	0.304166666667	0.3375
+    Measurement: ibyp_after
+      step	MAX(I(Dbyp))	FROM	TO
+      1	10.5865449905	0.195	0.345
+      2	10.1721963882	0.1875	0.3375
+    Measurement: vss_end
+      step	V(SS,PGND)	at
+      1	17.9590940475	0.345
+      2	17.9590934813	0.3375

@@ -1,0 +1,13 @@
+# Phase D rev 3, D2_d1_230_full.raw sampled by peek.py (no new simulation), 2026-12-09
+   1 ms v(bus)=18.8 v(out)=7.54e-07 v(line)=0.00962 v(css)=0.0965 v(delay)=0.0114 v(vccp)=18 v(vaout)=0.00806 v(xu1:lat)=0 v(xu1:dst)=0 v(fla)=0.526 v(k)=9.53 i(lsrc)=6.02 v(isen)=2.34e-09
+   5 ms v(bus)=233 v(out)=5.58e-07 v(line)=0.585 v(css)=0.0984 v(delay)=0.0113 v(vccp)=18 v(vaout)=0.0822 v(xu1:lat)=0 v(xu1:dst)=0 v(fla)=0.104 v(k)=9.59 i(lsrc)=7.69 v(isen)=4.85e-10
+  10 ms v(bus)=272 v(out)=3.1e-07 v(line)=0.792 v(css)=0.0984 v(delay)=0.0111 v(vccp)=18 v(vaout)=0.0696 v(xu1:lat)=0 v(xu1:dst)=0 v(fla)=1.67e-06 v(k)=9.59 i(lsrc)=-0.0482 v(isen)=5.17e-12
+  20 ms v(bus)=302 v(out)=9.53e-08 v(line)=0.917 v(css)=0.0984 v(delay)=0.0109 v(vccp)=18 v(vaout)=0.0667 v(xu1:lat)=0 v(xu1:dst)=0 v(fla)=3.24e-07 v(k)=9.59 i(lsrc)=0.0483 v(isen)=5.19e-12
+  30 ms v(bus)=312 v(out)=2.98e-08 v(line)=0.957 v(css)=0.0984 v(delay)=0.0106 v(vccp)=18 v(vaout)=0.0628 v(xu1:lat)=0 v(xu1:dst)=0 v(fla)=3.25e-07 v(k)=9.59 i(lsrc)=-0.0483 v(isen)=5.19e-12
+  40 ms v(bus)=316 v(out)=8.68e-09 v(line)=0.974 v(css)=0.0984 v(delay)=0.0104 v(vccp)=18 v(vaout)=0.0584 v(xu1:lat)=0 v(xu1:dst)=0 v(fla)=3.24e-07 v(k)=9.59 i(lsrc)=0.0483 v(isen)=5.19e-12
+  50 ms v(bus)=318 v(out)=2.2e-09 v(line)=0.983 v(css)=0.0984 v(delay)=0.0101 v(vccp)=18 v(vaout)=0.054 v(xu1:lat)=0 v(xu1:dst)=0 v(fla)=3.23e-07 v(k)=9.59 i(lsrc)=-0.0483 v(isen)=5.19e-12
+  60 ms v(bus)=319 v(out)=1.09e-10 v(line)=0.989 v(css)=0.0984 v(delay)=0.00988 v(vccp)=18 v(vaout)=0.0498 v(xu1:lat)=0 v(xu1:dst)=0 v(fla)=3.23e-07 v(k)=9.59 i(lsrc)=0.0483 v(isen)=5.19e-12
+  80 ms v(bus)=321 v(out)=-7.25e-10 v(line)=0.994 v(css)=0.0984 v(delay)=0.00942 v(vccp)=18 v(vaout)=0.042 v(xu1:lat)=0 v(xu1:dst)=0 v(fla)=3.23e-07 v(k)=9.59 i(lsrc)=0.0483 v(isen)=5.19e-12
+ 100 ms v(bus)=322 v(out)=-1.04e-09 v(line)=0.997 v(css)=0.0984 v(delay)=0.00898 v(vccp)=18 v(vaout)=0.0354 v(xu1:lat)=0 v(xu1:dst)=0 v(fla)=3.23e-07 v(k)=9.59 i(lsrc)=0.0483 v(isen)=5.19e-12
+ 119 ms v(bus)=322 v(out)=-1.14e-09 v(line)=0.999 v(css)=0.0984 v(delay)=0.00859 v(vccp)=18 v(vaout)=0.0299 v(xu1:lat)=0 v(xu1:dst)=0 v(fla)=3.23e-07 v(k)=9.59 i(lsrc)=0.0458 v(isen)=5.19e-12
+bus max 321.95489501953125

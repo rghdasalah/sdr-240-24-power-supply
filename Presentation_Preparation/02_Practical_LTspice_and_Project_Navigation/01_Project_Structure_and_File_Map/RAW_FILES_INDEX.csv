@@ -1,0 +1,259 @@
+raw_path_in_original_project,size_MB,status
+Results/Archive/S2_run1_parallel_20261203/aborted_partial/S2_T00_R6020PNJ_c1.raw,22,ARCHIVE (Phase 1 aborted/early runs)
+Results/Archive/S2_run1_parallel_20261203/aborted_partial/S2_T00_UPSC600_c1.raw,3,ARCHIVE (Phase 1 aborted/early runs)
+Results/Archive/S2_run1_parallel_20261203/aborted_partial/S2_T02_Startup_c1.raw,98,ARCHIVE (Phase 1 aborted/early runs)
+Results/Archive/S2_run1_parallel_20261203/diagnostics/DIAG_115_probe.raw,2,ARCHIVE (Phase 1 aborted/early runs)
+Results/Archive/S2_run1_parallel_20261203/diagnostics/DIAG_115_probe_1p0ms.raw,5,ARCHIVE (Phase 1 aborted/early runs)
+Results/Archive/S2_run1_parallel_20261203/diagnostics/DIAG_115_probe_1p5ms.raw,7,ARCHIVE (Phase 1 aborted/early runs)
+Results/Archive/S2_run1_parallel_20261203/diagnostics/DIAG_aff_free_0.raw,1,ARCHIVE (Phase 1 aborted/early runs)
+Results/Archive/S2_run1_parallel_20261203/diagnostics/DIAG_aff_free_3.raw,5,ARCHIVE (Phase 1 aborted/early runs)
+Results/Archive/S2_run1_parallel_20261203/diagnostics/DIAG_aff_pin2_1.raw,1,ARCHIVE (Phase 1 aborted/early runs)
+Results/Archive/S2_run1_parallel_20261203/diagnostics/DIAG_aff_pin2_2.raw,1,ARCHIVE (Phase 1 aborted/early runs)
+Results/Archive/S2_run1_parallel_20261203/diagnostics/DIAG_aff_pin2_3.raw,1,ARCHIVE (Phase 1 aborted/early runs)
+Results/Archive/S2_run1_parallel_20261203/diagnostics/DIAG_ovl_0.raw,1,ARCHIVE (Phase 1 aborted/early runs)
+Results/Archive/S2_run1_parallel_20261203/diagnostics/DIAG_ovl_1.raw,1,ARCHIVE (Phase 1 aborted/early runs)
+Results/Archive/S2_run1_parallel_20261203/diagnostics/DIAG_probe1ms_T_default.raw,5,ARCHIVE (Phase 1 aborted/early runs)
+Results/Archive/S2_run1_parallel_20261203/diagnostics/DIAG_solo5.raw,27,ARCHIVE (Phase 1 aborted/early runs)
+Results/Archive/S2_run1_parallel_20261203/diagnostics/DIAG_solo5_norm.raw,28,ARCHIVE (Phase 1 aborted/early runs)
+Results/Archive/S2_run1_parallel_20261203/diagnostics/DIAG_stag_0.raw,5,ARCHIVE (Phase 1 aborted/early runs)
+Results/Archive/S2_run1_parallel_20261203/diagnostics/DIAG_stag_1.raw,5,ARCHIVE (Phase 1 aborted/early runs)
+Results/Archive/S2_run1_parallel_20261203/diagnostics/DIAG_stag_2.raw,5,ARCHIVE (Phase 1 aborted/early runs)
+Results/Archive/S2_run1_parallel_20261203/diagnostics/DIAG_stag_3.raw,5,ARCHIVE (Phase 1 aborted/early runs)
+Results/Archive/S2_run1_parallel_20261203/S2_T01_Steady_c4_alt_COMPLETE.raw,718,ARCHIVE (Phase 1 aborted/early runs)
+Results/Archive/S2_run2_before_ovpfix_20261203/S2_T02_Startup_c1.raw,898,ARCHIVE (Phase 1 aborted/early runs)
+Results/Archive/S2_run2_before_ovpfix_20261203/S2_T02_Startup_c2.raw,1008,ARCHIVE (Phase 1 aborted/early runs)
+Results/Archive/S2_run2_before_ovpfix_20261203/S2_T03_LoadStep_c1.raw,884,ARCHIVE (Phase 1 aborted/early runs)
+Results/Archive/S2_run2_before_ovpfix_20261203/S2_T03_LoadStep_c2.raw,896,ARCHIVE (Phase 1 aborted/early runs)
+Results/Archive/S2_run2_before_ovpfix_20261203/S2_T03_LoadStep_c3.raw,727,ARCHIVE (Phase 1 aborted/early runs)
+Results/Archive/S2_run2_before_ovpfix_20261203/S2_T03_LoadStep_c4.raw,722,ARCHIVE (Phase 1 aborted/early runs)
+Simulation/S1_FrontEnd/S1_T01_Inrush.raw,101,HIST (Phase 1)
+Simulation/S1_FrontEnd/S1_T02_Leakage.raw,66,HIST (Phase 1)
+Simulation/S1_FrontEnd/S1_T03_SwitchOn.raw,326,HIST (Phase 1)
+Simulation/S2_PFC/B/B_REG_T01c2.raw,693,FINAL
+Simulation/S2_PFC/B/B_T02b_c1.raw,431,FINAL
+Simulation/S2_PFC/B/B_T02b_c2.raw,522,FINAL
+Simulation/S2_PFC/B/B_T02c_c1.raw,503,FINAL
+Simulation/S2_PFC/B/B_T02c_c2.raw,548,FINAL
+Simulation/S2_PFC/B/B_T02d_c1.raw,475,FINAL
+Simulation/S2_PFC/B/B_T02d_c2.raw,528,FINAL
+Simulation/S2_PFC/B/B_T03b_115.raw,1261,FINAL
+Simulation/S2_PFC/B/B_T03b_88.raw,1261,FINAL
+Simulation/S2_PFC/B/B_T03c_88.raw,1261,FINAL
+Simulation/S2_PFC/B/B_T18_brownout.raw,2128,FINAL
+Simulation/S2_PFC/B/B_T18b_brownout.raw,2048,FINAL
+Simulation/S2_PFC/B/B_T20_dc124.raw,688,FINAL
+Simulation/S2_PFC/B/B_T20_dc370.raw,711,FINAL
+Simulation/S2_PFC/B/B_T21_115_47.raw,739,FINAL
+Simulation/S2_PFC/B/B_T21_230_47.raw,750,FINAL
+Simulation/S2_PFC/B/B_T21_230_63.raw,560,FINAL
+Simulation/S2_PFC/Characterization/C1_supply_osc.raw,480,HIST (Phase 1)
+Simulation/S2_PFC/Characterization/C2_multiplier.raw,76,HIST (Phase 1)
+Simulation/S2_PFC/Characterization/C3_thresholds.raw,444,HIST (Phase 1)
+Simulation/S2_PFC/Characterization/C4_softstart.raw,309,HIST (Phase 1)
+Simulation/S2_PFC/S2_T00_R6020PNJ_c1.raw,594,HIST (Phase 1)
+Simulation/S2_PFC/S2_T00_UPSC600_c1.raw,576,HIST (Phase 1)
+Simulation/S2_PFC/S2_T01_Steady_c1.raw,580,HIST (Phase 1)
+Simulation/S2_PFC/S2_T01_Steady_c2.raw,706,HIST (Phase 1)
+Simulation/S2_PFC/S2_T01_Steady_c3.raw,581,HIST (Phase 1)
+Simulation/S2_PFC/S2_T01_Steady_c4.raw,718,HIST (Phase 1)
+Simulation/S2_PFC/S2_T02_Startup_c1.raw,982,HIST (Phase 1)
+Simulation/S2_PFC/S2_T02_Startup_c2.raw,1150,HIST (Phase 1)
+Simulation/S2_PFC/S2_T03_LoadStep_c1.raw,974,HIST (Phase 1)
+Simulation/S2_PFC/S2_T03_LoadStep_c2.raw,962,HIST (Phase 1)
+Simulation/S2_PFC/S2_T03_LoadStep_c3.raw,801,HIST (Phase 1)
+Simulation/S2_PFC/S2_T03_LoadStep_c4.raw,768,HIST (Phase 1)
+Simulation/S3_LLC/C/C1_U1a.raw,3,FINAL
+Simulation/S3_LLC/C/C1_U1b.raw,5,FINAL
+Simulation/S3_LLC/C/C1_U2.raw,550,FINAL
+Simulation/S3_LLC/C/C1_U3.raw,45,FINAL
+Simulation/S3_LLC/C/C1_U4.raw,16,FINAL
+Simulation/S3_LLC/C/C1_U5.raw,15,FINAL
+Simulation/S3_LLC/C/C1_U6.raw,13,FINAL
+Simulation/S3_LLC/C/C1_U7.raw,59,FINAL
+Simulation/S3_LLC/C/C2_a_full.raw,411,FINAL
+Simulation/S3_LLC/C/C2_b2_noload.raw,1539,FINAL
+Simulation/S3_LLC/C/C2_b3_noload_133.raw,2589,FINAL
+Simulation/S3_LLC/C/C2_b3_noload_169.raw,2600,FINAL
+Simulation/S3_LLC/C/C2_b4_noload_sby.raw,2538,FINAL
+Simulation/S3_LLC/C/C2_b_noload.raw,2275,FINAL
+Simulation/S3_LLC/C/C2_c_300v.raw,510,FINAL
+Simulation/S3_LLC/C/C2_d2_01a.raw,3082,FINAL
+Simulation/S3_LLC/C/C2_d3_01a.raw,2586,FINAL
+Simulation/S3_LLC/C/C2_g6_step.raw,2680,FINAL
+Simulation/S3_LLC/C/C2_s_smoke.raw,43,FINAL
+Simulation/S3_LLC/C/C4_e1_ramp.raw,1277,FINAL
+Simulation/S3_LLC/C/C4_e1b_ovl.raw,516,FINAL
+Simulation/S3_LLC/C/C4_e2_cc12.raw,1773,FINAL
+Simulation/S3_LLC/C/C4_e2s_aw.raw,851,FINAL
+Simulation/S3_LLC/C/C4_e2s_aw_sby.raw,126,FINAL
+Simulation/S3_LLC/C/C4_e2s_css22.raw,826,FINAL
+Simulation/S3_LLC/C/C4_e2s_css47.raw,832,FINAL
+Simulation/S3_LLC/C/C4_e2s_sby.raw,866,FINAL
+Simulation/S3_LLC/C/C4_e2s_short.raw,851,FINAL
+Simulation/S3_LLC/C/C4_e3b_ovp10.raw,816,FINAL
+Simulation/S3_LLC/C/C4_p0_full.raw,605,FINAL
+Simulation/S3_LLC/C/C4_p1_300v.raw,701,FINAL
+Simulation/S3_LLC/C/C4_s_smoke.raw,107,FINAL
+Simulation/S3_LLC/C/C4t_t1_ovl13.raw,1,FINAL
+Simulation/S3_LLC/C/C4t_t2_r4.raw,1,FINAL
+Simulation/S3_LLC/C/C4t_t3_cc.raw,1,FINAL
+Simulation/S3_LLC/C/C4t_t5_dok.raw,3,FINAL
+Simulation/S3_LLC/Characterization/C5_coss.raw,6,HIST (Phase 1)
+Simulation/S3_LLC/Characterization/C8_plant_op1_100.raw,23,HIST (Phase 1)
+Simulation/S3_LLC/Characterization/C8_plant_op1_1000.raw,6,HIST (Phase 1)
+Simulation/S3_LLC/Characterization/C8_plant_op1_10000.raw,5,HIST (Phase 1)
+Simulation/S3_LLC/Characterization/C8_plant_op1_2000.raw,5,HIST (Phase 1)
+Simulation/S3_LLC/Characterization/C8_plant_op1_300.raw,10,HIST (Phase 1)
+Simulation/S3_LLC/Characterization/C8_plant_op1_5000.raw,5,HIST (Phase 1)
+Simulation/S3_LLC/Characterization/C8_plant_op2_100.raw,23,HIST (Phase 1)
+Simulation/S3_LLC/Characterization/C8_plant_op2_1000.raw,6,HIST (Phase 1)
+Simulation/S3_LLC/Characterization/C8_plant_op2_10000.raw,5,HIST (Phase 1)
+Simulation/S3_LLC/Characterization/C8_plant_op2_2000.raw,5,HIST (Phase 1)
+Simulation/S3_LLC/Characterization/C8_plant_op2_300.raw,10,HIST (Phase 1)
+Simulation/S3_LLC/Characterization/C8_plant_op2_5000.raw,5,HIST (Phase 1)
+Simulation/S3_LLC/Characterization/C8_plant_op3_100.raw,42,HIST (Phase 1)
+Simulation/S3_LLC/Characterization/C8_plant_op3_1000.raw,17,HIST (Phase 1)
+Simulation/S3_LLC/Characterization/C8_plant_op3_10000.raw,15,HIST (Phase 1)
+Simulation/S3_LLC/Characterization/C8_plant_op3_2000.raw,15,HIST (Phase 1)
+Simulation/S3_LLC/Characterization/C8_plant_op3_300.raw,23,HIST (Phase 1)
+Simulation/S3_LLC/Characterization/C8_plant_op3_5000.raw,15,HIST (Phase 1)
+Simulation/S3_LLC/Characterization/C8_plant_op4_100.raw,29,HIST (Phase 1)
+Simulation/S3_LLC/Characterization/C8_plant_op4_1000.raw,8,HIST (Phase 1)
+Simulation/S3_LLC/Characterization/C8_plant_op4_10000.raw,6,HIST (Phase 1)
+Simulation/S3_LLC/Characterization/C8_plant_op4_2000.raw,6,HIST (Phase 1)
+Simulation/S3_LLC/Characterization/C8_plant_op4_300.raw,13,HIST (Phase 1)
+Simulation/S3_LLC/Characterization/C8_plant_op4_5000.raw,6,HIST (Phase 1)
+Simulation/S3_LLC/Characterization/C8_plant_op5_100.raw,73,HIST (Phase 1)
+Simulation/S3_LLC/Characterization/C8_plant_op5_1000.raw,40,HIST (Phase 1)
+Simulation/S3_LLC/Characterization/C8_plant_op5_10000.raw,38,HIST (Phase 1)
+Simulation/S3_LLC/Characterization/C8_plant_op5_2000.raw,38,HIST (Phase 1)
+Simulation/S3_LLC/Characterization/C8_plant_op5_300.raw,48,HIST (Phase 1)
+Simulation/S3_LLC/Characterization/C8_plant_op5_5000.raw,38,HIST (Phase 1)
+Simulation/S3_LLC/S3_T04_c1.raw,1149,HIST (Phase 1)
+Simulation/S3_LLC/S3_T04_c2.raw,1236,HIST (Phase 1)
+Simulation/S3_LLC/S3_T04_c3.raw,778,HIST (Phase 1)
+Simulation/S3_LLC/S3_T04_c3_noload_long.raw,101,HIST (Phase 1)
+Simulation/S3_LLC/S3_T04_c4.raw,208,HIST (Phase 1)
+Simulation/S3_LLC/S3_T04_probe100k.raw,59,HIST (Phase 1)
+Simulation/S3_LLC/S3b/smoke_100pct.raw,70,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t08_000.raw,457,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t08_000_cz33.raw,453,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t08_010.raw,388,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t08_010_cz33.raw,391,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t08_050.raw,176,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t08_050_cz33.raw,176,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t08_100.raw,175,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t08_100_cz33.raw,174,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t08_start.raw,1050,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t09_28v.raw,195,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t10_step.raw,176,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_001_cz33_100.raw,422,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_001_cz33_1000.raw,302,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_001_cz33_200.raw,423,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_001_cz33_30.raw,762,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_001_cz33_500.raw,324,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_001_cz33_60.raw,528,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_010_100.raw,187,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_010_1000.raw,119,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_010_10000.raw,104,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_010_200.raw,146,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_010_2000.raw,108,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_010_20000.raw,104,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_010_4000.raw,103,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_010_500.raw,143,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_010_7000.raw,104,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_010_cz33_100.raw,187,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_010_cz33_1000.raw,122,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_010_cz33_2000.raw,106,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_010_cz33_300.raw,174,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_010_cz33_4000.raw,103,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_010_cz33_500.raw,141,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_050_100.raw,103,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_050_1000.raw,48,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_050_10000.raw,41,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_050_200.raw,69,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_050_2000.raw,41,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_050_20000.raw,42,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_050_4000.raw,41,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_050_500.raw,62,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_050_7000.raw,41,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_100_100.raw,102,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_100_1000.raw,48,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_100_10000.raw,41,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_100_200.raw,68,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_100_2000.raw,41,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_100_20000.raw,42,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_100_4000.raw,41,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_100_500.raw,61,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_100_7000.raw,41,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_100_cz33_100.raw,102,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_100_cz33_1000.raw,48,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_100_cz33_10000.raw,41,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_100_cz33_2000.raw,41,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_100_cz33_4000.raw,41,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_100_cz33_500.raw,61,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_100_cz33_7000.raw,41,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_300v_100.raw,130,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_300v_1000.raw,61,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_300v_10000.raw,53,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_300v_200.raw,87,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_300v_2000.raw,52,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_300v_20000.raw,52,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_300v_4000.raw,53,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_300v_500.raw,78,HIST (Phase 1)
+Simulation/S3_LLC/S3b/t11_300v_7000.raw,53,HIST (Phase 1)
+Simulation/S3_LLC/S3c/B1a.raw,32,HIST (Phase 1)
+Simulation/S3_LLC/S3c/B1b.raw,33,HIST (Phase 1)
+Simulation/S3_LLC/S3c/B1c.raw,46,HIST (Phase 1)
+Simulation/S3_LLC/S3c/B1d.raw,16,HIST (Phase 1)
+Simulation/S3_LLC/S3c/B2cc12.raw,1856,HIST (Phase 1)
+Simulation/S3_LLC/S3c/B2ccsc.raw,1856,HIST (Phase 1)
+Simulation/S3_LLC/S3c/B2ovl.raw,3171,HIST (Phase 1)
+Simulation/S3_LLC/S3c/B2ovp.raw,38,HIST (Phase 1)
+Simulation/S3_LLC/S3c/c0_reg.raw,339,HIST (Phase 1)
+Simulation/S3_LLC/S3c/c1_cal.raw,199,HIST (Phase 1)
+Simulation/S3_LLC/S3c/e1_ramp.raw,626,HIST (Phase 1)
+Simulation/S3_LLC/S3c/e1b_ovl.raw,400,HIST (Phase 1)
+Simulation/S3_LLC/S3c/e2_ref.raw,967,HIST (Phase 1)
+Simulation/S3_LLC/S3c/e3a_ovp0.raw,370,HIST (Phase 1)
+Simulation/S3_LLC/S3c/e3b_ovp10.raw,304,HIST (Phase 1)
+Simulation/S3_LLC/S3c/e4_rst.raw,704,HIST (Phase 1)
+Simulation/S3_LLC/S3c/v1_clamp9V/c0_reg.raw,339,HIST (Phase 1)
+Simulation/S3_LLC/S3c/v1_clamp9V/e1_ramp.raw,625,HIST (Phase 1)
+Simulation/S3_LLC/S3c/v1_clamp9V/e1b_ovl.raw,401,HIST (Phase 1)
+Simulation/S3_LLC/S3c/v1_clamp9V/e2_ref.raw,967,HIST (Phase 1)
+Simulation/S3_LLC/S3c/v1_clamp9V/e3a_ovp0.raw,233,HIST (Phase 1)
+Simulation/S3_LLC/S3c/v1_clamp9V/e3b_ovp10.raw,242,HIST (Phase 1)
+Simulation/S3_LLC/S3c/v1_clamp9V/e4_rst.raw,698,HIST (Phase 1)
+Simulation/S3_LLC/S3c/v2_F1/e2_ref.raw,854,HIST (Phase 1)
+Simulation/S3_LLC/S3c/v2_F1/e3b_ovp10.raw,236,HIST (Phase 1)
+Simulation/S3_LLC/S3c/v3_F2cap_stall/e2_ref.raw,797,HIST (Phase 1)
+Simulation/S4_System/A0_v1_ycap.raw,30,HIST (Phase 1)
+Simulation/S4_System/A0_v1_ycap_20ms.raw,156,HIST (Phase 1)
+Simulation/S4_System/D/D2_d0_smoke.raw,7,FINAL-DIAG
+Simulation/S4_System/D/D2_d1_230_full.raw,396,FINAL-DIAG
+Simulation/S4_System/D/D3_x0_int.raw,98,FINAL-DIAG
+Simulation/S4_System/D/D3_x1_pfc_uic.raw,85,FINAL-DIAG
+Simulation/S4_System/D/D3_x2_pfc_op.raw,107,FINAL-DIAG
+Simulation/S4_System/D/D3_x3_pfc_op_150.raw,674,FINAL-DIAG
+Simulation/S4_System/D/D3_x4_pfc_uic_ic.raw,85,FINAL-DIAG
+Simulation/S4_System/D/D3_x6_pfc_startup.raw,106,FINAL-DIAG
+Simulation/S4_System/D/D5_p0_smoke.raw,40,FINAL
+Simulation/S4_System/D/D5_p1_230_full.raw,1458,FINAL
+Simulation/S4_System/s4_0_smoke.raw,134,HIST (Phase 1)
+Simulation/S4_System/s4c_r115.raw,469,HIST (Phase 1)
+Simulation/S4_System/s4c_r230.raw,451,HIST (Phase 1)
+Simulation/S4_System/s4c_r264.raw,440,HIST (Phase 1)
+Simulation/S4_System/s4c_r88.raw,455,HIST (Phase 1)
+Simulation/S4_System/s4h_llc115.raw,698,HIST (Phase 1)
+Simulation/S4_System/s4h_llc230.raw,686,HIST (Phase 1)
+Simulation/S4_System/s4h_pfc115.raw,337,HIST (Phase 1)
+Simulation/S4_System/s4h_pfc230.raw,343,HIST (Phase 1)
+Simulation/Schematics/S3b_LLC_feedback_frozen.raw,174,VERIFY copy (GUI checks)
+Simulation/Schematics/S3c_LLC_protection_frozen.raw,339,VERIFY copy (GUI checks)
+Simulation/Schematics/S4_one_way_cascade_r230.raw,451,VERIFY copy (GUI checks)
+Simulation/Verify_GUI/e3a_ovp0.raw,369,VERIFY copy (GUI checks)
+Simulation/Verify_GUI/S1_T01_Inrush_v.raw,101,VERIFY copy (GUI checks)
+Simulation/Verify_GUI/S1_T02_Leakage_v.raw,66,VERIFY copy (GUI checks)
+Simulation/Verify_GUI/S2_T03_LoadStep_c2.raw,962,VERIFY copy (GUI checks)
+Simulation/Verify_GUI/S3b_adopted_reference.raw,174,VERIFY copy (GUI checks)

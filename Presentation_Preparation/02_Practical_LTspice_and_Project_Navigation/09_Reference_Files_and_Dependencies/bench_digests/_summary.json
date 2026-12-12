@@ -1,0 +1,581 @@
+[
+ {
+  "id": "D5_p1_230_full",
+  "p1": "01",
+  "net": "Simulation/S4_System/D/D5_p1_230_full.net",
+  "status": "FINAL",
+  "title": "Integrated final design, 230 VAC, 10 A, pre-charged",
+  "raw": "`Simulation/S4_System/D/D5_p1_230_full.raw` (1458 MB)",
+  "elapsed_s": "2073.937",
+  "includes": [
+   ".include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/Models/SDR240_models.lib",
+   ".lib LT1248.sub",
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.dio",
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.mos",
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/sub/LT1431.sub",
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/sub/PC817.sub",
+   ".include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/S4_System/D/bias/merged.nodeset",
+   ".include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/Models/L6599A_macro.sub",
+   ".lib LTC.lib",
+   ".lib LTC3.lib",
+   ".include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/S3_LLC/C/C4_secprot.sub"
+  ],
+  "tran": [
+   ".tran 0 {tstop} 0 40n"
+  ],
+  "nmeas": 49
+ },
+ {
+  "id": "D5_p0_smoke",
+  "p1": "01",
+  "net": "Simulation/S4_System/D/D5_p0_smoke.net",
+  "status": "FINAL",
+  "title": "Integrated final design, 2 ms smoke",
+  "raw": "`Simulation/S4_System/D/D5_p0_smoke.raw` (40 MB)",
+  "elapsed_s": "62.621",
+  "includes": [
+   ".include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/Models/SDR240_models.lib",
+   ".lib LT1248.sub",
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.dio",
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.mos",
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/sub/LT1431.sub",
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/sub/PC817.sub",
+   ".include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/S4_System/D/bias/merged.nodeset",
+   ".include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/Models/L6599A_macro.sub",
+   ".lib LTC.lib",
+   ".lib LTC3.lib",
+   ".include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/S3_LLC/C/C4_secprot.sub"
+  ],
+  "tran": [
+   ".tran 0 {tstop} 0 40n"
+  ],
+  "nmeas": 49
+ },
+ {
+  "id": "D2_d1_230_full",
+  "p1": "02",
+  "net": "Simulation/S4_System/D/D2_d1_230_full.net",
+  "status": "FINAL-DIAG",
+  "title": "Integrated rev 3, PFC never starts",
+  "raw": "`Simulation/S4_System/D/D2_d1_230_full.raw` (396 MB)",
+  "elapsed_s": "439.086",
+  "includes": [
+   ".include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/Models/SDR240_models.lib",
+   ".lib LT1248.sub",
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.dio",
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.mos",
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/sub/LT1431.sub",
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/sub/PC817.sub",
+   ".include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/S4_System/D/bias/merged.nodeset",
+   ".include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/Models/L6599A_macro.sub",
+   ".lib LTC.lib",
+   ".lib LTC3.lib",
+   ".include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/S3_LLC/C/C4_secprot.sub"
+  ],
+  "tran": [
+   ".tran 0 {tstop} 0 40n"
+  ],
+  "nmeas": 38
+ },
+ {
+  "id": "S1_T01_Inrush",
+  "p1": "03",
+  "net": "Simulation/S1_FrontEnd/S1_T01_Inrush.net",
+  "status": "HIST(valid)",
+  "title": "Front-end inrush, 4 stepped cases",
+  "raw": "`Simulation/S1_FrontEnd/S1_T01_Inrush.raw` (101 MB)",
+  "elapsed_s": "25.047",
+  "includes": [
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.dio",
+   ".include ../Models/SDR240_models.lib"
+  ],
+  "tran": [
+   ".tran 0 150m 0 2u"
+  ],
+  "nmeas": 9
+ },
+ {
+  "id": "S1_T02_Leakage",
+  "p1": "03",
+  "net": "Simulation/S1_FrontEnd/S1_T02_Leakage.net",
+  "status": "HIST(valid)",
+  "title": "Earth leakage",
+  "raw": "`Simulation/S1_FrontEnd/S1_T02_Leakage.raw` (66 MB)",
+  "elapsed_s": "16.066",
+  "includes": [
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.dio",
+   ".include ../Models/SDR240_models.lib"
+  ],
+  "tran": [
+   ".tran 0 200m 0 5u"
+  ],
+  "nmeas": 2
+ },
+ {
+  "id": "S2_T01_Steady_c2",
+  "p1": "04",
+  "net": "Simulation/S2_PFC/S2_T01_Steady_c2.net",
+  "status": "HIST",
+  "title": "Phase 1 PFC 230 V / 250 W steady state",
+  "raw": "`Simulation/S2_PFC/S2_T01_Steady_c2.raw` (706 MB)",
+  "elapsed_s": "324.900",
+  "includes": [
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.dio",
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.mos",
+   ".include ../Models/SDR240_models.lib",
+   ".lib LT1248.sub"
+  ],
+  "tran": [
+   ".tran 0 {tstop} {tm0} 0.2u"
+  ],
+  "nmeas": 39
+ },
+ {
+  "id": "B_REG_T01c2",
+  "p1": "04",
+  "net": "Simulation/S2_PFC/B/B_REG_T01c2.net",
+  "status": "FINAL",
+  "title": "Final PFC regression 230 V / 250 W",
+  "raw": "`Simulation/S2_PFC/B/B_REG_T01c2.raw` (693 MB)",
+  "elapsed_s": "551.799",
+  "includes": [
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.dio",
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.mos",
+   ".include ../../Models/SDR240_models.lib",
+   ".lib LT1248.sub"
+  ],
+  "tran": [
+   ".tran 0 {tstop} {tm0} 0.2u"
+  ],
+  "nmeas": 39
+ },
+ {
+  "id": "B_T02c_c1",
+  "p1": "05",
+  "net": "Simulation/S2_PFC/B/B_T02c_c1.net",
+  "status": "FINAL",
+  "title": "Final PFC start-up 230 V (Dvac)",
+  "raw": "`Simulation/S2_PFC/B/B_T02c_c1.raw` (503 MB)",
+  "elapsed_s": "266.607",
+  "includes": [
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.dio",
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.mos",
+   ".include ../../Models/SDR240_models.lib",
+   ".lib LT1248.sub"
+  ],
+  "tran": [
+   ".tran 0 {tstop} 0 0.2u"
+  ],
+  "nmeas": 12
+ },
+ {
+  "id": "B_T03c_88",
+  "p1": "06",
+  "net": "Simulation/S2_PFC/B/B_T03c_88.net",
+  "status": "FINAL",
+  "title": "Final PFC load step 88 V",
+  "raw": "`Simulation/S2_PFC/B/B_T03c_88.raw` (1261 MB)",
+  "elapsed_s": "1086.867",
+  "includes": [
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.dio",
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.mos",
+   ".include ../../Models/SDR240_models.lib",
+   ".lib LT1248.sub"
+  ],
+  "tran": [
+   ".tran 0 {tstop} {tstep-2/fline} 0.2u"
+  ],
+  "nmeas": 15
+ },
+ {
+  "id": "B_T18b_brownout",
+  "p1": "07",
+  "net": "Simulation/S2_PFC/B/B_T18b_brownout.net",
+  "status": "FINAL",
+  "title": "Brown-out 100-60-100 VAC",
+  "raw": "`Simulation/S2_PFC/B/B_T18b_brownout.raw` (2048 MB)",
+  "elapsed_s": "1191.879",
+  "includes": [
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.dio",
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.mos",
+   ".include ../../Models/SDR240_models.lib",
+   ".lib LT1248.sub"
+  ],
+  "tran": [
+   ".tran 0 {tstop} 0 0.2u"
+  ],
+  "nmeas": 13
+ },
+ {
+  "id": "S3_T04_c1",
+  "p1": "08",
+  "net": "Simulation/S3_LLC/S3_T04_c1.net",
+  "status": "HIST",
+  "title": "LLC open-loop gain sweep 400 V 100 %",
+  "raw": "`Simulation/S3_LLC/S3_T04_c1.raw` (1149 MB)",
+  "elapsed_s": "1508.777",
+  "includes": [
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.dio",
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.mos"
+  ],
+  "tran": [
+   ".tran 0 {TST} 0 40n"
+  ],
+  "nmeas": 17
+ },
+ {
+  "id": "C1_U1a",
+  "p1": "09",
+  "net": "Simulation/S3_LLC/C/C1_U1a.net",
+  "status": "FINAL",
+  "title": "L6599A macro unit test: oscillator",
+  "raw": "`Simulation/S3_LLC/C/C1_U1a.raw` (3 MB)",
+  "elapsed_s": "0.701",
+  "includes": [
+   ".include ../../Models/L6599A_macro.sub"
+  ],
+  "tran": [
+   ".tran 0 1m 0 50n"
+  ],
+  "nmeas": 6
+ },
+ {
+  "id": "C2_a_full",
+  "p1": "09",
+  "net": "Simulation/S3_LLC/C/C2_a_full.net",
+  "status": "FINAL",
+  "title": "L6599A LLC 400 V 10 A",
+  "raw": "`Simulation/S3_LLC/C/C2_a_full.raw` (411 MB)",
+  "elapsed_s": "193.627",
+  "includes": [
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.dio",
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.mos",
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/sub/LT1431.sub",
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/sub/PC817.sub",
+   ".include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/Models/L6599A_macro.sub"
+  ],
+  "tran": [
+   ".tran 0 {TST} 0 40n"
+  ],
+  "nmeas": 33
+ },
+ {
+  "id": "C2_b3_noload_169",
+  "p1": "10",
+  "net": "Simulation/S3_LLC/C/C2_b3_noload_169.net",
+  "status": "FINAL",
+  "title": "No-load burst, R_fmax 1.69k",
+  "raw": "`Simulation/S3_LLC/C/C2_b3_noload_169.raw` (2600 MB)",
+  "elapsed_s": "1376.717",
+  "includes": [
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.dio",
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.mos",
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/sub/LT1431.sub",
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/sub/PC817.sub",
+   ".include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/Models/L6599A_macro.sub"
+  ],
+  "tran": [
+   ".tran 0 {TST} 0 40n"
+  ],
+  "nmeas": 33
+ },
+ {
+  "id": "C2_g6_step",
+  "p1": "11",
+  "net": "Simulation/S3_LLC/C/C2_g6_step.net",
+  "status": "FINAL",
+  "title": "Light-load step 0.1-0.2 A",
+  "raw": "`Simulation/S3_LLC/C/C2_g6_step.raw` (2680 MB)",
+  "elapsed_s": "1598.742",
+  "includes": [
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.dio",
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.mos",
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/sub/LT1431.sub",
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/sub/PC817.sub",
+   ".include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/Models/L6599A_macro.sub"
+  ],
+  "tran": [
+   ".tran 0 {TST} 0 40n"
+  ],
+  "nmeas": 40
+ },
+ {
+  "id": "F2_100_1.69k_4000",
+  "p1": "11",
+  "net": "Simulation/S3_LLC/C/F2_100_1.69k_4000.net",
+  "status": "FINAL",
+  "title": "Loop-gain (FRA) point, full load, 4 kHz",
+  "raw": "not present (deleted or never kept)",
+  "elapsed_s": "145.171",
+  "includes": [
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.dio",
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.mos",
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/sub/LT1431.sub",
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/sub/PC817.sub",
+   ".include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/Models/L6599A_macro.sub"
+  ],
+  "tran": [
+   ".tran 0 {TST} 0 40n"
+  ],
+  "nmeas": 33
+ },
+ {
+  "id": "t10_step",
+  "p1": "11",
+  "net": "Simulation/S3_LLC/S3b/t10_step.net",
+  "status": "HIST",
+  "title": "Phase 1 LLC load step 50-100-50 %",
+  "raw": "`Simulation/S3_LLC/S3b/t10_step.raw` (176 MB)",
+  "elapsed_s": "162.751",
+  "includes": [
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.dio",
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.mos",
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/sub/LT1431.sub",
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/sub/PC817.sub"
+  ],
+  "tran": [
+   ".tran 0 {TST} 0 40n"
+  ],
+  "nmeas": 25
+ },
+ {
+  "id": "C4t_t1_ovl13",
+  "p1": "12",
+  "net": "Simulation/S3_LLC/C/C4t_t1_ovl13.net",
+  "status": "FINAL",
+  "title": "Protection timing: 13 A overload",
+  "raw": "`Simulation/S3_LLC/C/C4t_t1_ovl13.raw` (1 MB)",
+  "elapsed_s": "2.543",
+  "includes": [
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/cmp/standard.dio",
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/cmp/standard.mos",
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/sub/PC817.sub",
+   ".lib LTC.lib",
+   ".lib LTC3.lib",
+   ".include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/Models/L6599A_macro.sub",
+   ".include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/S3_LLC/C/C4_secprot.sub"
+  ],
+  "tran": [
+   ".tran 0 8.5 0 1m uic"
+  ],
+  "nmeas": 19
+ },
+ {
+  "id": "C4t_t3_cc",
+  "p1": "12",
+  "net": "Simulation/S3_LLC/C/C4t_t3_cc.net",
+  "status": "FINAL",
+  "title": "Protection timing: CC 16 A",
+  "raw": "`Simulation/S3_LLC/C/C4t_t3_cc.raw` (1 MB)",
+  "elapsed_s": "1.829",
+  "includes": [
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/cmp/standard.dio",
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/cmp/standard.mos",
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/sub/PC817.sub",
+   ".lib LTC.lib",
+   ".lib LTC3.lib",
+   ".include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/Models/L6599A_macro.sub",
+   ".include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/S3_LLC/C/C4_secprot.sub"
+  ],
+  "tran": [
+   ".tran 0 6.5 0 1m uic"
+  ],
+  "nmeas": 21
+ },
+ {
+  "id": "C4t_t4_ovp",
+  "p1": "12",
+  "net": "Simulation/S3_LLC/C/C4t_t4_ovp.net",
+  "status": "FINAL",
+  "title": "Protection timing: OVP",
+  "raw": "`Simulation/S3_LLC/C/C4t_t4_ovp.raw` (1 MB)",
+  "elapsed_s": "1.900",
+  "includes": [
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/cmp/standard.dio",
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/cmp/standard.mos",
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/sub/PC817.sub",
+   ".lib LTC.lib",
+   ".lib LTC3.lib",
+   ".include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/Models/L6599A_macro.sub",
+   ".include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/S3_LLC/C/C4_secprot.sub"
+  ],
+  "tran": [
+   ".tran 0 5.0 0 1m uic"
+  ],
+  "nmeas": 15
+ },
+ {
+  "id": "C4t_t5_dok",
+  "p1": "12",
+  "net": "Simulation/S3_LLC/C/C4t_t5_dok.net",
+  "status": "FINAL",
+  "title": "Protection timing: DC OK",
+  "raw": "`Simulation/S3_LLC/C/C4t_t5_dok.raw` (3 MB)",
+  "elapsed_s": "6.057",
+  "includes": [
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/cmp/standard.dio",
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/cmp/standard.mos",
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/sub/PC817.sub",
+   ".lib LTC.lib",
+   ".lib LTC3.lib",
+   ".include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/Models/L6599A_macro.sub",
+   ".include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/S3_LLC/C/C4_secprot.sub"
+  ],
+  "tran": [
+   ".tran 0 0.5 0 20u uic"
+  ],
+  "nmeas": 19
+ },
+ {
+  "id": "C4_p0_full",
+  "p1": "13",
+  "net": "Simulation/S3_LLC/C/C4_p0_full.net",
+  "status": "FINAL",
+  "title": "LLC + protection board, 400 V 10 A",
+  "raw": "`Simulation/S3_LLC/C/C4_p0_full.raw` (605 MB)",
+  "elapsed_s": "559.019",
+  "includes": [
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.dio",
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.mos",
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/sub/LT1431.sub",
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/sub/PC817.sub",
+   ".include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/Models/L6599A_macro.sub",
+   ".lib LTC.lib",
+   ".lib LTC3.lib",
+   ".include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/S3_LLC/C/C4_secprot.sub"
+  ],
+  "tran": [
+   ".tran 0 {TST} 0 40n"
+  ],
+  "nmeas": 48
+ },
+ {
+  "id": "C4_e3b_ovp10",
+  "p1": "13",
+  "net": "Simulation/S3_LLC/C/C4_e3b_ovp10.net",
+  "status": "FINAL",
+  "title": "Opto open at full load -> OVP",
+  "raw": "`Simulation/S3_LLC/C/C4_e3b_ovp10.raw` (816 MB)",
+  "elapsed_s": "890.755",
+  "includes": [
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.dio",
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.mos",
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/sub/LT1431.sub",
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/sub/PC817.sub",
+   ".include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/Models/L6599A_macro.sub",
+   ".lib LTC.lib",
+   ".lib LTC3.lib",
+   ".include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/S3_LLC/C/C4_secprot.sub"
+  ],
+  "tran": [
+   ".tran 0 {TST} 0 40n"
+  ],
+  "nmeas": 48
+ },
+ {
+  "id": "C4_e2_cc12",
+  "p1": "13",
+  "net": "Simulation/S3_LLC/C/C4_e2_cc12.net",
+  "status": "FINAL",
+  "title": "1.2 ohm overload, CC + hiccup (time-scaled)",
+  "raw": "`Simulation/S3_LLC/C/C4_e2_cc12.raw` (1773 MB)",
+  "elapsed_s": "2158.630",
+  "includes": [
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.dio",
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.mos",
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/sub/LT1431.sub",
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/sub/PC817.sub",
+   ".include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/Models/L6599A_macro.sub",
+   ".lib LTC.lib",
+   ".lib LTC3.lib",
+   ".include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/S3_LLC/C/C4_secprot.sub"
+  ],
+  "tran": [
+   ".tran 0 {TST} 0 40n"
+  ],
+  "nmeas": 48
+ },
+ {
+  "id": "C4_e2s_short",
+  "p1": "14",
+  "net": "Simulation/S3_LLC/C/C4_e2s_short.net",
+  "status": "FINAL",
+  "title": "10 mOhm dead short -> latch",
+  "raw": "`Simulation/S3_LLC/C/C4_e2s_short.raw` (851 MB)",
+  "elapsed_s": "655.783",
+  "includes": [
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.dio",
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.mos",
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/sub/LT1431.sub",
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/sub/PC817.sub",
+   ".include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/Models/L6599A_macro.sub",
+   ".lib LTC.lib",
+   ".lib LTC3.lib",
+   ".include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/S3_LLC/C/C4_secprot.sub"
+  ],
+  "tran": [
+   ".tran 0 {TST} 0 40n"
+  ],
+  "nmeas": 48
+ },
+ {
+  "id": "s4c_r230",
+  "p1": "15",
+  "net": "Simulation/S4_System/s4c_r230.net",
+  "status": "HIST",
+  "title": "One-way cascade 230 V",
+  "raw": "`Simulation/S4_System/s4c_r230.raw` (451 MB)",
+  "elapsed_s": "276.427",
+  "includes": [
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.dio",
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.mos",
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/sub/LT1431.sub",
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/sub/PC817.sub",
+   ".include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/S3_LLC/S3c/S3c_prot.sub"
+  ],
+  "tran": [
+   ".tran 0 {TST} 0 40n"
+  ],
+  "nmeas": 24
+ },
+ {
+  "id": "s4h_llc230",
+  "p1": "15",
+  "net": "Simulation/S4_System/s4h_llc230.net",
+  "status": "HIST",
+  "title": "Hold-up 230 V, LLC replay",
+  "raw": "`Simulation/S4_System/s4h_llc230.raw` (686 MB)",
+  "elapsed_s": "489.514",
+  "includes": [
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.dio",
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.mos",
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/sub/LT1431.sub",
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/sub/PC817.sub",
+   ".include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/S3_LLC/S3c/S3c_prot.sub"
+  ],
+  "tran": [
+   ".tran 0 {TST} 0 40n"
+  ],
+  "nmeas": 10
+ },
+ {
+  "id": "c0_reg",
+  "p1": "16",
+  "net": "Simulation/S3_LLC/S3c/c0_reg.net",
+  "status": "HIST",
+  "title": "Phase 1 behavioural LLC + protections, regression",
+  "raw": "`Simulation/S3_LLC/S3c/c0_reg.raw` (339 MB)",
+  "elapsed_s": "196.257",
+  "includes": [
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.dio",
+   ".lib C:\\Users\\pc\\AppData\\Local\\LTspice\\lib\\cmp\\standard.mos",
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/sub/LT1431.sub",
+   ".lib C:/Users/pc/AppData/Local/LTspice/lib/sub/PC817.sub",
+   ".include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/S3_LLC/S3c/S3c_prot.sub"
+  ],
+  "tran": [
+   ".tran 0 {TST} 0 40n"
+  ],
+  "nmeas": 20
+ }
+]

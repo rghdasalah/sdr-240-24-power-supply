@@ -1,0 +1,35 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S4_System\D\D3_x2_pfc_op.net
+Start Time: Wed Dec  9 14:55:22 2026
+Options:plotwinsize=0 solver=alt
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S4_System\D\D3_x2_pfc_op.net(12): Undefined model "rr2lam6s".
+DB1 L2 VRECT RR2LAM6S
+             ^^^^^^^^
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S4_System\D\D3_x2_pfc_op.net(13): Undefined model "rr2lam6s".
+DB2 RTN L2 RR2LAM6S
+           ^^^^^^^^
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S4_System\D\D3_x2_pfc_op.net(14): Undefined model "rr2lam6s".
+DB3 N1 VRECT RR2LAM6S
+             ^^^^^^^^
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S4_System\D\D3_x2_pfc_op.net(15): Undefined model "rr2lam6s".
+DB4 RTN N1 RR2LAM6S
+           ^^^^^^^^
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S4_System\D\D3_x2_pfc_op.net(19): Node or model name expected.
+
+M§QP PFC_SW GATE 0 0 SPA11N60C3
+                     ^^^^^^^^^^
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S4_System\D\D3_x2_pfc_op.net(20): Undefined model "rfuh10tf6s".
+Dboost PFC_SW BUS RFUH10TF6S
+                  ^^^^^^^^^^
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S4_System\D\D3_x2_pfc_op.net(21): Undefined model "rr2lam6s".
+Dbyp VRECT BUS RR2LAM6S
+               ^^^^^^^^
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S4_System\D\D3_x2_pfc_op.net(59): Undefined model "1n4148".
+Dvac VAOUT VSNS 1N4148
+                ^^^^^^
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S4_System\D\D3_x2_pfc_op.net(60): Undefined model "rr2lam6s".
+Dls1 L2 LS RR2LAM6S
+           ^^^^^^^^
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S4_System\D\D3_x2_pfc_op.net(61): Undefined model "rr2lam6s".
+Dls2 N1 LS RR2LAM6S
+           ^^^^^^^^

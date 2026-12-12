@@ -1,0 +1,55 @@
+source: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S4_System\s4_0_smoke.net
+elements in source: 128; drawn: 128; directives: 58
+wire segments: 526; labels: 106
+geometric check: 0 errors, 37 warnings, 14 wire crossings (no dot, not connected)
+warn  Lcm1.1: exit stub 32 px
+warn  Lcm2.1: exit stub 32 px
+warn  X§U1.5: exit stub 32 px
+warn  X§U1.10: exit stub 40 px
+warn  X§U1.16: exit stub 32 px
+warn  Rmo.1: exit stub 32 px
+warn  Riac.1: exit stub 32 px
+warn  Ren.1: wire leaves the pin against its exit direction
+warn  Ren.1: wire leaves the pin against its exit direction
+warn  Ren.2: wire leaves the pin against its exit direction
+warn  Rz.2: exit stub 32 px
+warn  Cf.1: exit stub 16 px
+warn  M§QH.2: exit stub 40 px
+warn  M§Q2.2: exit stub 40 px
+warn  RGH.2: exit stub 40 px
+warn  RGL.2: exit stub 40 px
+warn  SLED.3: exit stub 32 px
+warn  Rled.2: exit stub 32 px
+warn  Vledc.1: exit stub 32 px
+warn  X2.7: exit stub 32 px
+warn  Rzl.2: exit stub 32 px
+warn  Rlead.2: exit stub 24 px
+warn  Clead.1: exit stub 24 px
+warn  Dss.1: exit stub 32 px
+warn  Dss.2: exit stub 32 px
+warn  XP.4: exit stub 24 px
+warn  XP.5: exit stub 32 px
+warn  Rov2.1: exit stub 32 px
+warn  Rov2.2: exit stub 32 px
+warn  Bdcr.1: exit stub 24 px
+warn  Sdok.1: exit stub 32 px
+warn  Vdka.1: exit stub 32 px
+warn  Rccf.2: exit stub 32 px
+warn  Dcl1.2: exit stub 32 px
+warn  Bcch.1: exit stub 32 px
+warn  Dcl2.1: exit stub 24 px
+warn  Vccl.1: exit stub 24 px
+cross N1 x RTN at (1248, 624)
+cross RTN x VRECT at (1520, 816)
+cross PGND x GATE at (2192, 816)
+cross PGND x BUS at (2608, 816)
+cross VSNS x GATE at (2192, 1440)
+cross OVPS x GATE at (2192, 1584)
+cross VDIV x OVPS at (2400, 1440)
+cross SGND x OUT1 at (5312, 816)
+cross SGND x RTNS at (6320, 816)
+cross K x OUT1 at (6048, 1216)
+cross K x OUT1 at (6928, 1216)
+cross K x RTNS at (7296, 1216)
+cross SD x SGND at (6736, 1664)
+cross DOK x SGND at (7392, 2432)

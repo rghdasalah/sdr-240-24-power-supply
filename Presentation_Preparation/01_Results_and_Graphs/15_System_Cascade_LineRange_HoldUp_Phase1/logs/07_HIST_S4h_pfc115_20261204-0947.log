@@ -1,0 +1,28 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S4_System\s4h_pfc115.net
+Start Time: Fri Dec  4 09:43:09 2026
+Options:plotwinsize=0 solver=alt
+solver = Alternate
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 235.659 seconds.
+Total iterations: 15671200
+
+Files loaded:
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S4_System\s4h_pfc115.net
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\Models\SDR240_models.lib
+C:\Users\pc\AppData\Local\LTspice\lib\sub\LT1248.sub
+
+vbus_pre: AVG(V(BUS,PGND))=397.388643087 FROM 0.1 TO 0.133333333333
+pload_pre: AVG(V(BUS,PGND)*I(Bload))=250.000624315 FROM 0.1 TO 0.133333333333
+vbus_off: V(BUS,PGND)=398.258004338 at 0.133333333333
+vbus_10: V(BUS,PGND)=361.642834667 at 0.143333333333
+vbus_20: V(BUS,PGND)=320.880635974 at 0.153333333333
+vbus_30: V(BUS,PGND)=274.123331153 at 0.163333333333
+vbus_40: V(BUS,PGND)=217.526643555 at 0.173333333333
+pload_post: AVG(V(BUS,PGND)*I(Bload))=250.000000049 FROM 0.133333333333 TO 0.153333333333

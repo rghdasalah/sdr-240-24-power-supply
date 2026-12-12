@@ -1,0 +1,41 @@
+Version 4
+SymbolType CELL
+RECTANGLE Normal -48 16 48 304
+WINDOW 0 0 0 Bottom 2
+WINDOW 3 0 320 Top 2
+WINDOW 39 0 344 Top 2
+SYMATTR Value LT1431
+SYMATTR Prefix X
+SYMATTR Description LT1431 subcircuit; pin order = node order of the frozen netlist line (make_schematics.py)
+LINE Normal -64 64 -48 64
+PIN -64 64 LEFT 8
+PINATTR PinName COLL
+PINATTR SpiceOrder 1
+LINE Normal -64 128 -48 128
+PIN -64 128 LEFT 8
+PINATTR PinName COMP
+PINATTR SpiceOrder 2
+LINE Normal -64 192 -48 192
+PIN -64 192 LEFT 8
+PINATTR PinName K
+PINATTR SpiceOrder 3
+LINE Normal -64 256 -48 256
+PIN -64 256 LEFT 8
+PINATTR PinName RT
+PINATTR SpiceOrder 4
+LINE Normal 64 64 48 64
+PIN 64 64 RIGHT 8
+PINATTR PinName GND1
+PINATTR SpiceOrder 5
+LINE Normal 64 128 48 128
+PIN 64 128 RIGHT 8
+PINATTR PinName GND2
+PINATTR SpiceOrder 6
+LINE Normal 64 192 48 192
+PIN 64 192 RIGHT 8
+PINATTR PinName RM
+PINATTR SpiceOrder 7
+LINE Normal 64 256 48 256
+PIN 64 256 RIGHT 8
+PINATTR PinName REF
+PINATTR SpiceOrder 8

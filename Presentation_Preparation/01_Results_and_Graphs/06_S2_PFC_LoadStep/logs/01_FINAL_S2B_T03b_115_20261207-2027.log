@@ -1,0 +1,35 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S2_PFC\B\B_T03b_115.net
+Start Time: Mon Dec  7 20:12:32 2026
+Options:plotwinsize=0 solver=alt
+solver = Alternate
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 871.969 seconds.
+Total iterations: 61013093
+
+Files loaded:
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S2_PFC\B\B_T03b_115.net
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\Models\SDR240_models.lib
+C:\Users\pc\AppData\Local\LTspice\lib\sub\LT1248.sub
+
+vbus_pre: AVG(V(BUS,PGND))=397.469873235 FROM 0.1 TO 0.133333333333
+vbus_min: MIN(V(BUS,PGND))=332.023700118 FROM 0.133333333333 TO 0.666666666667
+vbus_max: MAX(V(BUS,PGND))=415.469264269 FROM 0.133333333333 TO 0.666666666667
+va_pre: AVG(V(VAOUT,PGND))=4.51471908946 FROM 0.1 TO 0.133333333333
+va_end: AVG(V(VAOUT,PGND))=5.77389020241 FROM 0.633333333333 TO 0.666666666667
+iin_pk: MAX(abs(I(Lsrc)))=3.90989303589 FROM 0.133333333333 TO 0.666666666667
+il_max: MAX(I(Lboost))=16.6479301453 FROM 0.133333333333 TO 0.666666666667
+vbus_p4: AVG(V(BUS,PGND))=350.390349858 FROM 0.166666666667 TO 0.2
+vbus_p8: AVG(V(BUS,PGND))=379.109267713 FROM 0.233333333333 TO 0.266666666667
+vbus_p12: AVG(V(BUS,PGND))=401.9854822 FROM 0.3 TO 0.333333333333
+vbus_p16: AVG(V(BUS,PGND))=404.082262349 FROM 0.366666666667 TO 0.4
+vbus_p20: AVG(V(BUS,PGND))=400.945786895 FROM 0.433333333333 TO 0.466666666667
+vbus_p24: AVG(V(BUS,PGND))=399.697438646 FROM 0.5 TO 0.533333333333
+vbus_p28: AVG(V(BUS,PGND))=399.914440565 FROM 0.566666666667 TO 0.6
+vbus_p32: AVG(V(BUS,PGND))=400.194319605 FROM 0.633333333333 TO 0.666666666667

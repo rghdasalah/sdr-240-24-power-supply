@@ -1,0 +1,27 @@
+PWL {'t_start': 0.125, 'points': 152001, 'vmin': 213.59184321212308, 'vmax': 406.54612332657746, 'vavg': 354.97490841276715}
+llc230: wall 503 s, warnings: ["WARNING: Node hol is floating and connected to current source xp:BHO.  It's .op solution is defined solely by a .ic statement.", "WARNING: Node hcc is floating and connected to current source xp:BHC.  It's .op solution is defined solely by a .ic statement.", "WARNING: Node tol is floating and connected to current source xp:BTO.  It's .op solution is defined solely by a .ic statement.", "WARNING: Node tcc is floating and connected to current source xp:BTC.  It's .op solution is defined solely by a .ic statement.", "WARNING: Node trs is floating and connected to current source xp:BTR.  It's .op solution is defined solely by a .ic statement.", 'Measurement "t_dok" FAIL\'ed', 'Measurement "bus_dok" FAIL\'ed', 'Measurement "hold_dok" FAIL\'ed']
+   vo_pre = 23.9979098623
+   pbus_pre = 248.899048961
+   t_vo1 = 0.0745166135363
+   bus_vo1 = 223.03231627
+   hold_1pct = 0.0395166135363
+   fsw_min = 55.0
+   vo_end = 23.5626334918
+pfc115: wall 238 s, warnings: none
+   vbus_pre = 397.388643087
+   pload_pre = 250.000624315
+   vbus_off = 398.258004338
+   vbus_10 = 361.642834667
+   vbus_20 = 320.880635974
+   vbus_30 = 274.123331153
+   vbus_40 = 217.526643555
+   pload_post = 250.000000049
+PWL {'t_start': 0.09833333333333333, 'points': 152001, 'vmin': 211.03203600165648, 'vmax': 407.68491692142595, 'vavg': 352.5595050918859}
+llc115: wall 435 s, warnings: ["WARNING: Node hol is floating and connected to current source xp:BHO.  It's .op solution is defined solely by a .ic statement.", "WARNING: Node hcc is floating and connected to current source xp:BHC.  It's .op solution is defined solely by a .ic statement.", "WARNING: Node tol is floating and connected to current source xp:BTO.  It's .op solution is defined solely by a .ic statement.", "WARNING: Node tcc is floating and connected to current source xp:BTC.  It's .op solution is defined solely by a .ic statement.", "WARNING: Node trs is floating and connected to current source xp:BTR.  It's .op solution is defined solely by a .ic statement.", 'Measurement "t_dok" FAIL\'ed', 'Measurement "bus_dok" FAIL\'ed', 'Measurement "hold_dok" FAIL\'ed']
+   vo_pre = 23.9970203386
+   pbus_pre = 248.590559318
+   t_vo1 = 0.0741165390729
+   bus_vo1 = 223.095239018
+   hold_1pct = 0.0391165390729
+   fsw_min = 54.9999465942
+   vo_end = 23.3587761286

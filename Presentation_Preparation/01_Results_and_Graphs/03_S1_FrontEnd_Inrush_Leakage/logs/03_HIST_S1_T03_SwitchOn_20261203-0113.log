@@ -1,0 +1,152 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S1_FrontEnd\S1_T03_SwitchOn.net
+Start Time: Thu Dec  3 01:11:26 2026
+Options:plotwinsize=0
+
+.step case=1
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step case=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step case=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step case=4
+Direct Newton iteration succeeded in finding operating point.
+
+.step case=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step case=6
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 84.170 seconds.
+Total iterations: 4394321
+
+Files loaded:
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S1_FrontEnd\S1_T03_SwitchOn.net
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\Models\SDR240_models.lib
+
+
+Measurement: vl_pk
+  step	MAX(abs(V(L)))	FROM	TO
+     1	588.26763916	0	0.11
+     2	416.190368652	0	0.11
+     3	585.343505859	0	0.11
+     4	547.602844238	0	0.11
+     5	585.414794922	0	0.11
+     6	292.522186279	0	0.11
+
+Measurement: icx_pk
+  step	MAX(abs(I(Cx1)))	FROM	TO
+     1	46.8289489746	0	0.11
+     2	33.2591247559	0	0.11
+     3	46.8289489746	0	0.11
+     4	43.7321891785	0	0.11
+     5	46.7926673889	0	0.11
+     6	23.4406452179	0	0.11
+
+Measurement: iin_pk
+  step	MAX(abs(I(Lsrc)))	FROM	TO
+     1	81.9590606689	0	0.11
+     2	58.7512817383	0	0.11
+     3	80.6070632935	0	0.11
+     4	57.8193778992	0	0.11
+     5	171.879241943	0	0.11
+     6	94.5637283325	0	0.11
+
+Measurement: ibulk_pk
+  step	MAX(I(Dbyp)+I(Lboost))	FROM	TO
+     1	54.5816178918	0	0.11
+     2	39.4952858984	0	0.11
+     3	54.4450980723	0	0.11
+     4	52.1202440262	0	0.11
+     5	147.614834726	0	0.11
+     6	82.5653089285	0	0.11
+
+Measurement: imov_pk
+  step	MAX(abs(I(Bmov)))	FROM	TO
+     1	0	0	0.11
+     2	0	0	0.11
+     3	1.2041311264	0	0.11
+     4	0	0	0.11
+     5	0	0	0.11
+     6	0	0	0.11
+
+Measurement: emov
+  step	INTEG(V(L)*I(Bmov))	FROM	TO
+     1	0	0	0.11
+     2	0	0	0.11
+     3	0.00396009473853	0	0.11
+     4	0	0	0.11
+     5	0	0	0.11
+     6	0	0	0.11
+
+Measurement: vrd1
+  step	MAX(V(VRECT,L2))	FROM	TO
+     1	323.66206336	0	0.11
+     2	323.782465875	0	0.11
+     3	323.662038207	0	0.11
+     4	323.66186136	0	0.11
+     5	336.471554756	0	0.11
+     6	172.98661232	0	0.11
+
+Measurement: vrd2
+  step	MAX(V(L2,PGND))	FROM	TO
+     1	323.899407864	0	0.11
+     2	323.973242223	0	0.11
+     3	323.899402916	0	0.11
+     4	323.899269402	0	0.11
+     5	354.472953677	0	0.11
+     6	191.887116909	0	0.11
+
+Measurement: vrd3
+  step	MAX(V(VRECT,N1))	FROM	TO
+     1	323.899421778	0	0.11
+     2	323.973250804	0	0.11
+     3	323.899409972	0	0.11
+     4	323.899281107	0	0.11
+     5	354.47294879	0	0.11
+     6	191.887116909	0	0.11
+
+Measurement: vrd4
+  step	MAX(V(N1,PGND))	FROM	TO
+     1	323.662063431	0	0.11
+     2	323.782442138	0	0.11
+     3	323.662047405	0	0.11
+     4	323.661858223	0	0.11
+     5	336.474430191	0	0.11
+     6	172.988176405	0	0.11
+
+Measurement: vbus_pk
+  step	MAX(V(BUS,PGND))	FROM	TO
+     1	322.414833069	0	0.11
+     2	322.498144031	0	0.11
+     3	322.414841056	0	0.11
+     4	322.414685965	0	0.11
+     5	351.990413666	0	0.11
+     6	189.483079433	0	0.11
+
+Measurement: i2t
+  step	INTEG(I(Lsrc)*I(Lsrc))	FROM	TO
+     1	1.8015874154	0	0.11
+     2	1.38782637083	0	0.11
+     3	1.78961244136	0	0.11
+     4	1.67754377077	0	0.11
+     5	7.1945601074	0	0.11
+     6	2.18476991883	0	0.11
+
+Measurement: tntc_start
+  step	V(T_NTC)	at
+     1	25	0.001
+     2	25	0.001
+     3	25	0.001
+     4	25	0.001
+     5	102.999023438	0.001
+     6	137.998585674	0.001

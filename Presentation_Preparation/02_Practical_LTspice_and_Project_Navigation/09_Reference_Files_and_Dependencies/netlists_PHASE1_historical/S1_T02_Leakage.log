@@ -1,0 +1,93 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S1_FrontEnd\S1_T02_Leakage.net
+Start Time: Thu Dec  3 01:11:06 2026
+Options:plotwinsize=0
+
+.step case=1
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step case=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step case=3
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 16.066 seconds.
+Total iterations: 625139
+
+Files loaded:
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S1_FrontEnd\S1_T02_Leakage.net
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\Models\SDR240_models.lib
+
+Fourier components of I(Cy1)
+step 1
+N-Period=1
+DC component:-3.87264e-09
+
+Harmonic	Frequency	 Fourier 	Normalized	 Phase  	Normalized
+ Number 	  [Hz]   	Component	 Component	[degree]	Phase [deg]
+    1   	 6.000e+01	 2.815e-04	 1.000e+00	    0.00°	    0.00°
+    2   	 1.200e+02	 7.796e-09	 2.769e-05	 -179.71°	 -179.72°
+    3   	 1.800e+02	 6.901e-09	 2.451e-05	 -163.53°	 -163.53°
+    4   	 2.400e+02	 7.607e-09	 2.702e-05	 -179.97°	 -179.97°
+    5   	 3.000e+02	 1.126e-08	 3.999e-05	  150.49°	  150.49°
+    6   	 3.600e+02	 8.105e-09	 2.879e-05	 -178.97°	 -178.98°
+    7   	 4.200e+02	 1.203e-08	 4.275e-05	 -112.67°	 -112.68°
+    8   	 4.800e+02	 7.194e-09	 2.555e-05	  179.64°	  179.64°
+    9   	 5.400e+02	 2.180e-08	 7.743e-05	  124.36°	  124.36°
+Partial Harmonic Distortion: 0.011402%
+Total Harmonic Distortion:   4.157412%
+
+step 2
+N-Period=1
+DC component:2.4709e-09
+
+Harmonic	Frequency	 Fourier 	Normalized	 Phase  	Normalized
+ Number 	  [Hz]   	Component	 Component	[degree]	Phase [deg]
+    1   	 5.000e+01	 2.346e-04	 1.000e+00	    0.00°	    0.00°
+    2   	 1.000e+02	 4.913e-09	 2.094e-05	    1.26°	    1.25°
+    3   	 1.500e+02	 6.024e-09	 2.568e-05	  -13.42°	  -13.43°
+    4   	 2.000e+02	 5.096e-09	 2.172e-05	   -3.22°	   -3.22°
+    5   	 2.500e+02	 5.001e-09	 2.132e-05	   48.53°	   48.53°
+    6   	 3.000e+02	 4.557e-09	 1.942e-05	    2.13°	    2.13°
+    7   	 3.500e+02	 1.057e-08	 4.506e-05	  -45.87°	  -45.88°
+    8   	 4.000e+02	 5.618e-09	 2.395e-05	   -3.70°	   -3.70°
+    9   	 4.500e+02	 1.222e-08	 5.207e-05	   82.62°	   82.62°
+Partial Harmonic Distortion: 0.008784%
+Total Harmonic Distortion:   3.442743%
+
+step 3
+N-Period=1
+DC component:2.52332e-09
+
+Harmonic	Frequency	 Fourier 	Normalized	 Phase  	Normalized
+ Number 	  [Hz]   	Component	 Component	[degree]	Phase [deg]
+    1   	 5.000e+01	 2.581e-04	 1.000e+00	    0.00°	    0.00°
+    2   	 1.000e+02	 4.878e-09	 1.890e-05	   -1.27°	   -1.28°
+    3   	 1.500e+02	 6.135e-09	 2.377e-05	  -14.66°	  -14.67°
+    4   	 2.000e+02	 5.144e-09	 1.993e-05	    0.45°	    0.45°
+    5   	 2.500e+02	 5.142e-09	 1.993e-05	   50.20°	   50.19°
+    6   	 3.000e+02	 4.707e-09	 1.824e-05	   -3.87°	   -3.87°
+    7   	 3.500e+02	 1.100e-08	 4.263e-05	  -46.83°	  -46.83°
+    8   	 4.000e+02	 5.446e-09	 2.110e-05	    0.63°	    0.63°
+    9   	 4.500e+02	 1.272e-08	 4.931e-05	   83.59°	   83.59°
+Partial Harmonic Distortion: 0.008212%
+Total Harmonic Distortion:   3.584843%
+
+
+Measurement: ileak_rms
+  step	RMS(I(Cy1)+I(Cy2))	FROM	TO
+     1	0.000199509084639	0.1	0.2
+     2	0.000166137726108	0.1	0.2
+     3	0.000182776171971	0.1	0.2
+
+Measurement: vin_rms
+  step	RMS(V(L))	FROM	TO
+     1	240.012260456	0.1	0.2
+     2	240.008368778	0.1	0.2
+     3	264.009227249	0.1	0.2

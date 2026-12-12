@@ -1,0 +1,54 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\C\C2_b4_noload_sby.net
+Start Time: Tue Dec  8 18:53:44 2026
+Options:solver=alt plotwinsize=0
+solver = Alternate
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 1773.644 seconds.
+Total iterations: 67945242
+
+Files loaded:
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\C\C2_b4_noload_sby.net
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\Users\pc\AppData\Local\LTspice\lib\sub\LT1431.sub
+C:\Users\pc\AppData\Local\LTspice\lib\sub\PC817.sub
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\Models\L6599A_macro.sub
+
+vo: AVG(V(OUT)-V(SGND))=24.01856017 FROM 0.05 TO 0.15
+vo_prev: AVG(V(OUT)-V(SGND))=24.0214859123 FROM -0.05 TO 0.05
+vo1: AVG(V(OUT1)-V(SGND))=24.0186077685 FROM 0.05 TO 0.15
+vo_pp: PP(V(OUT)-V(SGND))=0.0782282470015 FROM 0.05 TO 0.15
+vo_max: MAX(V(OUT)-V(SGND))=24.0573427589 FROM 0.05 TO 0.15
+vo_min: MIN(V(OUT)-V(SGND))=23.9791145119 FROM 0.05 TO 0.15
+io: AVG((V(OUT)-V(RTNS))/RL)=0.0240184881144 FROM 0.05 TO 0.15
+fsw: AVG(V(xu1:fsw))=150.414492924 FROM 0.05 TO 0.15
+fsw_min: MIN(V(xu1:fsw))=115.817306519 FROM 0.05 TO 0.15
+fsw_max: MAX(V(xu1:fsw))=187.589599609 FROM 0.05 TO 0.15
+bur_max: MAX(V(xu1:bur))=1 FROM 0.05 TO 0.15
+bur_avg: AVG(V(xu1:bur))=0.31703077121 FROM 0.05 TO 0.15
+ik: AVG(I(Rled))=0.00108845223217 FROM 0.05 TO 0.15
+vk: AVG(V(K)-V(SGND))=6.07501171808 FROM 0.05 TO 0.15
+vk_min: MIN(V(K)-V(SGND))=5.39150330879 FROM 0.05 TO 0.15
+vk_max: MAX(V(K)-V(SGND))=6.74222514283 FROM 0.05 TO 0.15
+ibus: AVG(I(VBUS))=-0.00189332151504 FROM 0.05 TO 0.15
+pbus: AVG(-V(BUS)*I(VBUS))=0.75608538493 FROM 0.05 TO 0.15
+ilr_pk: MAX(abs(I(Lr)))=2.21403241158 FROM 0 TO 0.15
+idss_max: MAX(I(Dss))=2.03549370781e-06 FROM 0.05 TO 0.15
+iopto: AVG(I(RFMX))=0.000571356678699 FROM 0.05 TO 0.15
+vopc_min: MIN(V(OPC))=0.657454550266 FROM 0.05 TO 0.15
+visen_max: MAX(V(ISEN))=0.00605072081089 FROM 0.05 TO 0.15
+visen_avg: AVG(V(ISEN))=0.00181263586476 FROM 0.05 TO 0.15
+ivcc: AVG(I(VVCC))=-0.0039831410025 FROM 0.05 TO 0.15
+vboot_min: MIN(V(VBOOT)-V(SW))=15.5632629395 FROM 0.05 TO 0.15
+vline: AVG(V(LINE))=1.65168804553 FROM 0.05 TO 0.15
+vdelay_max: MAX(V(DELAY))=0 FROM 0 TO 0.15
+lat_max: MAX(V(xu1:lat))=0 FROM 0 TO 0.15
+visen_pk: MAX(V(ISEN))=0.00766393868253 FROM 0 TO 0.15
+fsw_start: MAX(V(xu1:fsw))=236.017913818 FROM 0 TO 0.15
+pout: AVG((V(OUT)-V(RTNS))*(V(OUT)-V(RTNS))/RL)=0.576888242065 FROM 0.05 TO 0.15
+eta: pout/pbus=0.762993510473

@@ -1,0 +1,222 @@
+package_file,original_source,bytes,note
+09_Reference_Files_and_Dependencies/models/L6599A_macro.sub,Simulation/Models/L6599A_macro.sub,5603,model/subcircuit
+09_Reference_Files_and_Dependencies/models/SDR240_models.lib,Simulation/Models/SDR240_models.lib,2145,model/subcircuit
+09_Reference_Files_and_Dependencies/models/NTC_5R.asy,Simulation/Models/Symbols/NTC_5R.asy,620,model/subcircuit
+09_Reference_Files_and_Dependencies/models/C4_secprot.sub,Simulation/S3_LLC/C/C4_secprot.sub,2990,model/subcircuit
+09_Reference_Files_and_Dependencies/models/S3c_prot.sub,Simulation/S3_LLC/S3c/S3c_prot.sub,3698,model/subcircuit
+09_Reference_Files_and_Dependencies/netlists_FINAL/D5_p1_230_full.net,Simulation/S4_System/D/D5_p1_230_full.net,8470,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/D5_p1_230_full.log,Simulation/S4_System/D/D5_p1_230_full.log,6790,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/D5_p0_smoke.net,Simulation/S4_System/D/D5_p0_smoke.net,8443,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/D5_p0_smoke.log,Simulation/S4_System/D/D5_p0_smoke.log,6846,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/B_REG_T01c2.net,Simulation/S2_PFC/B/B_REG_T01c2.net,6637,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/B_REG_T01c2.log,Simulation/S2_PFC/B/B_REG_T01c2.log,5935,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/B_T02c_c1.net,Simulation/S2_PFC/B/B_T02c_c1.net,3919,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/B_T02c_c1.log,Simulation/S2_PFC/B/B_T02c_c1.log,1477,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/B_T02c_c2.net,Simulation/S2_PFC/B/B_T02c_c2.net,3919,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/B_T02c_c2.log,Simulation/S2_PFC/B/B_T02c_c2.log,1502,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/B_T03c_88.net,Simulation/S2_PFC/B/B_T03c_88.net,4359,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/B_T03c_88.log,Simulation/S2_PFC/B/B_T03c_88.log,1826,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/B_T18b_brownout.net,Simulation/S2_PFC/B/B_T18b_brownout.net,5096,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/B_T18b_brownout.log,Simulation/S2_PFC/B/B_T18b_brownout.log,1337,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/B_T21_230_47.net,Simulation/S2_PFC/B/B_T21_230_47.net,5868,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/B_T21_230_47.log,Simulation/S2_PFC/B/B_T21_230_47.log,6660,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/B_T20_dc124.net,Simulation/S2_PFC/B/B_T20_dc124.net,5783,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/B_T20_dc124.log,Simulation/S2_PFC/B/B_T20_dc124.log,3059,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/C1_U1a.net,Simulation/S3_LLC/C/C1_U1a.net,955,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/C1_U1a.log,Simulation/S3_LLC/C/C1_U1a.log,865,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/C1_U7.net,Simulation/S3_LLC/C/C1_U7.net,883,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/C1_U7.log,Simulation/S3_LLC/C/C1_U7.log,712,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/C2_a_full.net,Simulation/S3_LLC/C/C2_a_full.net,5398,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/C2_a_full.log,Simulation/S3_LLC/C/C2_a_full.log,2606,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/C2_c_300v.net,Simulation/S3_LLC/C/C2_c_300v.net,5414,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/C2_c_300v.log,Simulation/S3_LLC/C/C2_c_300v.log,2606,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/C2_b3_noload_169.net,Simulation/S3_LLC/C/C2_b3_noload_169.net,5393,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/C2_b3_noload_169.log,Simulation/S3_LLC/C/C2_b3_noload_169.log,2648,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/C2_b3_noload_133.net,Simulation/S3_LLC/C/C2_b3_noload_133.net,5393,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/C2_b3_noload_133.log,Simulation/S3_LLC/C/C2_b3_noload_133.log,2645,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/C2_g6_step.net,Simulation/S3_LLC/C/C2_g6_step.net,5927,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/C2_g6_step.log,Simulation/S3_LLC/C/C2_g6_step.log,3052,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/F2_100_1.69k_4000.net,Simulation/S3_LLC/C/F2_100_1.69k_4000.net,5422,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/F2_100_1.69k_4000.log,Simulation/S3_LLC/C/F2_100_1.69k_4000.log,2677,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/C4_p0_full.net,Simulation/S3_LLC/C/C4_p0_full.net,6819,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/C4_p0_full.log,Simulation/S3_LLC/C/C4_p0_full.log,37074,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/C4_p1_300v.net,Simulation/S3_LLC/C/C4_p1_300v.net,6835,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/C4_p1_300v.log,Simulation/S3_LLC/C/C4_p1_300v.log,10899,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/C4_e1_ramp.net,Simulation/S3_LLC/C/C4_e1_ramp.net,6878,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/C4_e1_ramp.log,Simulation/S3_LLC/C/C4_e1_ramp.log,1749962,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/C4_e2_cc12.net,Simulation/S3_LLC/C/C4_e2_cc12.net,6869,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/C4_e2_cc12.log,Simulation/S3_LLC/C/C4_e2_cc12.log,3517,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/C4_e3b_ovp10.net,Simulation/S3_LLC/C/C4_e3b_ovp10.net,6847,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/C4_e3b_ovp10.log,Simulation/S3_LLC/C/C4_e3b_ovp10.log,3541,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/C4_e2s_short.net,Simulation/S3_LLC/C/C4_e2s_short.net,6848,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/C4_e2s_short.log,Simulation/S3_LLC/C/C4_e2s_short.log,3539,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/C4t_t1_ovl13.net,Simulation/S3_LLC/C/C4t_t1_ovl13.net,2277,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/C4t_t1_ovl13.log,Simulation/S3_LLC/C/C4t_t1_ovl13.log,1716,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/C4t_t2_r4.net,Simulation/S3_LLC/C/C4t_t2_r4.net,2325,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/C4t_t2_r4.log,Simulation/S3_LLC/C/C4t_t2_r4.log,1698,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/C4t_t3_cc.net,Simulation/S3_LLC/C/C4t_t3_cc.net,2340,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/C4t_t3_cc.log,Simulation/S3_LLC/C/C4t_t3_cc.log,1784,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/C4t_t4_ovp.net,Simulation/S3_LLC/C/C4t_t4_ovp.net,2248,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/C4t_t4_ovp.log,Simulation/S3_LLC/C/C4t_t4_ovp.log,1606,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/C4t_t5_dok.net,Simulation/S3_LLC/C/C4t_t5_dok.net,2440,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/C4t_t5_dok.log,Simulation/S3_LLC/C/C4t_t5_dok.log,1805,FINAL design bench
+09_Reference_Files_and_Dependencies/netlists_FINAL/bias/merged.nodeset,Simulation/S4_System/D/bias/merged.nodeset,3656,D5 dependency (.include)
+09_Reference_Files_and_Dependencies/netlists_FINAL_DIAG/D2_d1_230_full.net,Simulation/S4_System/D/D2_d1_230_full.net,7872,FINAL-DIAG (start-up diagnosis)
+09_Reference_Files_and_Dependencies/netlists_FINAL_DIAG/D2_d1_230_full.log,Simulation/S4_System/D/D2_d1_230_full.log,6580,FINAL-DIAG (start-up diagnosis)
+09_Reference_Files_and_Dependencies/netlists_FINAL_DIAG/D3_x3_pfc_op_150.net,Simulation/S4_System/D/D3_x3_pfc_op_150.net,2714,FINAL-DIAG (start-up diagnosis)
+09_Reference_Files_and_Dependencies/netlists_FINAL_DIAG/D3_x3_pfc_op_150.log,Simulation/S4_System/D/D3_x3_pfc_op_150.log,803,FINAL-DIAG (start-up diagnosis)
+09_Reference_Files_and_Dependencies/netlists_FINAL_DIAG/D3_x1_pfc_uic.net,Simulation/S4_System/D/D3_x1_pfc_uic.net,2714,FINAL-DIAG (start-up diagnosis)
+09_Reference_Files_and_Dependencies/netlists_FINAL_DIAG/D3_x1_pfc_uic.log,Simulation/S4_System/D/D3_x1_pfc_uic.log,727,FINAL-DIAG (start-up diagnosis)
+09_Reference_Files_and_Dependencies/netlists_PHASE1_historical/S1_T01_Inrush.net,Simulation/S1_FrontEnd/S1_T01_Inrush.net,2040,HIST (Phase 1)
+09_Reference_Files_and_Dependencies/netlists_PHASE1_historical/S1_T01_Inrush.log,Simulation/S1_FrontEnd/S1_T01_Inrush.log,2445,HIST (Phase 1)
+09_Reference_Files_and_Dependencies/netlists_PHASE1_historical/S1_T02_Leakage.net,Simulation/S1_FrontEnd/S1_T02_Leakage.net,1698,HIST (Phase 1)
+09_Reference_Files_and_Dependencies/netlists_PHASE1_historical/S1_T02_Leakage.log,Simulation/S1_FrontEnd/S1_T02_Leakage.log,3558,HIST (Phase 1)
+09_Reference_Files_and_Dependencies/netlists_PHASE1_historical/S2_T01_Steady_c2.net,Simulation/S2_PFC/S2_T01_Steady_c2.net,5979,HIST (Phase 1)
+09_Reference_Files_and_Dependencies/netlists_PHASE1_historical/S2_T01_Steady_c2.log,Simulation/S2_PFC/S2_T01_Steady_c2.log,5943,HIST (Phase 1)
+09_Reference_Files_and_Dependencies/netlists_PHASE1_historical/S3_T04_c1.net,Simulation/S3_LLC/S3_T04_c1.net,2535,HIST (Phase 1)
+09_Reference_Files_and_Dependencies/netlists_PHASE1_historical/S3_T04_c1.log,Simulation/S3_LLC/S3_T04_c1.log,10998,HIST (Phase 1)
+09_Reference_Files_and_Dependencies/netlists_PHASE1_historical/t08_100_cz33.net,Simulation/S3_LLC/S3b/t08_100_cz33.net,3434,HIST (Phase 1)
+09_Reference_Files_and_Dependencies/netlists_PHASE1_historical/t08_100_cz33.log,Simulation/S3_LLC/S3b/t08_100_cz33.log,1810,HIST (Phase 1)
+09_Reference_Files_and_Dependencies/netlists_PHASE1_historical/t10_step.net,Simulation/S3_LLC/S3b/t10_step.net,3838,HIST (Phase 1)
+09_Reference_Files_and_Dependencies/netlists_PHASE1_historical/t10_step.log,Simulation/S3_LLC/S3b/t10_step.log,2105,HIST (Phase 1)
+09_Reference_Files_and_Dependencies/netlists_PHASE1_historical/c0_reg.net,Simulation/S3_LLC/S3c/c0_reg.net,5058,HIST (Phase 1)
+09_Reference_Files_and_Dependencies/netlists_PHASE1_historical/c0_reg.log,Simulation/S3_LLC/S3c/c0_reg.log,2508,HIST (Phase 1)
+09_Reference_Files_and_Dependencies/netlists_PHASE1_historical/s4c_r230.net,Simulation/S4_System/s4c_r230.net,5425,HIST (Phase 1)
+09_Reference_Files_and_Dependencies/netlists_PHASE1_historical/s4c_r230.log,Simulation/S4_System/s4c_r230.log,2732,HIST (Phase 1)
+09_Reference_Files_and_Dependencies/netlists_PHASE1_historical/s4h_pfc230.net,Simulation/S4_System/s4h_pfc230.net,3961,HIST (Phase 1)
+09_Reference_Files_and_Dependencies/netlists_PHASE1_historical/s4h_pfc230.log,Simulation/S4_System/s4h_pfc230.log,1133,HIST (Phase 1)
+09_Reference_Files_and_Dependencies/netlists_PHASE1_historical/s4h_llc230.net,Simulation/S4_System/s4h_llc230.net,4668,HIST (Phase 1)
+09_Reference_Files_and_Dependencies/netlists_PHASE1_historical/s4h_llc230.log,Simulation/S4_System/s4h_llc230.log,1850,HIST (Phase 1)
+09_Reference_Files_and_Dependencies/schematics_asc/stage_benches/S1_T01_Inrush.asc,Simulation/S1_FrontEnd/S1_T01_Inrush.asc,5031,HIST stage schematic (Phase 1)
+09_Reference_Files_and_Dependencies/schematics_asc/stage_benches/S1_T02_Leakage.asc,Simulation/S1_FrontEnd/S1_T02_Leakage.asc,4530,HIST stage schematic (Phase 1)
+09_Reference_Files_and_Dependencies/schematics_asc/stage_benches/S1_T03_SwitchOn.asc,Simulation/S1_FrontEnd/S1_T03_SwitchOn.asc,5856,HIST stage schematic (Phase 1)
+09_Reference_Files_and_Dependencies/schematics_asc/stage_benches/S2_T01_Steady.asc,Simulation/S2_PFC/S2_T01_Steady.asc,13494,HIST stage schematic (Phase 1)
+09_Reference_Files_and_Dependencies/schematics_asc/stage_benches/S2_T02_Startup.asc,Simulation/S2_PFC/S2_T02_Startup.asc,11349,HIST stage schematic (Phase 1)
+09_Reference_Files_and_Dependencies/schematics_asc/stage_benches/S2_T03_LoadStep.asc,Simulation/S2_PFC/S2_T03_LoadStep.asc,11346,HIST stage schematic (Phase 1)
+09_Reference_Files_and_Dependencies/schematics_asc/stage_benches/S3_T04_c1.asc,Simulation/S3_LLC/S3_T04_c1.asc,5311,HIST stage schematic (Phase 1)
+09_Reference_Files_and_Dependencies/schematics_asc/Schematics_folder/SDR240_full_system.asc,Simulation/Schematics/SDR240_full_system.asc,35592,Simulation/Schematics (Phase 1 drawings)
+09_Reference_Files_and_Dependencies/schematics_asc/Schematics_folder/S3b_LLC_feedback_frozen.asc,Simulation/Schematics/S3b_LLC_feedback_frozen.asc,12949,Simulation/Schematics (Phase 1 drawings)
+09_Reference_Files_and_Dependencies/schematics_asc/Schematics_folder/S3c_LLC_protection_frozen.asc,Simulation/Schematics/S3c_LLC_protection_frozen.asc,20593,Simulation/Schematics (Phase 1 drawings)
+09_Reference_Files_and_Dependencies/schematics_asc/Schematics_folder/S4_one_way_cascade_r230.asc,Simulation/Schematics/S4_one_way_cascade_r230.asc,21262,Simulation/Schematics (Phase 1 drawings)
+09_Reference_Files_and_Dependencies/schematics_asc/Schematics_folder/LT1431_8pin.asy,Simulation/Schematics/LT1431_8pin.asy,960,Simulation/Schematics (Phase 1 drawings)
+09_Reference_Files_and_Dependencies/schematics_asc/Schematics_folder/LT1431_sys.asy,Simulation/Schematics/LT1431_sys.asy,1207,Simulation/Schematics (Phase 1 drawings)
+09_Reference_Files_and_Dependencies/schematics_asc/Schematics_folder/NTC_5R.asy,Simulation/Schematics/NTC_5R.asy,620,Simulation/Schematics (Phase 1 drawings)
+09_Reference_Files_and_Dependencies/schematics_asc/Schematics_folder/PC817_4pin.asy,Simulation/Schematics/PC817_4pin.asy,602,Simulation/Schematics (Phase 1 drawings)
+09_Reference_Files_and_Dependencies/schematics_asc/Schematics_folder/PC817_sys.asy,Simulation/Schematics/PC817_sys.asy,1180,Simulation/Schematics (Phase 1 drawings)
+09_Reference_Files_and_Dependencies/schematics_asc/Schematics_folder/S3CPROT_sys.asy,Simulation/Schematics/S3CPROT_sys.asy,1840,Simulation/Schematics (Phase 1 drawings)
+09_Reference_Files_and_Dependencies/schematics_asc/Schematics_folder/S3C_PROT_blk.asy,Simulation/Schematics/S3C_PROT_blk.asy,1488,Simulation/Schematics (Phase 1 drawings)
+09_Reference_Files_and_Dependencies/schematics_asc/Schematics_folder/README.md,Simulation/Schematics/README.md,9244,Simulation/Schematics (Phase 1 drawings)
+09_Reference_Files_and_Dependencies/schematics_asc/Schematics_folder/SDR240_full_system_verify.txt,Simulation/Schematics/SDR240_full_system_verify.txt,2027,Simulation/Schematics (Phase 1 drawings)
+09_Reference_Files_and_Dependencies/schematics_asc/Schematics_folder/SDR240_full_system_layout_check.txt,Simulation/Schematics/SDR240_full_system_layout_check.txt,1952,Simulation/Schematics (Phase 1 drawings)
+09_Reference_Files_and_Dependencies/schematics_asc/Schematics_folder/verify_report.txt,Simulation/Schematics/verify_report.txt,2125,Simulation/Schematics (Phase 1 drawings)
+09_Reference_Files_and_Dependencies/scripts_reference_only/ltspice_run.py,Simulation/Tools/ltspice_run.py,3244,script (read for understanding; do not run during the presentation)
+09_Reference_Files_and_Dependencies/scripts_reference_only/export_waveforms.py,Simulation/Tools/export_waveforms.py,7526,script (read for understanding; do not run during the presentation)
+09_Reference_Files_and_Dependencies/scripts_reference_only/rawstream.py,Simulation/Tools/rawstream.py,4648,script (read for understanding; do not run during the presentation)
+09_Reference_Files_and_Dependencies/scripts_reference_only/rawplot.py,Simulation/Tools/rawplot.py,6630,script (read for understanding; do not run during the presentation)
+09_Reference_Files_and_Dependencies/scripts_reference_only/asc_builder.py,Simulation/Tools/asc_builder.py,10466,script (read for understanding; do not run during the presentation)
+09_Reference_Files_and_Dependencies/scripts_reference_only/build_D.py,Simulation/S4_System/D/build_D.py,9137,script (read for understanding; do not run during the presentation)
+09_Reference_Files_and_Dependencies/scripts_reference_only/build_D5.py,Simulation/S4_System/D/build_D5.py,2528,script (read for understanding; do not run during the presentation)
+09_Reference_Files_and_Dependencies/scripts_reference_only/bias_D2.py,Simulation/S4_System/D/bias_D2.py,3343,script (read for understanding; do not run during the presentation)
+09_Reference_Files_and_Dependencies/scripts_reference_only/run_D.py,Simulation/S4_System/D/run_D.py,5840,script (read for understanding; do not run during the presentation)
+09_Reference_Files_and_Dependencies/scripts_reference_only/launch_D.ps1,Simulation/S4_System/D/launch_D.ps1,1224,script (read for understanding; do not run during the presentation)
+09_Reference_Files_and_Dependencies/scripts_reference_only/zvs_C2.py,Simulation/S3_LLC/C/zvs_C2.py,2577,script (read for understanding; do not run during the presentation)
+09_Reference_Files_and_Dependencies/scripts_reference_only/fra_C2.py,Simulation/S3_LLC/C/fra_C2.py,3796,script (read for understanding; do not run during the presentation)
+09_Reference_Files_and_Dependencies/scripts_reference_only/fra_C2.json,Simulation/S3_LLC/C/fra_C2.json,8575,script (read for understanding; do not run during the presentation)
+09_Reference_Files_and_Dependencies/scripts_reference_only/run_C.py,Simulation/S3_LLC/C/run_C.py,5751,script (read for understanding; do not run during the presentation)
+09_Reference_Files_and_Dependencies/scripts_reference_only/launch_C.ps1,Simulation/S3_LLC/C/launch_C.ps1,1224,script (read for understanding; do not run during the presentation)
+09_Reference_Files_and_Dependencies/docs/SDR240_schematic_FINAL_KiCad.pdf,Hardware/Outputs/SDR240_schematic.pdf,557649,document
+09_Reference_Files_and_Dependencies/docs/RunKits_README.md,RunKits/README.md,5199,document
+09_Reference_Files_and_Dependencies/docs/Waveforms_README.md,Results/Waveforms/README.md,1558,document
+09_Reference_Files_and_Dependencies/docs/GUI_verification_20261204.md,Results/Verification/GUI_verification_20261204.md,10395,document
+09_Reference_Files_and_Dependencies/docs/SUBMISSION_INDEX.md,SUBMISSION_INDEX.md,3826,document
+09_Reference_Files_and_Dependencies/docs/PROGRESS_FINAL.md,PROGRESS_FINAL.md,13279,document
+09_Reference_Files_and_Dependencies/docs/PROGRESS_C.md,Simulation/S3_LLC/C/PROGRESS_C.md,5462,document
+03_Running_Existing_Simulations/RunKits_copy/1_S1_FrontEnd/NTC_5R.asy,RunKits/1_S1_FrontEnd/NTC_5R.asy,620,run kit (self-contained)
+03_Running_Existing_Simulations/RunKits_copy/1_S1_FrontEnd/S1_T01_Inrush.asc,RunKits/1_S1_FrontEnd/S1_T01_Inrush.asc,5021,run kit (self-contained)
+03_Running_Existing_Simulations/RunKits_copy/1_S1_FrontEnd/S1_T02_Leakage.asc,RunKits/1_S1_FrontEnd/S1_T02_Leakage.asc,4520,run kit (self-contained)
+03_Running_Existing_Simulations/RunKits_copy/1_S1_FrontEnd/S1_T03_SwitchOn.asc,RunKits/1_S1_FrontEnd/S1_T03_SwitchOn.asc,5846,run kit (self-contained)
+03_Running_Existing_Simulations/RunKits_copy/1_S1_FrontEnd/SDR240_models.lib,RunKits/1_S1_FrontEnd/SDR240_models.lib,2145,run kit (self-contained)
+03_Running_Existing_Simulations/RunKits_copy/2_S2_PFC/NTC_5R.asy,RunKits/2_S2_PFC/NTC_5R.asy,620,run kit (self-contained)
+03_Running_Existing_Simulations/RunKits_copy/2_S2_PFC/S2_T01_Steady.asc,RunKits/2_S2_PFC/S2_T01_Steady.asc,13484,run kit (self-contained)
+03_Running_Existing_Simulations/RunKits_copy/2_S2_PFC/S2_T02_Startup.asc,RunKits/2_S2_PFC/S2_T02_Startup.asc,11339,run kit (self-contained)
+03_Running_Existing_Simulations/RunKits_copy/2_S2_PFC/S2_T03_LoadStep.asc,RunKits/2_S2_PFC/S2_T03_LoadStep.asc,11336,run kit (self-contained)
+03_Running_Existing_Simulations/RunKits_copy/2_S2_PFC/SDR240_models.lib,RunKits/2_S2_PFC/SDR240_models.lib,2145,run kit (self-contained)
+03_Running_Existing_Simulations/RunKits_copy/3_S3_LLC_behavioural/LT1431_8pin.asy,RunKits/3_S3_LLC_behavioural/LT1431_8pin.asy,960,run kit (self-contained)
+03_Running_Existing_Simulations/RunKits_copy/3_S3_LLC_behavioural/PC817_4pin.asy,RunKits/3_S3_LLC_behavioural/PC817_4pin.asy,602,run kit (self-contained)
+03_Running_Existing_Simulations/RunKits_copy/3_S3_LLC_behavioural/S3b_LLC_feedback_frozen.asc,RunKits/3_S3_LLC_behavioural/S3b_LLC_feedback_frozen.asc,12865,run kit (self-contained)
+03_Running_Existing_Simulations/RunKits_copy/3_S3_LLC_behavioural/S3c_LLC_protection_frozen.asc,RunKits/3_S3_LLC_behavioural/S3c_LLC_protection_frozen.asc,20448,run kit (self-contained)
+03_Running_Existing_Simulations/RunKits_copy/3_S3_LLC_behavioural/S3c_prot.sub,RunKits/3_S3_LLC_behavioural/S3c_prot.sub,3637,run kit (self-contained)
+03_Running_Existing_Simulations/RunKits_copy/3_S3_LLC_behavioural/S3C_PROT_blk.asy,RunKits/3_S3_LLC_behavioural/S3C_PROT_blk.asy,1488,run kit (self-contained)
+03_Running_Existing_Simulations/RunKits_copy/4_S3_LLC_L6599A/C2_a_full.net,RunKits/4_S3_LLC_L6599A/C2_a_full.net,5027,run kit (self-contained)
+03_Running_Existing_Simulations/RunKits_copy/4_S3_LLC_L6599A/C4_e2_cc12.net,RunKits/4_S3_LLC_L6599A/C4_e2_cc12.net,6421,run kit (self-contained)
+03_Running_Existing_Simulations/RunKits_copy/4_S3_LLC_L6599A/C4_p0_full.net,RunKits/4_S3_LLC_L6599A/C4_p0_full.net,6371,run kit (self-contained)
+03_Running_Existing_Simulations/RunKits_copy/4_S3_LLC_L6599A/C4_secprot.sub,RunKits/4_S3_LLC_L6599A/C4_secprot.sub,2990,run kit (self-contained)
+03_Running_Existing_Simulations/RunKits_copy/4_S3_LLC_L6599A/C4t_t1_ovl13.net,RunKits/4_S3_LLC_L6599A/C4t_t1_ovl13.net,1975,run kit (self-contained)
+03_Running_Existing_Simulations/RunKits_copy/4_S3_LLC_L6599A/C4t_t3_cc.net,RunKits/4_S3_LLC_L6599A/C4t_t3_cc.net,2036,run kit (self-contained)
+03_Running_Existing_Simulations/RunKits_copy/4_S3_LLC_L6599A/C4t_t4_ovp.net,RunKits/4_S3_LLC_L6599A/C4t_t4_ovp.net,1949,run kit (self-contained)
+03_Running_Existing_Simulations/RunKits_copy/4_S3_LLC_L6599A/C4t_t5_dok.net,RunKits/4_S3_LLC_L6599A/C4t_t5_dok.net,2140,run kit (self-contained)
+03_Running_Existing_Simulations/RunKits_copy/4_S3_LLC_L6599A/L6599A_macro.sub,RunKits/4_S3_LLC_L6599A/L6599A_macro.sub,5603,run kit (self-contained)
+03_Running_Existing_Simulations/RunKits_copy/5_S4_System/bus_r230.pwl,RunKits/5_S4_System/bus_r230.pwl,2085109,run kit (self-contained)
+03_Running_Existing_Simulations/RunKits_copy/5_S4_System/LT1431_8pin.asy,RunKits/5_S4_System/LT1431_8pin.asy,960,run kit (self-contained)
+03_Running_Existing_Simulations/RunKits_copy/5_S4_System/PC817_4pin.asy,RunKits/5_S4_System/PC817_4pin.asy,602,run kit (self-contained)
+03_Running_Existing_Simulations/RunKits_copy/5_S4_System/S3c_prot.sub,RunKits/5_S4_System/S3c_prot.sub,3637,run kit (self-contained)
+03_Running_Existing_Simulations/RunKits_copy/5_S4_System/S3C_PROT_blk.asy,RunKits/5_S4_System/S3C_PROT_blk.asy,1488,run kit (self-contained)
+03_Running_Existing_Simulations/RunKits_copy/5_S4_System/S4_one_way_cascade_r230.asc,RunKits/5_S4_System/S4_one_way_cascade_r230.asc,21057,run kit (self-contained)
+03_Running_Existing_Simulations/RunKits_copy/_validation/validate2_20261209-0100.log,RunKits/_validation/validate2_20261209-0100.log,14337,run kit (self-contained)
+03_Running_Existing_Simulations/RunKits_copy/_validation/validate3_T02.log,RunKits/_validation/validate3_T02.log,1579,run kit (self-contained)
+03_Running_Existing_Simulations/RunKits_copy/_validation/validate_20261209-0029.log,RunKits/_validation/validate_20261209-0029.log,576,run kit (self-contained)
+03_Running_Existing_Simulations/RunKits_copy/README.md,RunKits/README.md,5199,run kit (self-contained)
+03_Running_Existing_Simulations/RunKits_copy/run_kit.py,RunKits/run_kit.py,3051,run kit (self-contained)
+02_Opening_and_Navigating_LTspice/images/LTspice_full_system_sheet_PHASE1/fs_comp_zoom.png,Presentation/assets/ltspice/fs_comp_zoom.png,52195,screenshot of SDR240_full_system.asc (Phase 1 model)
+02_Opening_and_Navigating_LTspice/images/LTspice_full_system_sheet_PHASE1/fs_feedback.png,Presentation/assets/ltspice/fs_feedback.png,77950,screenshot of SDR240_full_system.asc (Phase 1 model)
+02_Opening_and_Navigating_LTspice/images/LTspice_full_system_sheet_PHASE1/fs_llc_ctrl.png,Presentation/assets/ltspice/fs_llc_ctrl.png,65532,screenshot of SDR240_full_system.asc (Phase 1 model)
+02_Opening_and_Navigating_LTspice/images/LTspice_full_system_sheet_PHASE1/fs_llc_tank.png,Presentation/assets/ltspice/fs_llc_tank.png,58434,screenshot of SDR240_full_system.asc (Phase 1 model)
+02_Opening_and_Navigating_LTspice/images/LTspice_full_system_sheet_PHASE1/fs_overview.png,Presentation/assets/ltspice/fs_overview.png,127250,screenshot of SDR240_full_system.asc (Phase 1 model)
+02_Opening_and_Navigating_LTspice/images/LTspice_full_system_sheet_PHASE1/fs_pfc_ctrl.png,Presentation/assets/ltspice/fs_pfc_ctrl.png,68164,screenshot of SDR240_full_system.asc (Phase 1 model)
+02_Opening_and_Navigating_LTspice/images/LTspice_full_system_sheet_PHASE1/fs_pfc_power.png,Presentation/assets/ltspice/fs_pfc_power.png,64792,screenshot of SDR240_full_system.asc (Phase 1 model)
+02_Opening_and_Navigating_LTspice/images/LTspice_full_system_sheet_PHASE1/fs_protection.png,Presentation/assets/ltspice/fs_protection.png,66835,screenshot of SDR240_full_system.asc (Phase 1 model)
+02_Opening_and_Navigating_LTspice/images/LTspice_full_system_sheet_PHASE1/fs_stage1.png,Presentation/assets/ltspice/fs_stage1.png,145539,screenshot of SDR240_full_system.asc (Phase 1 model)
+02_Opening_and_Navigating_LTspice/images/LTspice_full_system_sheet_PHASE1/fs_stage1_crop.png,Presentation/assets/ltspice/fs_stage1_crop.png,26719,screenshot of SDR240_full_system.asc (Phase 1 model)
+02_Opening_and_Navigating_LTspice/images/LTspice_full_system_sheet_PHASE1/fs_tx_output.png,Presentation/assets/ltspice/fs_tx_output.png,47597,screenshot of SDR240_full_system.asc (Phase 1 model)
+02_Opening_and_Navigating_LTspice/images/KiCad_schematic_FINAL/sheet_p01.png,Presentation/assets/v2/sch/p01.png,117502,render of the final KiCad schematic PDF page
+02_Opening_and_Navigating_LTspice/images/KiCad_schematic_FINAL/sheet_p02.png,Presentation/assets/v2/sch/p02.png,132957,render of the final KiCad schematic PDF page
+02_Opening_and_Navigating_LTspice/images/KiCad_schematic_FINAL/sheet_p03.png,Presentation/assets/v2/sch/p03.png,192303,render of the final KiCad schematic PDF page
+02_Opening_and_Navigating_LTspice/images/KiCad_schematic_FINAL/sheet_p04.png,Presentation/assets/v2/sch/p04.png,207723,render of the final KiCad schematic PDF page
+02_Opening_and_Navigating_LTspice/images/KiCad_schematic_FINAL/sheet_p05.png,Presentation/assets/v2/sch/p05.png,179599,render of the final KiCad schematic PDF page
+02_Opening_and_Navigating_LTspice/images/KiCad_schematic_FINAL/sheet_p06.png,Presentation/assets/v2/sch/p06.png,229128,render of the final KiCad schematic PDF page
+02_Opening_and_Navigating_LTspice/images/KiCad_schematic_FINAL/sheet_p07.png,Presentation/assets/v2/sch/p07.png,151563,render of the final KiCad schematic PDF page
+04_Waveform_Viewer_and_Graph_Extraction/LTspice_GUI_screenshots_PHASE1/wf_s1_inrush.png,Presentation/assets/ltspice/wf_s1_inrush.png,31831,LTspice waveform-window screenshot (Phase 1 deck)
+04_Waveform_Viewer_and_Graph_Extraction/LTspice_GUI_screenshots_PHASE1/wf_s2_230v.png,Presentation/assets/ltspice/wf_s2_230v.png,52823,LTspice waveform-window screenshot (Phase 1 deck)
+04_Waveform_Viewer_and_Graph_Extraction/LTspice_GUI_screenshots_PHASE1/wf_s2_startup.png,Presentation/assets/ltspice/wf_s2_startup.png,33037,LTspice waveform-window screenshot (Phase 1 deck)
+04_Waveform_Viewer_and_Graph_Extraction/LTspice_GUI_screenshots_PHASE1/wf_s3a_deadtime.png,Presentation/assets/ltspice/wf_s3a_deadtime.png,30288,LTspice waveform-window screenshot (Phase 1 deck)
+04_Waveform_Viewer_and_Graph_Extraction/LTspice_GUI_screenshots_PHASE1/wf_s3a_zvs.png,Presentation/assets/ltspice/wf_s3a_zvs.png,44278,LTspice waveform-window screenshot (Phase 1 deck)
+04_Waveform_Viewer_and_Graph_Extraction/LTspice_GUI_screenshots_PHASE1/wf_s3b_loadstep.png,Presentation/assets/ltspice/wf_s3b_loadstep.png,43846,LTspice waveform-window screenshot (Phase 1 deck)
+04_Waveform_Viewer_and_Graph_Extraction/LTspice_GUI_screenshots_PHASE1/wf_s3c_cc_short.png,Presentation/assets/ltspice/wf_s3c_cc_short.png,46119,LTspice waveform-window screenshot (Phase 1 deck)
+04_Waveform_Viewer_and_Graph_Extraction/LTspice_GUI_screenshots_PHASE1/wf_s3c_ovp_fullload.png,Presentation/assets/ltspice/wf_s3c_ovp_fullload.png,53300,LTspice waveform-window screenshot (Phase 1 deck)
+04_Waveform_Viewer_and_Graph_Extraction/LTspice_GUI_screenshots_PHASE1/wf_s3c_ovp_hiccup.png,Presentation/assets/ltspice/wf_s3c_ovp_hiccup.png,42072,LTspice waveform-window screenshot (Phase 1 deck)
+04_Waveform_Viewer_and_Graph_Extraction/LTspice_GUI_screenshots_PHASE1/wf_s3c_ovp_noload.png,Presentation/assets/ltspice/wf_s3c_ovp_noload.png,30675,LTspice waveform-window screenshot (Phase 1 deck)
+04_Waveform_Viewer_and_Graph_Extraction/LTspice_GUI_screenshots_PHASE1/wf_s4_holdup230.png,Presentation/assets/ltspice/wf_s4_holdup230.png,41963,LTspice waveform-window screenshot (Phase 1 deck)
+04_Waveform_Viewer_and_Graph_Extraction/LTspice_GUI_screenshots_PHASE1/wf_s4_r230.png,Presentation/assets/ltspice/wf_s4_r230.png,56679,LTspice waveform-window screenshot (Phase 1 deck)
+04_Waveform_Viewer_and_Graph_Extraction/target_figures_from_Phase1/D5_p1_230_full__integrated_full_load_230V.png,Results/Waveforms/D5_p1_230_full__integrated_full_load_230V.png,168829,Phase 1 package figure (target to reproduce)
+04_Waveform_Viewer_and_Graph_Extraction/target_figures_from_Phase1/D2_d1_230_full__integrated_cold_start_PFC_not_started.png,Results/Waveforms/D2_d1_230_full__integrated_cold_start_PFC_not_started.png,74751,Phase 1 package figure (target to reproduce)
+04_Waveform_Viewer_and_Graph_Extraction/target_figures_from_Phase1/B_REG_T01c2__PFC_230V_250W_steady_final.png,Results/Waveforms/B_REG_T01c2__PFC_230V_250W_steady_final.png,200649,Phase 1 package figure (target to reproduce)
+04_Waveform_Viewer_and_Graph_Extraction/target_figures_from_Phase1/B_T02c_c1__PFC_startup_230V_final_B1b.png,Results/Waveforms/B_T02c_c1__PFC_startup_230V_final_B1b.png,87960,Phase 1 package figure (target to reproduce)
+04_Waveform_Viewer_and_Graph_Extraction/target_figures_from_Phase1/B_T03c_88__PFC_loadstep_88V_final.png,Results/Waveforms/B_T03c_88__PFC_loadstep_88V_final.png,203995,Phase 1 package figure (target to reproduce)
+04_Waveform_Viewer_and_Graph_Extraction/target_figures_from_Phase1/B_T18b__AC_brownout_final.png,Results/Waveforms/B_T18b__AC_brownout_final.png,210153,Phase 1 package figure (target to reproduce)
+04_Waveform_Viewer_and_Graph_Extraction/target_figures_from_Phase1/C2_a_full__L6599A_LLC_400V_10A.png,Results/Waveforms/C2_a_full__L6599A_LLC_400V_10A.png,90970,Phase 1 package figure (target to reproduce)
+04_Waveform_Viewer_and_Graph_Extraction/target_figures_from_Phase1/C2_b3_noload_169__no_load_burst_Rfmax_1k69_PASS.png,Results/Waveforms/C2_b3_noload_169__no_load_burst_Rfmax_1k69_PASS.png,108112,Phase 1 package figure (target to reproduce)
+04_Waveform_Viewer_and_Graph_Extraction/target_figures_from_Phase1/C2_g6_step__light_load_step_0p1_0p2A.png,Results/Waveforms/C2_g6_step__light_load_step_0p1_0p2A.png,119403,Phase 1 package figure (target to reproduce)
+04_Waveform_Viewer_and_Graph_Extraction/target_figures_from_Phase1/C4_p0_full__L6599A_LLC_with_protection_10A.png,Results/Waveforms/C4_p0_full__L6599A_LLC_with_protection_10A.png,71260,Phase 1 package figure (target to reproduce)
+04_Waveform_Viewer_and_Graph_Extraction/target_figures_from_Phase1/C4_e3b_ovp10__opto_open_OVP_hiccup.png,Results/Waveforms/C4_e3b_ovp10__opto_open_OVP_hiccup.png,90109,Phase 1 package figure (target to reproduce)
+04_Waveform_Viewer_and_Graph_Extraction/target_figures_from_Phase1/C4_e2_cc12__1p2ohm_overload_CC_hiccup_TIMESCALED.png,Results/Waveforms/C4_e2_cc12__1p2ohm_overload_CC_hiccup_TIMESCALED.png,172109,Phase 1 package figure (target to reproduce)
+04_Waveform_Viewer_and_Graph_Extraction/target_figures_from_Phase1/C4_e2s_short__dead_short_LATCH_limitation.png,Results/Waveforms/C4_e2s_short__dead_short_LATCH_limitation.png,53072,Phase 1 package figure (target to reproduce)
+09_Reference_Files_and_Dependencies/result_tables/S1_results.md,Results/Tables/S1_results.md,2749,result table
+09_Reference_Files_and_Dependencies/result_tables/S2_design_calculations.md,Results/Tables/S2_design_calculations.md,7512,result table
+09_Reference_Files_and_Dependencies/result_tables/S2_results.md,Results/Tables/S2_results.md,8817,result table
+09_Reference_Files_and_Dependencies/result_tables/S3_design_calculations.md,Results/Tables/S3_design_calculations.md,11695,result table
+09_Reference_Files_and_Dependencies/result_tables/S3a_results.md,Results/Tables/S3a_results.md,9116,result table
+09_Reference_Files_and_Dependencies/result_tables/S3b_loop_design.md,Results/Tables/S3b_loop_design.md,8067,result table
+09_Reference_Files_and_Dependencies/result_tables/S3b_loop_options.md,Results/Tables/S3b_loop_options.md,1544,result table
+09_Reference_Files_and_Dependencies/result_tables/S3b_results.md,Results/Tables/S3b_results.md,5615,result table
+09_Reference_Files_and_Dependencies/result_tables/S3c_results.md,Results/Tables/S3c_results.md,1556,result table
+09_Reference_Files_and_Dependencies/result_tables/S4_results.md,Results/Tables/S4_results.md,4701,result table

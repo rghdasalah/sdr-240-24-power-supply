@@ -1,0 +1,121 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S4_System\D\D2_d1_230_full.net
+Start Time: Wed Dec  9 14:28:44 2026
+Options:gminsteps=0 srcsteps=0 plotwinsize=0 solver=alt
+solver = Alternate
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration failed to find operating point.
+Gmin stepping method for .op point skipped.
+Source stepping method for .op point skipped.
+Gmin stepping method for .op point skipped.
+Source stepping method for .op point skipped.
+Pseudo Transient failed to find the operating point at 27.9341 s
+Pseudo Transient level 2 failed to find the operating point at 27.9986 s
+Trouble finding operating point....skipping operating point for Transient analysis.
+Total elapsed time: 439.086 seconds.
+Total iterations: 6065290
+
+Files loaded:
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S4_System\D\D2_d1_230_full.net
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\Models\SDR240_models.lib
+C:\Users\pc\AppData\Local\LTspice\lib\sub\LT1248.sub
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\Users\pc\AppData\Local\LTspice\lib\sub\LT1431.sub
+C:\Users\pc\AppData\Local\LTspice\lib\sub\PC817.sub
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S4_System\D\bias\merged.nodeset
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\Models\L6599A_macro.sub
+C:\Users\pc\AppData\Local\LTspice\lib\sub\LTC.lib
+C:\Users\pc\AppData\Local\LTspice\lib\sub\LTC3.lib
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\C\C4_secprot.sub
+
+Fourier components of I(Lsrc)
+N-Period=2
+DC component:0.000714731
+
+Harmonic	Frequency	 Fourier 	Normalized	 Phase  	Normalized
+ Number 	  [Hz]   	Component	 Component	[degree]	Phase [deg]
+    1   	 5.000e+01	 5.003e-02	 1.000e+00	   14.76°	    0.00°
+    2   	 1.000e+02	 1.431e-03	 2.861e-02	  179.29°	  164.52°
+    3   	 1.500e+02	 1.213e-02	 2.424e-01	  -91.64°	 -106.41°
+    4   	 2.000e+02	 1.405e-03	 2.808e-02	   -1.39°	  -16.15°
+    5   	 2.500e+02	 1.179e-02	 2.356e-01	   87.38°	   72.62°
+    6   	 3.000e+02	 1.346e-03	 2.691e-02	  177.97°	  163.21°
+    7   	 3.500e+02	 1.130e-02	 2.259e-01	  -93.40°	 -108.16°
+    8   	 4.000e+02	 1.271e-03	 2.541e-02	   -2.59°	  -17.35°
+    9   	 4.500e+02	 1.070e-02	 2.139e-01	   86.08°	   71.32°
+   10   	 5.000e+02	 1.179e-03	 2.356e-02	  176.93°	  162.17°
+   11   	 5.500e+02	 1.001e-02	 2.001e-01	  -94.13°	 -108.89°
+   12   	 6.000e+02	 1.074e-03	 2.147e-02	   -3.48°	  -18.24°
+   13   	 6.500e+02	 9.263e-03	 1.852e-01	   86.02°	   71.25°
+   14   	 7.000e+02	 9.603e-04	 1.920e-02	  176.16°	  161.40°
+   15   	 7.500e+02	 8.497e-03	 1.698e-01	  -93.47°	 -108.23°
+   16   	 8.000e+02	 8.409e-04	 1.681e-02	   -4.20°	  -18.96°
+   17   	 8.500e+02	 7.734e-03	 1.546e-01	   87.38°	   72.62°
+   18   	 9.000e+02	 7.184e-04	 1.436e-02	  175.37°	  160.60°
+   19   	 9.500e+02	 6.997e-03	 1.399e-01	  -91.50°	 -106.27°
+   20   	 1.000e+03	 5.960e-04	 1.191e-02	   -5.28°	  -20.04°
+   21   	 1.050e+03	 6.293e-03	 1.258e-01	   89.75°	   74.99°
+   22   	 1.100e+03	 4.754e-04	 9.503e-03	  173.66°	  158.89°
+   23   	 1.150e+03	 5.626e-03	 1.125e-01	  -89.00°	 -103.76°
+   24   	 1.200e+03	 3.591e-04	 7.179e-03	   -8.24°	  -23.00°
+   25   	 1.250e+03	 4.989e-03	 9.974e-02	   92.07°	   77.31°
+   26   	 1.300e+03	 2.489e-04	 4.975e-03	  168.11°	  153.35°
+   27   	 1.350e+03	 4.374e-03	 8.744e-02	  -87.20°	 -101.96°
+   28   	 1.400e+03	 1.480e-04	 2.958e-03	  -20.33°	  -35.10°
+   29   	 1.450e+03	 3.771e-03	 7.538e-02	   93.06°	   78.30°
+   30   	 1.500e+03	 6.640e-05	 1.327e-03	  129.84°	  115.08°
+   31   	 1.550e+03	 3.176e-03	 6.348e-02	  -87.25°	 -102.02°
+   32   	 1.600e+03	 6.533e-05	 1.306e-03	 -131.33°	 -146.09°
+   33   	 1.650e+03	 2.587e-03	 5.172e-02	   91.77°	   77.01°
+   34   	 1.700e+03	 1.251e-04	 2.500e-03	   21.07°	    6.31°
+   35   	 1.750e+03	 2.012e-03	 4.022e-02	  -89.97°	 -104.74°
+   36   	 1.800e+03	 1.804e-04	 3.607e-03	 -167.74°	 -182.50°
+   37   	 1.850e+03	 1.460e-03	 2.919e-02	   87.24°	   72.48°
+   38   	 1.900e+03	 2.228e-04	 4.453e-03	    7.56°	   -7.21°
+   39   	 1.950e+03	 9.464e-04	 1.892e-02	  -97.37°	 -112.13°
+   40   	 2.000e+03	 2.501e-04	 4.999e-03	 -175.75°	 -190.52°
+Partial Harmonic Distortion: 65.131712%
+Total Harmonic Distortion:   67.013390%
+
+pin: AVG(V(L,NEUT)*I(Lsrc))=2.07299193305 FROM 0.08 TO 0.12
+vin_rms: RMS(V(L,NEUT))=230.000262076 FROM 0.08 TO 0.12
+iin_rms: RMS(I(Lsrc))=0.042587943683 FROM 0.08 TO 0.12
+pf: Pin/(Vin_rms*Iin_rms)=0.211632620764
+iin_pk: MAX(abs(I(Lsrc)))=0.167434379458 FROM 0.08 TO 0.12
+vbus_avg: AVG(V(BUS))=321.459369511 FROM 0.08 TO 0.12
+vbus_avg0: AVG(V(BUS))=318.977663452 FROM 0.04 TO 0.08
+vbus_max: MAX(V(BUS))=321.95489502 FROM 0.08 TO 0.12
+vbus_min: MIN(V(BUS))=320.769866943 FROM 0.08 TO 0.12
+vbus_max_all: MAX(V(BUS))=321.95489502 FROM 0 TO 0.12
+va_avg: AVG(V(VAOUT))=0.0355309300369 FROM 0.08 TO 0.12
+vo: AVG(V(OUT)-V(SGND))=2.17853458938e-10 FROM 0.08 TO 0.12
+vo_avg0: AVG(V(OUT)-V(SGND))=2.08395627922e-09 FROM 0.04 TO 0.08
+vo_pp: PP(V(OUT)-V(SGND))=7.64419836767e-11 FROM 0.08 TO 0.12
+vo_max: MAX(V(OUT)-V(SGND))=2.7963289222e-10 FROM 0.08 TO 0.12
+vo_min: MIN(V(OUT)-V(SGND))=2.03190908543e-10 FROM 0.08 TO 0.12
+io: AVG((V(OUT)-V(RTNS))/RL)=-2.56297468838e-12 FROM 0.08 TO 0.12
+po: AVG((V(OUT)-V(RTNS))*(V(OUT)-V(RTNS))/RL)=1.68629650665e-22 FROM 0.08 TO 0.12
+pllc: AVG(V(BUS)*Id(Q1))=3.41428146467e-07 FROM 0.08 TO 0.12
+eta: Po/Pin=8.13460235792e-23
+eta_llc: Po/Pllc=4.93894989064e-16
+eta_fe_pfc: Pllc/Pin=1.6470307531e-07
+fsw: AVG(V(xu1:fsw))=191.79966739 FROM 0.08 TO 0.12
+fsw_min: MIN(V(xu1:fsw))=191.799667358 FROM 0.08 TO 0.12
+fsw_max: MAX(V(xu1:fsw))=191.799667358 FROM 0.08 TO 0.12
+bur_max: MAX(V(xu1:bur))=0 FROM 0.08 TO 0.12
+ilr_pk: MAX(abs(I(Lr)))=3.75453694801e-08 FROM 0.08 TO 0.12
+visen_max: MAX(V(ISEN))=1.20747621971e-11 FROM 0.08 TO 0.12
+vline_min: MIN(V(LINE))=0.994376778603 FROM 0.08 TO 0.12
+lat_max: MAX(V(xu1:lat))=0 FROM 0 TO 0.12
+dst_max: MAX(V(xu1:dst))=0 FROM 0 TO 0.12
+vdelay_max: MAX(V(DELAY))=0.0113669345155 FROM 0 TO 0.12
+fla_max: MAX(V(FLA)-V(SGND))=3.24121209427e-07 FROM 0.08 TO 0.12
+dok_min: MIN(V(DOK)-V(SGND))=3.24115188355e-07 FROM 0.08 TO 0.12
+p_vcc_pfc: AVG(-V(VCCP)*I(Vcc))=0.0325927177253 FROM 0.08 TO 0.12
+p_vcc_llc: AVG(-V(VCC)*I(VVCC))=0.0998129672542 FROM 0.08 TO 0.12
+p_vb_sec: AVG(-12*I(Vbias))=0.0159803666179 FROM 0.08 TO 0.12
+vsgnd_pp: PP(V(SGND))=3.45947048785e-10 FROM 0.08 TO 0.12
