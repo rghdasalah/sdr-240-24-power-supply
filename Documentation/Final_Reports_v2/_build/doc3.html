@@ -1,0 +1,384 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>SDR-240-24 type power supply - Final Project Report v2 (Phase 1 + Phase 2)</title><style>
+@page { size: A4; margin: 15mm 16mm 17mm 16mm; }
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { font-family: 'Segoe UI', 'Calibri', Arial, sans-serif; font-size: 9.6pt; line-height: 1.42;
+       color: #1d2730; margin: 0; }
+p { margin: 0 0 5pt 0; }
+ul, ol { margin: 2pt 0 6pt 0; padding-left: 15pt; }
+li { margin: 0 0 2.2pt 0; }
+b, strong { color: #0f2236; }
+code, .mono { font-family: 'Cascadia Mono', 'Consolas', monospace; font-size: 8.1pt; color: #24425f;
+       word-break: break-all; }
+sub, sup { font-size: 70%; line-height: 0; }
+a { color: inherit; text-decoration: none; }
+
+/* ---------- headings */
+h1 { font-size: 15.5pt; color: #fff; background: #1F3A5F; margin: 0 0 9pt 0; padding: 6pt 9pt;
+     border-radius: 2pt; break-after: avoid; page-break-after: avoid; break-before: page; font-weight: 600; }
+h1.nobreak { break-before: auto; }
+h2 { font-size: 12.2pt; color: #1F3A5F; margin: 13pt 0 5pt 0; padding-bottom: 2pt;
+     border-bottom: 1.4pt solid #2A7F8E; break-after: avoid; page-break-after: avoid; font-weight: 600; }
+h3 { font-size: 10.4pt; color: #2A7F8E; margin: 9pt 0 3pt 0; break-after: avoid; page-break-after: avoid; font-weight: 600; }
+h4 { font-size: 9.6pt; color: #1F3A5F; margin: 6pt 0 2pt 0; break-after: avoid; page-break-after: avoid; font-weight: 600; }
+.keep { break-inside: avoid; page-break-inside: avoid; }
+.pb { break-before: page; }
+.keep.card { break-after: avoid; page-break-after: avoid; }
+
+/* ---------- title block */
+.titleblock { border-top: 5pt solid #1F3A5F; padding-top: 10pt; margin-bottom: 10pt; }
+.titleblock .proj { font-size: 10pt; color: #2A7F8E; font-weight: 600; letter-spacing: .4pt; text-transform: uppercase; }
+.titleblock .t { font-size: 22pt; color: #1F3A5F; font-weight: 600; line-height: 1.15; margin: 4pt 0 4pt 0; }
+.titleblock .st { font-size: 11pt; color: #44515c; }
+
+/* ---------- tables */
+table { border-collapse: collapse; width: 100%; margin: 3pt 0 8pt 0; font-size: 8.5pt; line-height: 1.3; }
+thead { display: table-header-group; }
+tr { break-inside: avoid; page-break-inside: avoid; }
+th { background: #1F3A5F; color: #fff; font-weight: 600; text-align: left; padding: 3pt 4.5pt; vertical-align: bottom;
+     border: 0.6pt solid #1F3A5F; }
+td { padding: 2.6pt 4.5pt; border: 0.6pt solid #c9d2db; vertical-align: top; }
+tbody tr:nth-child(even) td { background: #f5f8fa; }
+td.num, th.num { text-align: right; white-space: nowrap; }
+td.c, th.c { text-align: center; }
+table.kv td:first-child { width: 27%; background: #eef2f6 !important; font-weight: 600; color: #1F3A5F; }
+table.compact { font-size: 8.1pt; }
+table.compact td { padding: 2pt 4pt; }
+tr.hl td { background: #e3f1ee !important; font-weight: 600; }
+tr.sub td { background: #e9eef3 !important; font-weight: 600; color: #1F3A5F; }
+.tcap { font-size: 8.2pt; color: #4a5763; margin: -5pt 0 8pt 0; font-style: italic; }
+
+/* ---------- chips, badges */
+.tag { display: inline-block; font-size: 6.9pt; font-weight: 700; letter-spacing: .3pt; padding: 0.4pt 3.2pt;
+       border-radius: 2pt; border: 0.6pt solid; vertical-align: 1pt; white-space: nowrap; line-height: 1.25; }
+.t-DS { color: #1F3A5F; border-color: #1F3A5F; background: #e7eef6; }
+.t-EXT { color: #4b5d6b; border-color: #8a9aa8; background: #f0f3f5; }
+.t-ASM { color: #8a5a00; border-color: #c9932e; background: #fff6e3; }
+.t-NS { color: #6b6b6b; border-color: #a5a5a5; background: #f4f4f4; }
+.t-CALC { color: #5b3f8c; border-color: #8f76bd; background: #f3eefb; }
+.t-CHAR { color: #1d6f7c; border-color: #4ea3b0; background: #e6f4f6; }
+.t-SIM { color: #1e6b33; border-color: #4f9a62; background: #e8f5ec; }
+.t-INF { color: #9a3b1a; border-color: #cf7a59; background: #fdeee7; }
+.t-BENCH { color: #444; border-color: #777; background: #ececec; }
+.badge { display: inline-block; font-weight: 700; font-size: 8pt; padding: 1.5pt 6pt; border-radius: 9pt;
+         border: 0.9pt solid; white-space: nowrap; letter-spacing: .2pt; }
+.b-PASS { color: #1f6a24; border-color: #2E7D32; background: #e8f5e9; }
+.b-PARTIAL { color: #8a4e00; border-color: #c27a14; background: #fff3df; }
+.b-FAIL { color: #b01f1f; border-color: #C62828; background: #fdecea; }
+.b-INC { color: #455a64; border-color: #78909c; background: #eceff1; }
+.v { display: inline-block; font-size: 7.2pt; font-weight: 600; padding: 0.5pt 4pt; border-radius: 2pt; white-space: nowrap; }
+.v-sim { background: #e8f5ec; color: #1e6b33; border: 0.6pt solid #4f9a62; }
+.v-part { background: #fff6e3; color: #8a5a00; border: 0.6pt solid #c9932e; }
+.v-calc { background: #f3eefb; color: #5b3f8c; border: 0.6pt solid #8f76bd; }
+.v-ds { background: #e7eef6; color: #1F3A5F; border: 0.6pt solid #1F3A5F; }
+.v-none { background: #f4f4f4; color: #666; border: 0.6pt solid #aaa; }
+.v-bench { background: #ececec; color: #444; border: 0.6pt solid #777; }
+
+/* ---------- callouts */
+.box { border-left: 3.2pt solid #2A7F8E; background: #eef6f7; padding: 5pt 8pt; margin: 4pt 0 8pt 0;
+       break-inside: avoid; page-break-inside: avoid; border-radius: 0 2pt 2pt 0; }
+.box .bt { font-weight: 700; color: #1F3A5F; margin-bottom: 2pt; font-size: 9pt; }
+.box p:last-child, .box ul:last-child { margin-bottom: 0; }
+.box.warn { border-color: #c27a14; background: #fff7e8; }
+.box.fail { border-color: #C62828; background: #fdf0ee; }
+.box.note { border-color: #78909c; background: #f2f4f6; }
+.box.key { border-color: #1F3A5F; background: #edf1f7; }
+.box.inf { border-color: #cf7a59; background: #fdf3ee; }
+
+/* ---------- equations */
+.eq { font-family: 'Cambria Math', 'Cambria', 'Times New Roman', serif; font-size: 10.6pt; background: #fafbfc;
+      border: 0.6pt solid #dde3e8; border-radius: 2pt; padding: 4pt 9pt; margin: 3pt 0 7pt 0; break-inside: avoid; }
+.eq .r { text-align: right; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.6pt; color: #6a7782; margin-top: 1pt; }
+.eq div { margin: 1.5pt 0; }
+
+/* ---------- figures */
+figure { margin: 5pt 0 9pt 0; break-inside: avoid; page-break-inside: avoid; text-align: center; }
+figure img, figure svg { max-width: 100%; display: block; margin: 0 auto; }
+figure.bordered img { border: 0.6pt solid #c9d2db; }
+figcaption { font-size: 8.2pt; color: #3c4954; text-align: left; margin-top: 3.5pt; line-height: 1.35; }
+figcaption b { color: #1F3A5F; }
+figcaption .src { display: block; color: #6a7782; font-size: 7.6pt; margin-top: 1.5pt; }
+
+/* ---------- layout */
+.cols2 { display: flex; gap: 10pt; }
+.cols2 > div { flex: 1 1 0; min-width: 0; }
+.strip { display: flex; flex-wrap: wrap; border: 0.6pt solid #c9d2db; border-radius: 2pt; margin: 3pt 0 7pt 0;
+         break-inside: avoid; }
+.strip > div { flex: 1 1 0; padding: 3pt 6pt; border-right: 0.6pt solid #c9d2db; min-width: 0; }
+.strip > div:last-child { border-right: none; }
+.strip .k { font-size: 6.9pt; color: #6a7782; text-transform: uppercase; letter-spacing: .4pt; font-weight: 600; }
+.strip .val { font-size: 8.7pt; font-weight: 600; color: #1F3A5F; }
+
+/* ---------- test card header */
+.testhead { display: flex; align-items: center; justify-content: space-between; background: #eef2f6;
+            border: 0.6pt solid #c9d2db; border-left: 4pt solid #1F3A5F; padding: 4pt 8pt; margin: 4pt 0 5pt 0;
+            break-after: avoid; page-break-after: avoid; break-inside: avoid; }
+.testhead .id { font-family: 'Cascadia Mono', Consolas, monospace; font-weight: 700; color: #2A7F8E; font-size: 9pt; }
+.testhead .nm { font-size: 11.5pt; font-weight: 600; color: #1F3A5F; }
+h2.testhead { font-size: 9.6pt; border-bottom: 0.6pt solid #c9d2db; margin: 12pt 0 5pt 0; padding: 4pt 8pt; color: #1F3A5F; }
+.testhead .id + span, .testhead .nm { font-weight: 600; }
+.sec { font-size: 8.2pt; font-weight: 700; color: #2A7F8E; text-transform: uppercase; letter-spacing: .5pt;
+       margin: 7pt 0 2pt 0; break-after: avoid; page-break-after: avoid; border-bottom: 0.5pt dotted #9fb3c2; }
+
+/* ---------- toc */
+.toc { font-size: 9.2pt; line-height: 1.36; }
+.toc .l1 { display: flex; font-weight: 600; color: #1F3A5F; margin-top: 3pt; }
+.toc .l2 { display: flex; padding-left: 16pt; color: #2b3a46; margin-top: 0; font-size: 8.7pt; }
+.toc .tt { flex: 0 1 auto; }
+.toc .dots { flex: 1 1 auto; border-bottom: 0.8pt dotted #9aa6b0; margin: 0 4pt 3.2pt 4pt; }
+.toc .pg { flex: 0 0 auto; min-width: 16pt; text-align: right; }
+
+.small { font-size: 8.3pt; color: #44515c; }
+.muted { color: #6a7782; }
+.nowrap { white-space: nowrap; }
+.legend-grid { display: grid; grid-template-columns: auto 1fr auto 1fr; gap: 2.5pt 7pt; font-size: 8.3pt; align-items: center; }
+</style></head><body>
+<div class="titleblock">
+<div class="proj">SDR-240-24 type &middot; 240 W, 24 V / 10 A DIN-rail supply with active PFC</div>
+<div class="t">Final Project Report &mdash; version 2</div>
+<div class="st">Design, LTspice simulation, integrated system simulation, hardware and mechanical files &mdash; Phase 1 and Phase 2 in one document</div>
+</div>
+<table class="kv">
+<tbody>
+<tr><td class="">Document</td><td class="">Final Project Report v2 (supersedes nothing: the Phase 1 reports 01 and 02 stay unchanged as the historical record)</td></tr>
+<tr><td class="">Revision / date</td><td class="">2.0 &mdash; 9 December 2026</td></tr>
+<tr><td class="">Design state</td><td class="">FINAL: front end + LT1248 PFC with Phase B fixes; LLC half-bridge with the ST L6599A and the real protection board; KiCad / FreeCAD v2 hardware files</td></tr>
+<tr><td class="">Evidence type</td><td class="">LTspice 26.1.1 simulation and calculation only &mdash; no hardware measurements</td></tr>
+<tr><td class="">Reference specification</td><td class="">Mean Well SDR-240-24 datasheet (target specification only; the circuit is our own design)</td></tr>
+<tr><td class="">Status</td><td class="">Academic project. Not a product; PCB and enclosure are <b>not released for fabrication or operation</b></td></tr>
+</tbody></table>
+<div class="box key"><div class="bt">Results at a glance</div>
+<ul>
+<li><b>Integrated simulation of the final design (AC line &rarr; 24 V / 10 A in one netlist):</b> final PFC + L6599A LLC + protection board at 230 VAC and full load, 120 ms from a pre-charged state: bus 399.7 V, V<sub>out</sub> 23.997 V at 9.99 A, ripple 28.0 mVp-p, PF 0.9931, &eta; 93.1 % (AC in &rarr; DC out), no protection trip. A cold start from the AC line is not simulated (model limitation I-D1, &sect;6).</li>
+<li><b>Real controller:</b> L6599A LLC 23.997 V, &eta;<sub>LLC</sub> 96.1 %, ZVS at 0.3 &micro;s dead time, no-load ripple 45.2 mVp-p (was 69 mV FAIL in Phase 1).</li>
+<li><b>Protections at real time scale:</b> overload trip 3.12 s, CC 15.5 A / 2.04 s, OVP 30.94 V, DC OK 21.56 / 22.07 V, all with auto-recovery.
+<b>Limitation:</b> a 10 m&Omega; dead short latches the controller off.</li>
+<li><b>Hardware files:</b> schematic (ERC 0), BOM, 2-layer PCB (100 % routed), Gerbers, drill, pick-and-place, fab/assembly drawings, STEP,
+own enclosure &mdash; academic, not released (necked power tracks, creepage, magnetics).</li>
+</ul></div>
+<div class="box note"><div class="bt">How to read this report</div>
+Each result carries the design version it comes from: <span class="v v-sim">CURRENT</span> = the final design, <span class="v v-part">HISTORICAL (Phase 1)</span> = the Phase 1 behavioural model, kept where it
+was not re-run. Evidence tags as in the Phase 1 reports: <b>[A]</b> datasheet, <b>[Calc]</b> calculation, <b>[Sim]</b> simulation,
+<b>[C]</b> design choice, <b>[D]</b> not specified by the datasheet.</div>
+<h2 class="pb" style="margin-top:0">Contents</h2>
+<div class="toc"><a href="#s1" class="l1"><span class="tt">1. Project summary</span><span class="dots"></span><span class="pg">3</span></a><a href="#s2" class="l1"><span class="tt">2. Specification and design approach</span><span class="dots"></span><span class="pg">4</span></a><a href="#s3" class="l1"><span class="tt">3. Final component selection</span><span class="dots"></span><span class="pg">5</span></a><a href="#s4" class="l1"><span class="tt">4. Stage design and results</span><span class="dots"></span><span class="pg">6</span></a><a href="#s4-1" class="l2"><span class="tt">4.1 Front end and PFC (S1, S2 + Phase B)</span><span class="dots"></span><span class="pg">6</span></a><a href="#s4-2" class="l2"><span class="tt">4.2 LLC power stage with the L6599A (S3 + Phase C)</span><span class="dots"></span><span class="pg">6</span></a><a href="#s4-3" class="l2"><span class="tt">4.3 Protection board (Phase C4)</span><span class="dots"></span><span class="pg">7</span></a><a href="#s5" class="l1"><span class="tt">5. System evidence in Phase 1 (historical)</span><span class="dots"></span><span class="pg">9</span></a><a href="#s6" class="l1"><span class="tt">6. Integrated simulation of the final design (Phase D)</span><span class="dots"></span><span class="pg">10</span></a><a href="#s6-1" class="l2"><span class="tt">6.1 Start-up problem: diagnosis and solution</span><span class="dots"></span><span class="pg">10</span></a><a href="#s6-2" class="l2"><span class="tt">6.2 Result: 230 VAC to 24 V / 10 A in one netlist</span><span class="dots"></span><span class="pg">10</span></a><a href="#s7" class="l1"><span class="tt">7. Requirement compliance (final)</span><span class="dots"></span><span class="pg">13</span></a><a href="#s8" class="l1"><span class="tt">8. Hardware design and manufacturing files</span><span class="dots"></span><span class="pg">14</span></a><a href="#s9" class="l1"><span class="tt">9. Mechanical design: our own enclosure</span><span class="dots"></span><span class="pg">15</span></a><a href="#s10" class="l1"><span class="tt">10. Limitations and open issues</span><span class="dots"></span><span class="pg">16</span></a><a href="#s11" class="l1"><span class="tt">11. Reproducibility, deliverables and errata</span><span class="dots"></span><span class="pg">17</span></a><a href="#s11-1" class="l2"><span class="tt">11.1 Errata to the Phase 1 reports</span><span class="dots"></span><span class="pg">17</span></a></div>
+<h1 id="s1">1. Project summary</h1>
+<p>The task was to simulate a power supply based on the Mean Well SDR-240-24 datasheet and to explain the circuit, the components, the simulation and the results. The datasheet gives the specification, not the circuit [D], so the circuit is our own design: an EMI filter and NTC inrush limiter, a CCM boost PFC with the LT1248, and an LLC half-bridge with secondary-side regulation (LT1431 + PC817) and Schottky rectification [C].</p>
+<table class="">
+<colgroup><col style="width:14%"><col style="width:16%"><col style="width:52%"><col style="width:18%"></colgroup>
+<thead><tr><th class="">Phase</th><th class="">Period</th><th class="">What was done</th><th class="">Status</th></tr></thead><tbody>
+<tr><td class="">Phase 1</td><td class="">2026-12-02 &hellip; 12-05</td><td class="">Stage designs S1&ndash;S3c with behavioural LLC controller and protections; S4 one-way cascade; reports 01/02, deck v1</td><td class=""><span class="v v-part">HISTORICAL (Phase 1)</span></td></tr>
+<tr><td class="">Phase 2 &ndash; A</td><td class="">12-07</td><td class="">Hardware mapping: real ICs selected (L6599A, keep LT1248), protection architecture (doc 13)</td><td class=""><span class="v v-sim">CURRENT</span></td></tr>
+<tr><td class="">Phase 2 &ndash; B</td><td class="">12-07</td><td class="">PFC real-part fixes: bridge/bypass diodes, anti-wind-up, brown-out (doc 14)</td><td class=""><span class="v v-sim">CURRENT</span></td></tr>
+<tr><td class="">Phase 2 &ndash; C</td><td class="">12-08</td><td class="">LLC with the L6599A macro + real protection board; dead-short limitation (doc 15)</td><td class=""><span class="v v-sim">CURRENT</span></td></tr>
+<tr><td class="">Phase 2 &ndash; D</td><td class="">12-09</td><td class="">Integrated simulation of the final design: one netlist, 230 VAC &rarr; 24 V / 10 A at full load (pre-charged steady state, &sect;6)</td><td class=""><span class="v v-sim">CURRENT</span></td></tr>
+<tr><td class="">Hardware</td><td class="">12-08 &hellip; 12-09</td><td class="">KiCad schematic, BOM, PCB, manufacturing files, drawings; FreeCAD enclosure v2 (doc 16, &sect;8&ndash;9)</td><td class=""><span class="v v-sim">CURRENT</span></td></tr>
+</tbody></table>
+<div class="box key"><b>Answer to the main question.</b> Yes, in simulation: with the real ICs every stage of the final design meets its targets (PFC: PF 0.993, 400 V bus; L6599A LLC: 23.997 V at 10 A, 43 mVp-p, ZVS; protections at real time scale), and the complete final design in <b>one integrated netlist</b> converts 230 VAC into 23.997 V at 9.99 A with PF 0.9931 and &eta; 93.1 % (&sect;6). The Phase 1 cascade covers the line range 88&ndash;264 VAC. <b>Not proven:</b> a cold start of the integrated netlist from the AC line (simulation-model limitation I-D1, &sect;6; the start-up is verified per stage), the integrated run at other line voltages, dead-short auto-recovery, OTP, thermal, EMC, safety and hardware behaviour.</div>
+<h1 id="s2">2. Specification and design approach</h1>
+<table class="">
+<colgroup><col style="width:16%"><col style="width:40%"><col style="width:44%"></colgroup>
+<thead><tr><th class="">Item</th><th class="">Target [A]</th><th class="">Design decision [C]</th></tr></thead><tbody>
+<tr><td class="">Output</td><td class="">24 V &plusmn;1 %, 10 A, 240 W, ripple &le; 50 mVp-p</td><td class="">LLC half-bridge, n = 8, Schottky rectifiers, type III loop</td></tr>
+<tr><td class="">Input</td><td class="">88&ndash;264 VAC, 47&ndash;63 Hz, 124&ndash;370 VDC, PF &gt; 0.93</td><td class="">CCM boost PFC, LT1248, 400 V bus, 180 &micro;F</td></tr>
+<tr><td class="">Efficiency</td><td class="">94 % typ.</td><td class="">ZVS LLC, low-loss PFC MOSFET chosen by simulation</td></tr>
+<tr><td class="">Inrush / leakage</td><td class="">55 A at 230 V; &lt; 1 mA</td><td class="">NTC 5 &Omega;, Y-capacitors 2.2 nF</td></tr>
+<tr><td class="">Hold-up</td><td class="">20 ms at full load</td><td class="">180 &micro;F bulk; LLC regulates down to &asymp; 223 V</td></tr>
+<tr><td class="">Protection</td><td class="">Overload &gt; 3 s, CC &gt; 150 % with 2 s shutdown, OVP 29&ndash;33 V, OTP 95 &deg;C, all auto-recovery</td><td class="">Real secondary protection board &rarr; L6599A DELAY; thermal switch &rarr; LINE</td></tr>
+<tr><td class="">Signals</td><td class="">DC OK relay</td><td class="">DC-OK comparator + relay</td></tr>
+</tbody></table>
+<p>The work was stage-gated: each stage was designed by calculation, verified on its own bench, reviewed and frozen. Phase 2 kept the Phase 1 behavioural model frozen as a golden reference and replaced, block by block, the behavioural parts by real ICs, checking each replacement against the reference (regression).</p>
+<figure><img src="../../../Documentation/00_System_Block_Diagram.svg" style="width:92%"><figcaption><b>Figure 1.</b> System block diagram (Phase 1 drawing; Phase 2 keeps the structure, replaces the LLC controller by the L6599A and the protection blocks by the real board).<span class="src">Source: Documentation/00_System_Block_Diagram.svg</span></figcaption></figure>
+<h1 id="s3">3. Final component selection</h1>
+<table class="compact">
+<colgroup><col style="width:17%"><col style="width:33%"><col style="width:29%"><col style="width:21%"></colgroup>
+<thead><tr><th class="">Function</th><th class="">Part (final)</th><th class="">Why [C]</th><th class="">Changed in Phase 2</th></tr></thead><tbody>
+<tr><td class="">Bridge rectifier</td><td class="">Vishay GBU8J (8 A, 600 V, I<sub>FSM</sub> 200 A)</td><td class="">Hot-restart surge 147.6 A [Sim]</td><td class="">Yes (was 4&times; RR2LAM6S, 50 A)</td></tr>
+<tr><td class="">Bypass diode</td><td class="">1N5408</td><td class="">Bulk pre-charge surge path</td><td class="">Yes (was RR2LAM6S)</td></tr>
+<tr><td class="">Inrush limiter</td><td class="">NTC 5 &Omega;</td><td class="">Cold inrush 54.6 A vs 55 A typ.</td><td class="">No</td></tr>
+<tr><td class="">PFC controller</td><td class="">LT1248 (average current mode)</td><td class="">Vendor LTspice model; PF 0.993</td><td class="">No (EN brown-out network added)</td></tr>
+<tr><td class="">PFC MOSFET / diode</td><td class="">SPA11N60C3 / RFUH10TF6S</td><td class="">Lowest total loss in the T00 comparison</td><td class="">No</td></tr>
+<tr><td class="">PFC inductor / bulk</td><td class="">700 &micro;H (Kool M&micro; toroid) / 180 &micro;F 450 V</td><td class="">Ripple and hold-up</td><td class="">No</td></tr>
+<tr><td class="">LLC controller</td><td class="">ST L6599A</td><td class="">Direct frequency control; burst, OCP, DELAY, LINE pins</td><td class="">Yes (was behavioural)</td></tr>
+<tr><td class="">Half-bridge MOSFETs</td><td class="">IPB65R420CFD (2&times;)</td><td class="">Fast body diode for ZVS</td><td class="">No</td></tr>
+<tr><td class="">Resonant tank</td><td class="">L<sub>r</sub> 65 &micro;H (I<sub>sat</sub> &ge; 12 A), C<sub>r</sub> 39 nF, L<sub>m</sub> 320 &micro;H, n = 8</td><td class="">FHA design, ZVS margin</td><td class="">I<sub>sat</sub> requirement added</td></tr>
+<tr><td class="">Rectifiers</td><td class="">RB238NS100 (2&times;)</td><td class="">100 V Schottky, margin at OVP</td><td class="">No</td></tr>
+<tr><td class="">Feedback</td><td class="">LT1431 + PC817, type III</td><td class="">Rejects 100 Hz ripple (|1+T| &ge; 28 dB)</td><td class="">Values adapted to the L6599A</td></tr>
+<tr><td class="">Protection board</td><td class="">LT1638, LTC6702, LT1004, PC817 fault opto</td><td class="">Real-time timers 3 s / 2 s, OVP, DC OK</td><td class="">Yes (was behavioural)</td></tr>
+<tr><td class="">Aux supply (hardware only)</td><td class="">TNY285 standby flyback, EE16</td><td class="">Keeps protections powered in a short</td><td class="">New, not simulated</td></tr>
+</tbody></table>
+<p>The full parts list (129 lines, 167 parts, manufacturer part numbers) is <code>Hardware/BOM/SDR240_BOM.csv</code>; its Evidence column separates simulated parts (113 lines) from hardware additions (16 lines).</p>
+<h1 id="s4">4. Stage design and results</h1>
+<h2 id="s4-1">4.1 Front end and PFC (S1, S2 + Phase B)</h2>
+<table class="">
+<colgroup><col style="width:46%"><col style="width:36%"><col style="width:18%"></colgroup>
+<thead><tr><th class="">Quantity</th><th class="">Result [Sim]</th><th class="">Version</th></tr></thead><tbody>
+<tr><td class="">Cold inrush 230 V (bulk-charging peak) / line peak incl. X-cap ring</td><td class="">54.6 A / 82.0 A (two quantities, G11 closed)</td><td class=""><span class="v v-sim">CURRENT</span></td></tr>
+<tr><td class="">Earth leakage at 240 VAC</td><td class="">0.200 mA</td><td class=""><span class="v v-sim">CURRENT</span></td></tr>
+<tr><td class="">PF 115 / 230 / 88 / 264 VAC</td><td class="">0.9993 / 0.9932 / 0.9995 / 0.9902</td><td class=""><span class="v v-sim">CURRENT</span></td></tr>
+<tr><td class="">DC input 124 / 370 VDC</td><td class="">bus 400.66 / 400.50 V</td><td class=""><span class="v v-sim">CURRENT</span></td></tr>
+<tr><td class="">47 / 63 Hz at 230 V</td><td class="">PF 0.9937 / 0.9904</td><td class=""><span class="v v-sim">CURRENT</span></td></tr>
+<tr><td class="">Start-up peak (anti-wind-up diode Dvac)</td><td class="">&asymp; 439 V &lt; 450 V rating</td><td class=""><span class="v v-sim">CURRENT</span></td></tr>
+<tr><td class="">Brown-out (LT1248 EN, emulated pin)</td><td class="">off &asymp; 66 VAC, on &asymp; 80 VAC; one clean restart</td><td class=""><span class="v v-sim">CURRENT</span></td></tr>
+</tbody></table>
+<figure><img src="../../../Results/Waveforms/B_REG_T01c2__PFC_230V_250W_steady_final.png" style="width:86%"><figcaption><b>Figure 2.</b> Final PFC at 230 VAC, 250 W: bus, line current, line voltage, voltage-loop output.<span class="src">Source: Results/Waveforms/B_REG_T01c2__PFC_230V_250W_steady_final.png</span></figcaption></figure>
+<h2 id="s4-2">4.2 LLC power stage with the L6599A (S3 + Phase C)</h2>
+<p>The tank (n = 8, L<sub>r</sub> 65 &micro;H, C<sub>r</sub> 39 nF, L<sub>m</sub> 320 &micro;H) is the Phase 1 design. The behavioural oscillator was replaced by our datasheet-based L6599A macro-model (oscillator, burst on STBY, soft start, two-level OCP, DELAY and LINE), unit-tested against the datasheet table [A]; no vendor LTspice model exists [D].</p>
+<table class="">
+<colgroup><col style="width:46%"><col style="width:36%"><col style="width:18%"></colgroup>
+<thead><tr><th class="">Quantity</th><th class="">Result [Sim]</th><th class="">Version</th></tr></thead><tbody>
+<tr><td class="">V<sub>out</sub> / ripple at 10 A, 400 V bus</td><td class="">23.997 V / 43 mVp-p</td><td class=""><span class="v v-sim">CURRENT</span></td></tr>
+<tr><td class="">f<sub>sw</sub> at 400 V / 300 V</td><td class="">100.9 / 67.2 kHz</td><td class=""><span class="v v-sim">CURRENT</span></td></tr>
+<tr><td class="">LLC efficiency (no core loss)</td><td class="">96.15 %</td><td class=""><span class="v v-sim">CURRENT</span></td></tr>
+<tr><td class="">ZVS with the real 0.3 &micro;s dead time</td><td class="">margin 200&ndash;219 ns</td><td class=""><span class="v v-sim">CURRENT</span></td></tr>
+<tr><td class="">Phase margin 10 A / 300 V / 0.1 A (real opto pole)</td><td class="">57&deg; @ 4.9 kHz / 63&deg; @ 3 kHz / 37&deg; @ 180 Hz</td><td class=""><span class="v v-sim">CURRENT</span></td></tr>
+<tr><td class="">No-load ripple (R5)</td><td class="">45.2 mVp-p PASS (R<sub>fmax</sub> 1.69 k&Omega;, burst &asymp; 130 kHz)</td><td class=""><span class="v v-sim">CURRENT</span></td></tr>
+<tr><td class="">No-load ripple, behavioural burst</td><td class="">69 mV window of a &asymp; 25 Hz limit cycle (&asymp; 130 mVp-p) FAIL</td><td class=""><span class="v v-part">HISTORICAL (Phase 1)</span></td></tr>
+</tbody></table>
+<figure><img src="../../../Results/Waveforms/C2_b3_noload_169__no_load_burst_Rfmax_1k69_PASS.png" style="width:80%"><figcaption><b>Figure 3.</b> No-load burst with the L6599A, R<sub>fmax</sub> 1.69 k&Omega;: 45.2 mVp-p.<span class="src">Source: Results/Waveforms/C2_b3_noload_169__no_load_burst_Rfmax_1k69_PASS.png</span></figcaption></figure>
+<h2 id="s4-3">4.3 Protection board (Phase C4)</h2>
+<table class="compact">
+<colgroup><col style="width:26%"><col style="width:30%"><col style="width:30%"><col style="width:14%"></colgroup>
+<thead><tr><th class="">Function [A]</th><th class="">Implementation [C]</th><th class="">Result [Sim]</th><th class="">Verdict</th></tr></thead><tbody>
+<tr><td class="">Overload 110&ndash;150 %: shutdown &gt; 3 s, auto-recovery (R19)</td><td class="">current monitor + overload flag &rarr; timer &rarr; fault opto &rarr; DELAY</td><td class="">trip 3.12 s, off 1.03 s, hiccup (real time scale)</td><td class=""><span class="badge b-PASS">&#10004; PASS</span></td></tr>
+<tr><td class="">&gt; 150 %: CC, shutdown after 2 s (R20)</td><td class="">LT1638 CC amplifier OR-ed into the LT1431 cathode</td><td class="">1.2 &Omega;: CC 15.5 A, trip 2.04 s, hiccup</td><td class=""><span class="badge b-PASS">&#10004; PASS</span></td></tr>
+<tr><td class="">Dead short 10 m&Omega; (R20)</td><td class="">as above</td><td class="">L6599A latches off (safe, needs power cycle)</td><td class=""><span class="badge b-PARTIAL">&#9680; PARTIAL PASS</span></td></tr>
+<tr><td class="">OVP 29&ndash;33 V (R21)</td><td class="">separate divider + LTC6702 comparator</td><td class="">30.94 V hiccup; opto open at 10 A: 30.97 V</td><td class=""><span class="badge b-PASS">&#10004; PASS</span></td></tr>
+<tr><td class="">DC OK (R24)</td><td class="">comparator + relay</td><td class="">opens 21.56 V, closes 22.07 V, no chatter</td><td class=""><span class="badge b-PASS">&#10004; PASS</span></td></tr>
+<tr><td class="">OTP 95 &deg;C (R22)</td><td class="">bimetal switch &rarr; L6599A LINE</td><td class="">designed, not simulated on the switching bench</td><td class=""><span class="badge b-INC">? INCONCLUSIVE</span></td></tr>
+</tbody></table>
+<figure><img src="../../../Results/Waveforms/C4_e3b_ovp10__opto_open_OVP_hiccup.png" style="width:80%"><figcaption><b>Figure 4.</b> Feedback opto opened at full load: OVP trips at 30.97 V and the supply hiccups (closes the Phase 1 gap O-S3c-1).<span class="src">Source: Results/Waveforms/C4_e3b_ovp10__opto_open_OVP_hiccup.png</span></figcaption></figure>
+<h1 id="s5">5. System evidence in Phase 1 (historical)</h1>
+<p>In Phase 1 the integrated PFC + LLC netlist did not run in practical time (&asymp; 58 s per simulated ms, 20,740 tolerance warnings, limitation L-S4-1). The system was therefore verified as a <b>one-way cascade</b>: the recorded PFC bus at 88, 115, 230 and 264 VAC was replayed into the frozen behavioural LLC. Results [Sim]: V<sub>out</sub> 23.998&ndash;24.000 V, ripple 24.9&ndash;29.1 mVp-p, line regulation &plusmn;0.005 %, hold-up 39.5 ms (230 V). These remain the evidence for line range and hold-up (<span class="v v-part">HISTORICAL (Phase 1)</span>).</p>
+<div class="box note"><b>Root cause of L-S4-1 (found in Phase 2, doc 13 &sect;1.3):</b> node 0 was the line neutral and the secondary ground was tied to the circuit only by 10 M&Omega;, so the solver lost its potential at rectifier commutation. The primary&ndash;secondary Y-capacitor (a real part) fixed it: a 20 ms integrated run then took 16.5 s per ms with one warning.</div>
+<h1 id="s6">6. Integrated simulation of the final design (Phase D)</h1>
+<p><b>What it is:</b> one LTspice netlist containing the final front end and PFC (frozen S2 230 V bench + Phase B edits), the final LLC with the L6599A macro and the real protection board (the validated C4 bench without its ideal bus source), the shared 400 V bus and the 2.4 &Omega; load. Built by <code>Simulation/S4_System/D/build_D.py</code> (every edit asserted); start options in <code>build_D5.py</code>.</p>
+<ul><li><b>Ground reference:</b> node 0 = bus minus, as in the validated LLC bench; the line neutral / PE becomes node NEUT. This renames one node of the same circuit and removes the L-S4-1 cause.</li><li><b>Added:</b> the Y-capacitor CYISO1 2.2 nF (real BOM part); a 10 M&Omega; NEUT&ndash;0 solver aid (40 &micro;A).</li><li><b>Name clashes</b> renamed on the PFC side. LTspice treats <code>X&sect;U1</code> and <code>XU1</code> as the same instance; the first smoke run (both controllers named U1) did not find an operating point, so the LT1248 became UP.</li><li><b>Case p1:</b> 230 VAC / 50 Hz, full load (2.4 &Omega;), 6 line cycles (120 ms), 40 ns maximum step, alternate solver; measurement window = last 2 cycles (80&ndash;120 ms), drift window 40&ndash;80 ms. Builder <code>build_D5.py</code> (rev 5).</li></ul>
+<h2 id="s6-1">6.1 Start-up problem: diagnosis and solution</h2>
+<p>Runs rev 1&ndash;3 (cold start, then pre-charge with merged stage operating points) ran without convergence failure, but the PFC never switched and no 24 V was reached. Before changing anything, six diagnostic cases (<code>build_D3.py</code>, 25&ndash;150 ms, own logs) separated the possible causes:</p>
+<table class="compact">
+<colgroup><col style="width:34%"><col style="width:26%"><col style="width:40%"></colgroup>
+<thead><tr><th class="">Case [Sim]</th><th class="">What it tests</th><th class="">Result</th></tr></thead><tbody>
+<tr><td class="">x2 / x3: PFC section alone, solved operating point</td><td class="">PFC design, supply and enable sequencing</td><td class="">LT1248 reference 7.49 V, enable at 14 ms, soft start ramps, boost at &asymp; 55 ms, bus 428.8 V (no load) <span class="badge b-PASS">&#10004; PASS</span></td></tr>
+<tr><td class="">x1: PFC alone, all-zero start; x0: integrated, all-zero start</td><td class="">start state; influence of the LLC</td><td class="">reference stays &asymp; 0 V, soft start stuck, PFC never switches; x0 = x1 to 4 digits &rarr; LLC not involved <span class="badge b-FAIL">&#10008; FAIL</span></td></tr>
+<tr><td class="">x4: all-zero start with the LT1248 pins set to the solved values</td><td class="">can the state be imposed (.ic + uic)?</td><td class="">reference collapses within 20 &micro;s &rarr; the state is in hidden vendor-model nodes <span class="badge b-FAIL">&#10008; FAIL</span></td></tr>
+<tr><td class="">x5: LLC half alone, cold; D4: integrated, cold, normal operating point</td><td class="">is a cold operating point solvable?</td><td class="">no (Newton, Gmin fail; source stepping &gt; 10 min) &rarr; obstacle is the LLC half <span class="badge b-FAIL">&#10008; FAIL</span></td></tr>
+</tbody></table>
+<div class="box key"><b>Root cause (shown by the cases above):</b> the vendor LT1248 model starts its internal 7.5 V reference only from a solved DC operating point; from the all-zero state that LTspice uses when the operating point fails, the reference never starts. The integrated operating point failed because the LLC half needs the same recipe as its validated bench (pre-charge <code>.ic</code> + <code>.nodeset</code> + Gmin stepping), and rev 3 had disabled Gmin stepping. <b>The electrical design is not at fault</b> (x2/x3), and no design change was made.</div>
+<p><b>Solution (rev 5, simulation initialisation only):</b> rev 1 circuit text unchanged, pre-charge <code>.ic</code> (bus 400 V, output 24 V), the solved operating points of the two validated stage benches as <code>.nodeset</code> (<code>bias_D2.py</code>), and LTspice's default operating-point methods. Gmin stepping then solves the integrated operating point, and the run starts with the LT1248 reference at 7.49 V. This is a <b>pre-charged steady-state</b> verification, not a cold start; the cold start cannot be simulated in this netlist because LTspice finds no cold operating point for the LLC half (x5). Start-up remains verified per stage (PFC T02c, L6599A soft start doc 15).</p>
+<h2 id="s6-2">6.2 Result: 230 VAC to 24 V / 10 A in one netlist</h2>
+<table class="compact">
+<colgroup><col style="width:40%"><col style="width:30%"><col style="width:16%"><col style="width:14%"></colgroup>
+<thead><tr><th class="">Quantity [Sim] (80&ndash;120 ms unless noted)</th><th class="">Value</th><th class="">Target [A]</th><th class=""></th></tr></thead><tbody>
+<tr><td class="">Run (120 ms, 40 ns maximum step)</td><td class="">35.8 min, operating point solved</td><td class="">&mdash;</td><td class=""><span class="badge b-PASS">&#10004; PASS</span></td></tr>
+<tr><td class="">Output voltage V<sub>out</sub> (drift window 40&ndash;80 ms)</td><td class="">23.997 V (23.997 V)</td><td class="">24 V &plusmn;1 %</td><td class=""><span class="badge b-PASS">&#10004; PASS</span></td></tr>
+<tr><td class="">Output current / power</td><td class="">9.986 A / 239.3 W</td><td class="">10 A / 240 W</td><td class=""><span class="badge b-PASS">&#10004; PASS</span></td></tr>
+<tr><td class="">Output ripple</td><td class="">28.0 mVp-p</td><td class="">&le; 50 mVp-p</td><td class=""><span class="badge b-PASS">&#10004; PASS</span></td></tr>
+<tr><td class="">Bus average (drift window) / min&ndash;max</td><td class="">399.7 V (399.1 V) / 387.0&ndash;406.9 V</td><td class="">400 V</td><td class=""><span class="badge b-PASS">&#10004; PASS</span></td></tr>
+<tr><td class="">Power factor / input current rms</td><td class="">0.9931 / 1.125 A</td><td class="">&gt; 0.93 / 1.3 A typ.</td><td class=""><span class="badge b-PASS">&#10004; PASS</span></td></tr>
+<tr><td class="">Input power / efficiency AC &rarr; DC out</td><td class="">257.0 W / 93.13 %</td><td class="">94 % typ.</td><td class=""><span class="badge b-PARTIAL">&#9680; PARTIAL PASS</span></td></tr>
+<tr><td class="">&eta; front end + PFC / &eta; LLC + board</td><td class="">96.83 % / 96.17 %</td><td class="">&mdash;</td><td class="">stage product 93.73 % [Calc]</td></tr>
+<tr><td class="">L6599A frequency avg (min&ndash;max)</td><td class="">100.5 kHz (96.7&ndash;104.3 kHz)</td><td class="">&asymp; f<sub>r</sub> 100 kHz</td><td class=""><span class="badge b-PASS">&#10004; PASS</span></td></tr>
+<tr><td class="">Protections: latch / DELAY / fault opto / DC OK</td><td class="">0 / 0.000 V / 0.000 V / 12.0 V</td><td class="">no trip; DC OK high</td><td class=""><span class="badge b-PASS">&#10004; PASS</span></td></tr>
+</tbody></table>
+<table class="compact">
+<colgroup><col style="width:46%"><col style="width:20%"><col style="width:18%"><col style="width:16%"></colgroup>
+<thead><tr><th class="">Voltage stress [Sim] (whole run)</th><th class="">Maximum</th><th class="">Rating [A] (BOM)</th><th class="">Use</th></tr></thead><tbody>
+<tr><td class="">Bus / bulk capacitor C1</td><td class="">408.6 V</td><td class="">450 V</td><td class="">91 %</td></tr>
+<tr><td class="">PFC MOSFET Q1 SPA11N60C3, V<sub>DS</sub></td><td class="">409.6 V</td><td class="">650 V</td><td class="">63 %</td></tr>
+<tr><td class="">LLC MOSFETs Q2 / Q3 IPB65R420CFD, V<sub>DS</sub> (80&ndash;120 ms)</td><td class="">406.9 / 407.3 V</td><td class="">650 V</td><td class="">63 %</td></tr>
+<tr><td class="">Rectifiers D3 / D4 RB238NS100, V<sub>R</sub> (80&ndash;120 ms)</td><td class="">50.1 / 50.0 V</td><td class="">100 V</td><td class="">50 %</td></tr>
+<tr><td class="">Resonant capacitor C<sub>r</sub>, peak-to-peak</td><td class="">205.0 Vp-p</td><td class="">see doc 15</td><td class="">&mdash;</td></tr>
+</tbody></table>
+<p>Reading: the bus and the output are stable (drift between the two windows 0.64 V on the bus, &lt; 1 mV on the output); real power flows from the AC line through PFC and LLC into the load. The integrated values agree with the stage benches (C4: 23.997 V, &eta;<sub>LLC</sub> 96.15 %; S2: PF 0.9932, 1.124 A). The efficiency, 93.1 %, is below the 94 % typical value; the bias supplies (ideal sources, 0.30 W) are not included, and core losses are not modelled. The output dips to &asymp; 20 V for &asymp; 5 ms at t = 0 because the L6599A starts its soft start from its initial state into the pre-charged output; this is an artefact of the pre-charged start, outside the measurement windows. Values from <code>Results/Logs/S4D_D5_p1_230_full_20261209-1613.log</code>.</p>
+<figure><img src="../../../Results/Waveforms/D5_p1_230_full__integrated_full_load_230V.png" style="width:80%"><figcaption><b>Figure 5.</b> Integrated netlist of the final design, 230 VAC, 2.4 &Omega; (10 A), pre-charged start: bus with 100 Hz ripple, sinusoidal line current, LT1248 voltage-amplifier output, L6599A LINE pin, output voltage.<span class="src">Source: Results/Waveforms/D5_p1_230_full__integrated_full_load_230V.png</span></figcaption></figure>
+<div class="box note"><b>Earlier attempts kept as record:</b> rev 1&ndash;3 (<code>D_*</code>, <code>D2_*</code>: PFC did not start), diagnostics <code>D3_*</code>, rev 4 (<code>D4_*</code>: no cold operating point) &mdash; each with its own log in <code>Results/Logs/S4D_*</code>; the rev 3 waveform <code>D2_d1_230_full__integrated_cold_start_PFC_not_started.png</code> is kept.</div>
+<h1 id="s7">7. Requirement compliance (final)</h1>
+<table class="compact">
+<colgroup><col style="width:9%"><col style="width:25%"><col style="width:36%"><col style="width:16%"><col style="width:14%"></colgroup>
+<thead><tr><th class="">ID</th><th class="">Requirement [A]</th><th class="">Result [Sim]</th><th class="">Evidence</th><th class="">Verdict</th></tr></thead><tbody>
+<tr><td class="">R1, R2</td><td class="">24 V &plusmn;1 %; 10 A / 240 W</td><td class="">integrated 23.997 V / 9.99 A / 239.3 W; C4 23.997 V; cascade 23.998 V</td><td class="">Integrated + stage</td><td class=""><span class="badge b-PASS">&#10004; PASS</span></td></tr>
+<tr><td class="">R3, R8</td><td class="">0&ndash;10 A; load reg. &plusmn;1 %</td><td class="">&plusmn;0.04 % (1&ndash;10 A); no load regulates in burst</td><td class="">Stage (P1 + C2)</td><td class=""><span class="badge b-PASS">&#10004; PASS</span></td></tr>
+<tr><td class="">R4</td><td class="">15 A peak 3 s</td><td class="">no trip in 2.9 s (P1); real board OL trip 3.12 s</td><td class="">Stage</td><td class=""><span class="badge b-PASS">&#10004; PASS</span></td></tr>
+<tr><td class="">R5</td><td class="">Ripple &le; 50 mVp-p</td><td class="">integrated 28.0 mV at 10 A; 43 mV (C2); 45.2 mV no load</td><td class="">Integrated + stage</td><td class=""><span class="badge b-PASS">&#10004; PASS</span></td></tr>
+<tr><td class="">R6</td><td class="">Adjust 24&ndash;28 V</td><td class="">28.004 V with C<sub>z</sub> 4.7 nF</td><td class="">Historical</td><td class=""><span class="badge b-PARTIAL">&#9680; PARTIAL PASS</span></td></tr>
+<tr><td class="">R7, R9</td><td class="">Line reg. &plusmn;0.5 %; 88&ndash;264 VAC</td><td class="">&plusmn;0.005 %; regulates at 88 (9 A)&ndash;264 VAC</td><td class="">Cascade (historical)</td><td class=""><span class="badge b-PASS">&#10004; PASS</span></td></tr>
+<tr><td class="">R10, R11</td><td class="">124&ndash;370 VDC; 47&ndash;63 Hz</td><td class="">PFC regulates; PF 0.9937 / 0.9904</td><td class="">Stage (Phase B)</td><td class=""><span class="badge b-PASS">&#10004; PASS</span></td></tr>
+<tr><td class="">R12</td><td class="">PF &gt; 0.93</td><td class="">integrated 0.9931 (230 V); stage 0.990&ndash;0.9995 over 88&ndash;264 V</td><td class="">Integrated + stage</td><td class=""><span class="badge b-PASS">&#10004; PASS</span></td></tr>
+<tr><td class="">R13</td><td class="">&eta; 94 % typ.</td><td class="">integrated 93.13 % AC&rarr;DC [Sim] (230 V, bias excluded); stage product 93.73 % [Calc]</td><td class="">Integrated</td><td class=""><span class="badge b-PARTIAL">&#9680; PARTIAL PASS</span></td></tr>
+<tr><td class="">R14</td><td class="">AC current 1.3 A typ.</td><td class="">integrated 1.125 A (230 V); 2.325 A (115 V)</td><td class="">Integrated + stage</td><td class=""><span class="badge b-PASS">&#10004; PASS</span></td></tr>
+<tr><td class="">R15, R16</td><td class="">Inrush 55 A; leakage &lt; 1 mA</td><td class="">54.6 A; 0.200 mA</td><td class="">Stage S1</td><td class=""><span class="badge b-PASS">&#10004; PASS</span></td></tr>
+<tr><td class="">R17</td><td class="">Hold-up 20 ms</td><td class="">39.5 ms (230 V)</td><td class="">Cascade (historical)</td><td class=""><span class="badge b-PASS">&#10004; PASS</span></td></tr>
+<tr><td class="">R18, R25</td><td class="">Rise &asymp; 60 ms; transients</td><td class="">59.4 ms; &minus;0.69 / +0.67 % (C<sub>z</sub> 4.7 nF)</td><td class="">Historical</td><td class=""><span class="badge b-PARTIAL">&#9680; PARTIAL PASS</span></td></tr>
+<tr><td class="">R19</td><td class="">Overload &gt; 3 s, auto-recovery</td><td class="">3.12 s, off 1.03 s, hiccup</td><td class="">Stage C4t</td><td class=""><span class="badge b-PASS">&#10004; PASS</span></td></tr>
+<tr><td class="">R20</td><td class="">CC &gt; 150 %, 2 s shutdown, auto-recovery</td><td class="">1.2 &Omega; PASS; 10 m&Omega; latches off</td><td class="">Stage C4 / C4t</td><td class=""><span class="badge b-PARTIAL">&#9680; PARTIAL PASS</span></td></tr>
+<tr><td class="">R21</td><td class="">OVP 29&ndash;33 V</td><td class="">30.94 V; opto open at 10 A 30.97 V</td><td class="">Stage C4</td><td class=""><span class="badge b-PASS">&#10004; PASS</span></td></tr>
+<tr><td class="">R22</td><td class="">OTP 95 &deg;C</td><td class="">designed (thermal switch &rarr; LINE)</td><td class="">Design only</td><td class=""><span class="badge b-INC">? INCONCLUSIVE</span></td></tr>
+<tr><td class="">R23</td><td class="">Input UVP</td><td class="">off 66 / on 80 VAC; LLC 300 / 380 V</td><td class="">Stage (Phase B)</td><td class=""><span class="badge b-PASS">&#10004; PASS</span></td></tr>
+<tr><td class="">R24</td><td class="">DC OK</td><td class="">21.56 / 22.07 V, no chatter</td><td class="">Stage C4t</td><td class=""><span class="badge b-PASS">&#10004; PASS</span></td></tr>
+<tr><td class="">R26&ndash;R28</td><td class="">Isolation, EMC, thermal derating</td><td class="">barrier laid out; not simulated / verified</td><td class="">&mdash;</td><td class=""><span class="badge b-INC">? INCONCLUSIVE</span></td></tr>
+</tbody></table>
+<p>&lsquo;Historical&rsquo; rows were verified on the Phase 1 model and not re-run with the L6599A (start-up, 28 V adjust, load step were queued in Phase C but not run within the time box). Inconclusive (INC) = not simulated or out of scope.</p>
+<h1 id="s8">8. Hardware design and manufacturing files</h1>
+<p>All hardware files are generated from one parts table (<code>Hardware/parts.py</code>): schematic sheets, symbol and footprint libraries, BOM and the PCB placement. This keeps the schematic, BOM and layout consistent.</p>
+<table class="compact">
+<colgroup><col style="width:20%"><col style="width:44%"><col style="width:11%"><col style="width:25%"></colgroup>
+<thead><tr><th class="">Deliverable</th><th class="">File(s)</th><th class="">Available</th><th class="">Fabrication readiness</th></tr></thead><tbody>
+<tr><td class="">KiCad project (editable)</td><td class=""><code>Hardware/KiCad/SDR240/SDR240.kicad_pro</code>, <code>.kicad_sch</code> + 6 sheets, <code>.kicad_pcb</code></td><td class="">yes</td><td class="">first-pass layout</td></tr>
+<tr><td class="">Schematic PDF / SVG</td><td class=""><code>Hardware/Outputs/SDR240_schematic.pdf</code>, <code>schematic_svg/</code></td><td class="">yes</td><td class="">ERC 0, netlist = parts table</td></tr>
+<tr><td class="">BOM</td><td class=""><code>Hardware/BOM/SDR240_BOM.csv</code>, <code>.md</code></td><td class="">yes</td><td class="">custom magnetics not orderable</td></tr>
+<tr><td class="">Libraries</td><td class=""><code>SDR240.kicad_sym</code>, <code>SDR240.pretty/</code> (6 magnetics), lib tables</td><td class="">yes</td><td class="">magnetics footprints approximate</td></tr>
+<tr><td class="">Gerber X2, drill, job file</td><td class=""><code>Hardware/Outputs/gerbers/</code>, <code>SDR240_gerbers.zip</code></td><td class="">yes</td><td class="">NO: 138 DRC track-width errors</td></tr>
+<tr><td class="">Pick-and-place</td><td class=""><code>Hardware/Outputs/gerbers/SDR240-pos.csv</code> (167 parts, top)</td><td class="">yes</td><td class="">yes</td></tr>
+<tr><td class="">Fab / drill / assembly drawings</td><td class=""><code>Hardware/Outputs/drawings/SDR240_PCB_Fab_Assembly_Drawings.pdf</code></td><td class="">yes (new)</td><td class="">marked NOT RELEASED</td></tr>
+<tr><td class="">3D / STEP, renders</td><td class=""><code>Hardware/Outputs/pcb/SDR240.step</code>, <code>render_*.png</code></td><td class="">yes</td><td class="">6 magnetics without 3D model</td></tr>
+<tr><td class="">DRC / ERC reports</td><td class=""><code>Hardware/Outputs/pcb/drc.rpt</code>, <code>KiCad/SDR240/erc.rpt</code></td><td class="">yes</td><td class="">&mdash;</td></tr>
+</tbody></table>
+<figure><img src="../../../Hardware/Outputs/pcb/render_top.png" style="width:100%"><figcaption><b>Figure 6.</b> PCB, 307 &times; 114 mm, 2 layers: primary (left), isolation barrier with T1, T2, optocouplers and Y-capacitor, secondary (right).<span class="src">Source: Hardware/Outputs/pcb/render_top.png</span></figcaption></figure>
+<ul><li><b>Schematic:</b> 167 parts, 426 pins, 111 nets, 6 sheets; ERC 0 violations; the kicad-cli netlist matches the parts table with 0 differences. The isolation check found one real bug (net SS shared by the PFC and the secondary soft start &rarr; renamed SS_SEC).</li><li><b>PCB:</b> net classes HV 1.0 / 1.5 mm (conformal coating assumed), 10 A output 2.5 mm with 2 oz copper; Freerouting 2.6, 0 unconnected.</li><li><b>DRC:</b> 165 items = 138 track width (0.15 mm segments on 10 power nets, <code>necked_tracks.txt</code>), 4 clearance (Q1 TO-220F pins), 23 silkscreen overlaps.</li><li><b>Drawings (new):</b> 4 A3 sheets &mdash; fabrication (FR-4 1.6 mm, 2 oz, IPC-6012 Class 2, stack-up), drill table (266 PTH + 1 NPTH), assembly top with reference designators and assembly notes, legend view with key parts.</li></ul>
+<h1 id="s9">9. Mechanical design: our own enclosure</h1>
+<p>We designed our own supply to the electrical specification, so the housing is designed around our board rather than copied from the product. The academic single board (307 &times; 114 mm) leads to a flat DIN-rail module with the long side along the rail.</p>
+<table class="kv">
+<thead><tr><th class="">Item</th><th class="">Design [C]</th></tr></thead><tbody>
+<tr><td class="">Size</td><td class="">314.2 &times; 121.1 &times; 69.6 mm (+ 7.5 mm DIN clips)</td></tr>
+<tr><td class="">Material / construction</td><td class="">PC/ABS UL 94 V-0, 2.5 mm walls; base + snap-on cover (6 hooks), no screws</td></tr>
+<tr><td class="">Mounting</td><td class="">two TS-35 DIN-rail clips; mounted with the long side horizontal</td></tr>
+<tr><td class="">PCB retention</td><td class="">edge ledges under both long edges + 8 snap tabs (board has no holes; all parts &ge; 4 mm from the edge); 8 mm under-board space</td></tr>
+<tr><td class="">Terminal access</td><td class="">cover windows over J1 (AC in), J2 (24 V out), J3 (DC OK) with 6 mm wire margin; hole over RV1 (output adjust)</td></tr>
+<tr><td class="">Ventilation</td><td class="">bottom inlet / top outlet slots 2 &times; 40 mm, 3600 mm&sup2; each, plus front slots; &asymp; 16 W loss (not thermally verified)</td></tr>
+<tr><td class="">Fit check (FreeCAD)</td><td class="">all parts inside, 0 interferences, 15 mm clearance to the cover; magnetics and HS1 as placeholder volumes; THT leads to be trimmed &le; 2.5 mm</td></tr>
+<tr><td class="">Files</td><td class=""><code>Hardware/FreeCAD/v2/</code>: <code>SDR240_enclosure_v2.FCStd</code>, base / cover / assembly STEP, <code>SDR240_Enclosure_v2_Drawing.pdf</code>, generator <code>gen_enclosure_v2.py</code></td></tr>
+</tbody></table>
+<figure class="bordered"><img src="../../../Presentation/assets/v2/enc/p01.png" style="width:100%"><figcaption><b>Figure 7.</b> Enclosure v2, general arrangement (sheet 1 of the enclosure drawing).<span class="src">Source: Hardware/FreeCAD/v2/SDR240_Enclosure_v2_Drawing.pdf</span></figcaption></figure>
+<h1 id="s10">10. Limitations and open issues</h1>
+<p>Type: <b>D</b> design problem, <b>M</b> simulation-model limitation, <b>U</b> unverified requirement. None of these prevents normal 24 V / 10 A operation in simulation; the PCB and magnetics items block a physical build.</p>
+<table class="compact">
+<colgroup><col style="width:21%"><col style="width:21%"><col style="width:10%"><col style="width:17%"><col style="width:8%"><col style="width:23%"></colgroup>
+<thead><tr><th class="">Issue</th><th class="">Cause</th><th class="">Affects</th><th class="">Impact</th><th class="">Type</th><th class="">To resolve</th></tr></thead><tbody>
+<tr><td class="">Integrated netlist runs only from a pre-charged state (I-D1)</td><td class="">LT1248 vendor model needs a solved operating point; no cold operating point for the LLC half (&sect;6.1)</td><td class="">system sim</td><td class="">no integrated cold start; integrated run only at 230 V / full load</td><td class="">M / U</td><td class="">start-up per stage (done); integrated runs at 88/264 V; hardware test</td></tr>
+<tr><td class="">Dead short 10 m&Omega; latches the L6599A off (D-SC)</td><td class="">output LC ring &rarr; CC loop restarts at &asymp; 88 kHz &rarr; 38 A tank current &rarr; 1.5 V latch</td><td class="">LLC protection</td><td class="">one fault case; output safe, needs power cycle</td><td class="">D</td><td class="">ISEN filter / burst-exit clamp + real short test</td></tr>
+<tr><td class="">CC onset overshoot 17.1 A for &asymp; 1 ms (G3)</td><td class="">CC amplifier slew (&asymp; 4 ms)</td><td class="">protection</td><td class="">slow overload ramp only</td><td class="">D (minor)</td><td class="">accepted</td></tr>
+<tr><td class="">Start-up, 28 V adjust, load step, OTP, line UVP not re-run with the L6599A</td><td class="">time box</td><td class="">LLC / system</td><td class="">Phase 1 results stand</td><td class="">U</td><td class="">re-run queued C4 cases</td></tr>
+<tr><td class="">PFC start-up peak 439 V vs 450 V (no-load bench); brown-out margin 10 V</td><td class="">hard start-up / load step</td><td class="">PFC</td><td class="">reliability margin</td><td class="">U</td><td class="">start-up test on hardware</td></tr>
+<tr><td class="">L6599A own macro; LT1248 EN emulated; no core loss</td><td class="">no vendor models</td><td class="">models</td><td class="">credibility; &eta; optimistic</td><td class="">M</td><td class="">accept / core-loss model</td></tr>
+<tr><td class="">Aux supply, relay, fuse, thermal switch not simulated</td><td class="">hardware additions</td><td class="">bias / protection</td><td class="">unverified</td><td class="">U</td><td class="">vendor reference design</td></tr>
+<tr><td class="">Slow 115 V PFC load-step recovery (Phase 1, frozen)</td><td class="">slow voltage loop</td><td class="">PFC</td><td class="">performance only</td><td class="">D (minor)</td><td class="">loop retune</td></tr>
+<tr><td class="">PCB 0.15 mm power segments (138 DRC errors)</td><td class="">autorouter neck-down</td><td class="">hardware</td><td class="">blocks fabrication</td><td class="">D (layout)</td><td class="">hand-route with pours</td></tr>
+<tr><td class="">Creepage IEC 62368-1, magnetics design, thermal, EMI</td><td class="">not done</td><td class="">hardware</td><td class="">blocks a safe prototype</td><td class="">U / D</td><td class="">safety layout, magnetics design, prototype</td></tr>
+<tr><td class="">Enclosure thermal / IP rating</td><td class="">concept level</td><td class="">mechanical</td><td class="">unverified</td><td class="">U</td><td class="">thermal analysis</td></tr>
+</tbody></table>
+<div class="box fail"><b>Not claimed:</b> safety, EMC compliance, production readiness, or equivalence with the commercial product.</div>
+<h1 id="s11">11. Reproducibility, deliverables and errata</h1>
+<table class="compact">
+<colgroup><col style="width:32%"><col style="width:68%"></colgroup>
+<thead><tr><th class="">Deliverable</th><th class="">Path</th></tr></thead><tbody>
+<tr><td class="">This report / final deck</td><td class=""><code>Documentation/Final_Reports_v2/SDR240_Final_Project_Report_v2.pdf</code>, <code>Presentation/SDR240_Final_Presentation_v2.pptx</code></td></tr>
+<tr><td class="">Phase 1 reports and deck (historical, unchanged)</td><td class=""><code>Documentation/Final_Reports/01_&hellip;.pdf</code>, <code>02_&hellip;.pdf</code>, <code>Presentation/SDR240_Project_Presentation.pptx</code></td></tr>
+<tr><td class="">Design documents</td><td class=""><code>Documentation/01</code> &hellip; <code>17</code> (Phase 2: 13&ndash;17)</td></tr>
+<tr><td class="">Run kits (5, validated 2026-12-09)</td><td class=""><code>RunKits/</code> with <code>run_kit.py</code>, README (expected values), <code>_validation/</code> logs</td></tr>
+<tr><td class="">Integrated simulation</td><td class=""><code>Simulation/S4_System/D/</code> (build_D.py, build_D5.py, bias_D2.py, run_D.py, launch_D.ps1, D5_p1_230_full.net; diagnostics build_D3.py), <code>Results/Logs/S4D_*</code></td></tr>
+<tr><td class="">Hardware / mechanical</td><td class=""><code>Hardware/</code> (parts.py, generators, KiCad, BOM, Outputs), <code>Hardware/FreeCAD/v2/</code></td></tr>
+<tr><td class="">Index and checkpoints</td><td class=""><code>SUBMISSION_INDEX.md</code>, <code>PROGRESS_FINAL.md</code></td></tr>
+</tbody></table>
+<h2 id="s11-1">11.1 Errata to the Phase 1 reports</h2>
+<ul><li>Report 02, no-load ripple &ldquo;69.1 mVp-p&rdquo;: one window of a &asymp; 25 Hz limit cycle of the behavioural burst; the full-cycle swing is &asymp; 130 mVp-p. The FAIL verdict for the behavioural model stands; the final design gives 45.2 mVp-p (PASS).</li><li>Report 01, bridge / bypass diodes RR2LAM6S: superseded by GBU8J / 1N5408.</li><li>Reports 01/02, &ldquo;no simulation contains both PFC and LLC&rdquo;: superseded in Phase 2 &mdash; one netlist of the final design (PFC + LLC + protection board) delivers 24 V / 10 A from 230 VAC (pre-charged steady state, &sect;6).</li><li>Report 02, O-S3c-1 (no protection after feedback loss at full load): closed by the real protection board (OVP 30.97 V, hiccup).</li></ul></body></html>

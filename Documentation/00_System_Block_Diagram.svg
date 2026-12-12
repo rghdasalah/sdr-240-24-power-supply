@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1420 560" width="1420" height="560" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333"/>
+    </marker>
+    <style>
+      .a  { fill:#e8f1fb; stroke:#1f5fa8; stroke-width:1.6; }
+      .c  { fill:#fff4e0; stroke:#c77700; stroke-width:1.6; stroke-dasharray:6 4; }
+      .t  { font-size:13px; font-weight:600; fill:#111; text-anchor:middle; }
+      .s  { font-size:10.5px; fill:#333; text-anchor:middle; }
+      .sc { font-size:10.5px; fill:#a05a00; text-anchor:middle; }
+      .w  { stroke:#333; stroke-width:1.6; fill:none; marker-end:url(#ar); }
+      .wc { stroke:#555; stroke-width:1.3; fill:none; stroke-dasharray:4 3; marker-end:url(#ar); }
+    </style>
+  </defs>
+
+  <text x="20" y="30" font-size="18" font-weight="700" fill="#111">SDR-240-24 — Preliminary System Block Diagram (proposed simulation architecture)</text>
+  <text x="20" y="50" font-size="11.5" fill="#555">Block existence from the Mean Well datasheet block diagram [A]. Implementation details (orange text) are engineering assumptions [C], not Mean Well's verified circuit.</text>
+
+  <!-- ISOLATION BARRIER -->
+  <line x1="1017" y1="70" x2="1017" y2="500" stroke="#b00020" stroke-width="1.5" stroke-dasharray="8 5"/>
+  <text x="1023" y="80" font-size="10.5" fill="#b00020">isolation barrier</text>
+  <text x="960" y="80" font-size="10.5" fill="#b00020" text-anchor="end">PRIMARY</text>
+  <text x="1080" y="496" font-size="10.5" fill="#b00020">SECONDARY</text>
+  <!-- POWER PATH -->
+  <rect class="a" x="20"   y="90" width="135" height="110" rx="6"/>
+  <text class="t" x="87"  y="115">AC Input</text>
+  <text class="s" x="87"  y="135">L, N, FG</text>
+  <text class="s" x="87"  y="150">88–264 VAC, 47–63 Hz</text>
+  <text class="s" x="87"  y="165">124–370 VDC</text>
+
+  <rect class="a" x="175"  y="90" width="135" height="110" rx="6"/>
+  <text class="t" x="242" y="115">EMI Filter</text>
+  <text class="sc" x="242" y="135">X-cap 0.47 µF</text>
+  <text class="sc" x="242" y="150">CM choke 2×10 mH</text>
+  <text class="sc" x="242" y="165">Y-caps 2×2.2 nF → FG</text>
+
+  <rect class="a" x="330"  y="90" width="135" height="110" rx="6"/>
+  <text class="t" x="397" y="115">Inrush + Bridge</text>
+  <text class="s" x="397" y="135">55 A / 33 A typ. [A]</text>
+  <text class="sc" x="397" y="150">NTC ≈ 5 Ω (cold) + bypass</text>
+  <text class="sc" x="397" y="165">4 × 600 V diodes</text>
+
+  <rect class="a" x="485"  y="90" width="135" height="110" rx="6"/>
+  <text class="t" x="552" y="115">Active PFC</text>
+  <text class="s" x="552" y="135">PF 0.94 / 0.99 [A]</text>
+  <text class="sc" x="552" y="150">CCM boost ~100 kHz</text>
+  <text class="sc" x="552" y="165">L ≈ 700 µH, 600 V FET</text>
+  <text class="sc" x="552" y="180">SiC/ultrafast diode</text>
+
+  <rect class="a" x="640"  y="90" width="135" height="110" rx="6"/>
+  <text class="t" x="707" y="115">HV DC Link</text>
+  <text class="sc" x="707" y="135">≈ 400 V bus</text>
+  <text class="sc" x="707" y="150">≈ 180 µF / 450 V</text>
+  <text class="s" x="707" y="165">hold-up 20 ms [A]</text>
+
+  <rect class="a" x="795"  y="90" width="135" height="110" rx="6"/>
+  <text class="t" x="862" y="115">Power Switching</text>
+  <text class="sc" x="862" y="135">LLC half-bridge</text>
+  <text class="sc" x="862" y="150">2 × 600 V MOSFET, ZVS</text>
+  <text class="sc" x="862" y="165">Lr–Cr tank, f_r ≈ 100 kHz</text>
+
+  <rect class="a" x="950"  y="90" width="135" height="110" rx="6"/>
+  <text class="t" x="1017" y="115">Transformer</text>
+  <text class="s" x="1017" y="135">isolation 3 kVAC [A]</text>
+  <text class="sc" x="1017" y="150">n ≈ 8 : 1 : 1 (CT)</text>
+  <text class="sc" x="1017" y="165">Lm integrated (Ln≈5–7)</text>
+
+  <rect class="a" x="1105" y="90" width="135" height="110" rx="6"/>
+  <text class="t" x="1172" y="115">Rectifiers</text>
+  <text class="sc" x="1172" y="135">centre-tapped</text>
+  <text class="sc" x="1172" y="150">2 × 100 V Schottky</text>
+  <text class="sc" x="1172" y="165">(sync. rect. optional)</text>
+
+  <rect class="a" x="1260" y="90" width="140" height="110" rx="6"/>
+  <text class="t" x="1330" y="115">Filter &amp; Output</text>
+  <text class="s" x="1330" y="135">24 V (24–28 V adj.)</text>
+  <text class="s" x="1330" y="150">10 A, 15 A peak 3 s</text>
+  <text class="s" x="1330" y="165">≤ 50 mVp-p ripple</text>
+  <text class="sc" x="1330" y="180">low-ESR C + π-filter</text>
+
+  <path class="w" d="M155,145 H173"/>
+  <path class="w" d="M310,145 H328"/>
+  <path class="w" d="M465,145 H483"/>
+  <path class="w" d="M620,145 H638"/>
+  <path class="w" d="M775,145 H793"/>
+  <path class="w" d="M930,145 H948"/>
+  <path class="w" d="M1085,145 H1103"/>
+  <path class="w" d="M1240,145 H1258"/>
+
+
+  <!-- CONTROL ROW -->
+  <rect class="a" x="330" y="290" width="135" height="80" rx="6"/>
+  <text class="t" x="397" y="315">U.V.P.</text>
+  <text class="s" x="397" y="333">input brown-out [A]</text>
+  <text class="sc" x="397" y="348">threshold ≈ 80 VAC [C/D]</text>
+
+  <rect class="a" x="485" y="290" width="135" height="80" rx="6"/>
+  <text class="t" x="552" y="315">PFC Control</text>
+  <text class="sc" x="552" y="333">LT1248 (vendor model)</text>
+  <text class="sc" x="552" y="348">avg. current mode</text>
+  <text class="sc" x="552" y="362">bus OVP, soft start</text>
+
+  <rect class="a" x="720" y="290" width="200" height="80" rx="6"/>
+  <text class="t" x="820" y="315">PWM / LLC Control + O.L.P.</text>
+  <text class="sc" x="820" y="333">behavioural VCO, dead time, soft start</text>
+  <text class="sc" x="820" y="348">OLP 3 s timer, CC limit, hiccup</text>
+  <text class="sc" x="820" y="362">OTP 95 °C (logic only)</text>
+
+  <rect class="c" x="960" y="290" width="115" height="80" rx="6"/>
+  <text class="t" x="1017" y="315">Optocoupler</text>
+  <text class="sc" x="1017" y="333">behavioural</text>
+  <text class="sc" x="1017" y="348">CTR + pole</text>
+
+  <rect class="c" x="1105" y="290" width="135" height="80" rx="6"/>
+  <text class="t" x="1172" y="315">Voltage Feedback</text>
+  <text class="sc" x="1172" y="333">TL431-type + type-II comp</text>
+  <text class="sc" x="1172" y="348">+V ADJ pot (24–28 V)</text>
+
+  <rect class="a" x="1260" y="290" width="140" height="80" rx="6"/>
+  <text class="t" x="1330" y="315">Detection Circuit</text>
+  <text class="s" x="1330" y="333">O.C.P., O.V.P. [A]</text>
+  <text class="sc" x="1330" y="348">OVP ≈ 31 V (29–33 V)</text>
+
+  <rect class="a" x="1260" y="420" width="140" height="60" rx="6"/>
+  <text class="t" x="1330" y="445">DC OK Relay</text>
+  <text class="sc" x="1330" y="463">threshold ≈ 90 % [D→C]</text>
+
+  <rect class="c" x="485" y="420" width="135" height="60" rx="6"/>
+  <text class="t" x="552" y="445">Aux Bias Supply</text>
+  <text class="sc" x="552" y="463">ideal 15 V + loss est.</text>
+
+  <!-- control wiring -->
+  <path class="wc" d="M552,290 V202"/>                 <!-- PFC ctrl -> PFC -->
+  <path class="wc" d="M707,200 V250 H600 V288"/>       <!-- bus sense -> PFC ctrl -->
+  <path class="wc" d="M397,200 V288"/>                 <!-- line sense -> UVP -->
+  <path class="wc" d="M465,330 H483"/>                 <!-- UVP -> PFC ctrl -->
+  <path class="wc" d="M862,290 V202"/>                 <!-- LLC ctrl -> switches -->
+  <path class="wc" d="M960,330 H922"/>                 <!-- opto -> LLC ctrl -->
+  <path class="wc" d="M1105,330 H1077"/>               <!-- TL431 -> opto -->
+  <path class="wc" d="M1300,200 V230 H1172 V288"/>     <!-- Vout -> feedback -->
+  <path class="wc" d="M1350,200 V288"/>                <!-- Vout -> detection -->
+  <path class="wc" d="M1330,370 V418"/>                <!-- detection -> DC OK -->
+  <path class="wc" d="M1290,370 V400 H1017 V385 H820 V372"/> <!-- OVP/OCP shutdown -> LLC ctrl (via opto) -->
+  <text x="1150" y="395" font-size="10" fill="#555" text-anchor="middle">OVP / OCP shutdown (across isolation)</text>
+  <path class="wc" d="M620,450 H700 V372"/>            <!-- aux -> controllers -->
+
+  <!-- LEGEND -->
+  <rect class="a" x="20" y="430" width="34" height="18" rx="3"/>
+  <text x="62" y="443" font-size="11.5" fill="#111">Block confirmed in datasheet block diagram/spec [A]</text>
+  <rect class="c" x="20" y="458" width="34" height="18" rx="3"/>
+  <text x="62" y="471" font-size="11.5" fill="#111">Block assumed from standard SMPS practice [C]</text>
+  <text x="20" y="497" font-size="11.5" fill="#a05a00">Orange text = assumed implementation detail / preliminary value [C]   ·   Black text = datasheet value [A]</text>
+  <text x="20" y="517" font-size="11.5" fill="#111">Solid arrows: power flow   ·   Dashed arrows: sensing / control signals</text>
+  <text x="20" y="540" font-size="11" fill="#555">Status: Phase 1 planning artefact, nothing simulated yet. The DC-DC topology (LLC) is a reasoned assumption; the fallback is an active-clamp forward (LT3752-1).</text>
+</svg>

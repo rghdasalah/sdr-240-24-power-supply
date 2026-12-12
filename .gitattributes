@@ -1,0 +1,9 @@
+# Keep every file byte-identical. Several verification reports quote sha256 values of these files,
+# and LTspice / KiCad / FreeCAD files must not have their line endings converted.
+* -text
+
+# Language statistics: count the project's own scripts, not generated or exported files.
+*.html linguist-generated
+*.net  linguist-generated
+*.step linguist-generated
+*.sh   linguist-language=Shell

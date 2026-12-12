@@ -1,0 +1,26 @@
+# --- Regenerable simulation output (about 108 GB on the original PC) ---
+# LTspice waveform files. Re-create them by running the netlists/schematics (see REPRODUCE.md).
+# Their measurements (.log), tables and waveform plots ARE in the repository.
+*.raw
+
+# --- Third-party tools and packages (versions and setup: REPRODUCE.md) ---
+/Tools_ext/*
+!/Tools_ext/pdl.sh
+node_modules/
+__pycache__/
+*.pyc
+
+# --- Exact duplicates: these zips were checked file by file (CRC) against the folders of the same name ---
+/Presentation_Preparation/*.zip
+
+# --- Third-party copyrighted documents, not redistributed (sources: REPRODUCE.md) ---
+/Datasheet/*.pdf
+/Datasheet/Components/
+/the task/
+
+# --- Editor / OS noise ---
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*
+*.lck
