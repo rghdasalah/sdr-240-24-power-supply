@@ -1,0 +1,43 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\C\C4t_t5_dok.net
+Start Time: Tue Dec  8 09:58:01 2026
+Options:plotwinsize=0 solver=alt
+solver = Alternate
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Per .tran options, skipping operating point for transient analysis.
+Changing Tseed to 2e-09
+Changing Tseed to 2e-11
+Total elapsed time: 4.490 seconds.
+Total iterations: 74551
+
+Files loaded:
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\C\C4t_t5_dok.net
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\pc\AppData\Local\LTspice\lib\sub\PC817.sub
+C:\Users\pc\AppData\Local\LTspice\lib\sub\LTC.lib
+C:\Users\pc\AppData\Local\LTspice\lib\sub\LTC3.lib
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\Models\L6599A_macro.sub
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\C\C4_secprot.sub
+
+vref: AVG(V(xs:vr))=2.50015497208 FROM 0.01 TO 0.1
+Measurement "t_stop1" FAIL'ed
+Measurement "t_run1" FAIL'ed
+Measurement "t_stop2" FAIL'ed
+Measurement "t_run2" FAIL'ed
+vdel_max: MAX(V(DELAY))=0.124867387116 FROM 0 TO 0.5
+vfc_max: MAX(V(FC))=4.59124469757 FROM 0 TO 0.5
+dok_rip_max: MAX(V(DOK))=3.24115205785e-07 FROM 0.38 TO 0.5
+dkc_rip_max: MAX(V(xs:dkc))=12.0130319595 FROM 0.38 TO 0.5
+dkc_rip_min: MIN(V(xs:dkc))=-0.00103302812204 FROM 0.38 TO 0.5
+dkd_rip_max: MAX(V(xs:dkd))=1.92019510269 FROM 0.38 TO 0.5
+v_open: V(OUT1)=21.5569154997 at 0.111077097154
+v_close: V(OUT1)=22.0679531097 at 0.251698829895
+t_close_c: V(xs:dkc)=6 AT 0.251698829895
+t_close_o: V(DOK)=6 AT 0.261724413219
+d_close: t_close_o-t_close_c=0.0100255833231
+t_open_c: V(xs:dkc)=6 AT 0.111077097154
+t_open_o: V(DOK)=6 AT 0.111077876899
+d_open: t_open_o-t_open_c=7.79744935162e-07

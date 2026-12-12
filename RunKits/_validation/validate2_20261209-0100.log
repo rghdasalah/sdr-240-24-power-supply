@@ -1,0 +1,287 @@
+=== 2_S2_PFC T03 01:00:50
+== S2_T03_LoadStep.asc ... 1260 s
+    Measurement: vbus_pre
+      step	AVG(V(BUS,PGND))	FROM	TO
+      1	398.557445921	0.04	0.08
+      2	400.544543964	0.04	0.08
+      3	396.524908795	0.0333333333333	0.0666666666667
+      4	394.698561838	0.0333333333333	0.0666666666667
+    Measurement: vbus_max
+      step	MAX(V(BUS,PGND))	FROM	TO
+      1	406.58493042	0.08	0.24
+      2	429.687845409	0.08	0.24
+      3	398.353210449	0.0666666666667	0.2
+      4	433.131803989	0.0666666666667	0.2
+    Measurement: vbus_min
+      step	MIN(V(BUS,PGND))	FROM	TO
+      1	357.595703125	0.08	0.24
+      2	398.681816101	0.08	0.24
+      3	329.343329668	0.0666666666667	0.2
+      4	383.456170321	0.0666666666667	0.2
+    Measurement: vbus_end
+      step	AVG(V(BUS,PGND))	FROM	TO
+      1	398.782380301	0.2	0.24
+      2	404.856052901	0.2	0.24
+      3	378.665764362	0.166666666667	0.2
+      4	415.674365019	0.166666666667	0.2
+    Measurement: va_pre
+      step	AVG(V(VAOUT,PGND))	FROM	TO
+      1	2.9353650404	0.04	0.08
+      2	3.51742102439	0.04	0.08
+      3	4.45320549832	0.0333333333333	0.0666666666667
+      4	5.70591940308	0.0333333333333	0.0666666666667
+    Measurement: va_end
+      step	AVG(V(VAOUT,PGND))	FROM	TO
+      1	3.5471973791	0.2	0.24
+      2	2.85411130772	0.2	0.24
+      3	6.11066947149	0.166666666667	0.2
+      4	4.81368185769	0.166666666667	0.2
+    Measurement: iin_pk
+      step	MAX(abs(I(Lsrc)))	FROM	TO
+      1	1.84964239597	0.08	0.24
+      2	1.26605832577	0.08	0.24
+      3	3.93664169312	0.0666666666667	0.2
+      4	3.29238915443	0.0666666666667	0.2
+    Measurement: il_max
+      step	MAX(I(Lboost))	FROM	TO
+      1	10.0696697235	0.08	0.24
+      2	6.86279630661	0.08	0.24
+      3	16.6204833984	0.0666666666667	0.2
+      4	14.8079080582	0.0666666666667	0.2
+    Measurement: ibyp_max
+      step	MAX(I(Dbyp))	FROM	TO
+      1	3.35020017624	0.08	0.24
+      2	2.67984652519	0.08	0.24
+      3	6.50117444992	0.0666666666667	0.2
+      4	5.6691365242	0.0666666666667	0.2
+    Measurement: vds_max
+      step	MAX(V(PFC_SW,PGND))	FROM	TO
+      1	407.041305542	0.08	0.24
+      2	430.915863395	0.08	0.24
+      3	395.946270227	0.0666666666667	0.2
+      4	431.251767397	0.0666666666667	0.2
+=== 3_S3_LLC_behavioural 01:21:52
+== S3b_LLC_feedback_frozen.asc ... 145 s
+    vo: AVG(V(OUT)-V(SGND))=23.9979082297 FROM 0.04 TO 0.05
+    vo_prev: AVG(V(OUT)-V(SGND))=23.997903089 FROM 0.03 TO 0.04
+    vo1: AVG(V(OUT1)-V(SGND))=24.0178774078 FROM 0.04 TO 0.05
+    vo_pp: PP(V(OUT)-V(SGND))=0.0392932940212 FROM 0.04 TO 0.05
+    vo_max: MAX(V(OUT)-V(SGND))=24.0174636995 FROM 0.04 TO 0.05
+    vo_min: MIN(V(OUT)-V(SGND))=23.9781704055 FROM 0.04 TO 0.05
+    io: AVG((V(OUT)-V(RTNS))/RL)=9.98664512266 FROM 0.04 TO 0.05
+    fsw: AVG(V(FSW))=101.160871448 FROM 0.04 TO 0.05
+    fsw_min: MIN(V(FSW))=89.5757980347 FROM 0.04 TO 0.05
+    fsw_max: MAX(V(FSW))=111.767379761 FROM 0.04 TO 0.05
+    bst_max: MAX(V(BST))=0 FROM 0.04 TO 0.05
+    bst_avg: AVG(V(BST))=0 FROM 0.04 TO 0.05
+    ik: AVG(I(Rled))=0.00139283901774 FROM 0.04 TO 0.05
+    vk: AVG(V(K)-V(SGND))=7.24973329142 FROM 0.04 TO 0.05
+    vk_min: MIN(V(K)-V(SGND))=7.01397181644 FROM 0.04 TO 0.05
+    vk_max: MAX(V(K)-V(SGND))=7.54436635417 FROM 0.04 TO 0.05
+    ibus: AVG(I(VBUS))=-0.62193268661 FROM 0.04 TO 0.05
+    pbus: AVG(-V(BUS)*I(VBUS))=248.675309597 FROM 0.04 TO 0.05
+    ilr_pk: MAX(abs(I(Lr)))=4.80854225159 FROM 0 TO 0.05
+    idss_max: MAX(I(Dss))=5.14282464792e-06 FROM 0.04 TO 0.05
+== S3c_LLC_protection_frozen.asc ... 200 s
+    vo: AVG(V(OUT)-V(SGND))=23.9979013664 FROM 0.04 TO 0.05
+    vo_prev: AVG(V(OUT)-V(SGND))=23.9979088588 FROM 0.03 TO 0.04
+    vo1: AVG(V(OUT1)-V(SGND))=24.017869228 FROM 0.04 TO 0.05
+    vo_pp: PP(V(OUT)-V(SGND))=0.0393123826121 FROM 0.04 TO 0.05
+    vo_max: MAX(V(OUT)-V(SGND))=24.0174427166 FROM 0.04 TO 0.05
+    vo_min: MIN(V(OUT)-V(SGND))=23.978130334 FROM 0.04 TO 0.05
+    io: AVG((V(OUT)-V(RTNS))/RL)=9.98664226647 FROM 0.04 TO 0.05
+    fsw: AVG(V(FSW))=101.159935952 FROM 0.04 TO 0.05
+    fsw_min: MIN(V(FSW))=89.5580596924 FROM 0.04 TO 0.05
+    fsw_max: MAX(V(FSW))=111.77557373 FROM 0.04 TO 0.05
+    bst_max: MAX(V(BST))=0 FROM 0.04 TO 0.05
+    bst_avg: AVG(V(BST))=0 FROM 0.04 TO 0.05
+    ik: AVG(I(Rled))=0.00139283191781 FROM 0.04 TO 0.05
+    vk: AVG(V(K)-V(SGND))=7.24975259901 FROM 0.04 TO 0.05
+    vk_min: MIN(V(K)-V(SGND))=7.01386977893 FROM 0.04 TO 0.05
+    vk_max: MAX(V(K)-V(SGND))=7.54470157086 FROM 0.04 TO 0.05
+    ibus: AVG(I(VBUS))=-0.621964127435 FROM 0.04 TO 0.05
+    pbus: AVG(-V(BUS)*I(VBUS))=248.687884268 FROM 0.04 TO 0.05
+    ilr_pk: MAX(abs(I(Lr)))=4.8061671257 FROM 0 TO 0.05
+    idss_max: MAX(I(Dss))=4.96901657243e-06 FROM 0.04 TO 0.05
+=== 4/C4t_t1_ovl13.net 01:27:40
+== C4t_t1_ovl13.net ... 3 s
+    vref: AVG(V(xs:vr))=2.50016069412 FROM 0.01 TO 0.1
+    t_stop1: V(xu1:dst)=0.5 AT 3.61978599074
+    t_run1: V(xu1:dst)=0.5 AT 4.64985420169
+    t_stop2: V(xu1:dst)=0.5 AT 7.77104231954
+    vdel_max: MAX(V(DELAY))=3.82675290108 FROM 0 TO 8.5
+    vfc_max: MAX(V(FC))=4.59127855301 FROM 0 TO 8.5
+    t_ol1: V(xs:olb)=6 AT 0.500470016728
+    t_ccd1: V(xs:ccd)=6 AT 2.04674915516e-05
+    t_ol2: V(xs:olb)=6 AT 4.65172678204
+    tmr_max: MAX(V(xs:tmr))=2.69386744499 FROM 0 TO 8.5
+    t_to1: V(xs:to)=6 AT 3.61784980366
+    t_tooff1: V(xs:to)=6 AT 3.62001014612
+    t_dokoff1: V(DOK)=6 AT 3.61989462091
+    t_dokon1: V(DOK)=6 AT 4.6624169741
+    if_on: V(xs:if)=1.30157279968 at 0.6
+    d_trip1: t_stop1-t_ol1=3.11931597402
+    d_off1: t_run1-t_stop1=1.03006821095
+    d_trip2: t_stop2-t_run1=3.12118811785
+=== 4/C4t_t3_cc.net 01:27:44
+== C4t_t3_cc.net ... 3 s
+    vref: AVG(V(xs:vr))=2.50016069412 FROM 0.01 TO 0.1
+    t_stop1: V(xu1:dst)=0.5 AT 2.54190238637
+    t_run1: V(xu1:dst)=0.5 AT 3.60059323424
+    t_stop2: V(xu1:dst)=0.5 AT 5.64309928003
+    vdel_max: MAX(V(DELAY))=4.09446763992 FROM 0 TO 6.5
+    vfc_max: MAX(V(FC))=4.59124517441 FROM 0 TO 6.5
+    t_ol1: V(xs:olb)=6 AT 0.500241460351
+    t_ccd1: V(xs:ccd)=6 AT 2.04674915516e-05
+    t_ol2: V(xs:olb)=6 AT 3.60176575342
+    tmr_max: MAX(V(xs:tmr))=2.71308326721 FROM 0 TO 6.5
+    t_to1: V(xs:to)=6 AT 2.53996588305
+    t_tooff1: V(xs:to)=6 AT 2.54233549236
+    t_dokoff1: V(DOK)=6 AT 2.54201097323
+    t_dokon1: V(DOK)=6 AT 3.6131570942
+    if_on: V(xs:if)=1.60217165947 at 0.6
+    d_trip1: t_stop1-t_ol1=2.04166092602
+    d_off1: t_run1-t_stop1=1.05869084787
+    d_trip2: t_stop2-t_run1=2.0425060458
+    vk_cc: V(K)=0.590123540727 at 1
+    vcco_cc: V(CCO)=0.0272301803089 at 1
+=== 4/C4t_t4_ovp.net 01:27:48
+== C4t_t4_ovp.net ... 3 s
+    vref: AVG(V(xs:vr))=2.50016069412 FROM 0.01 TO 0.1
+    t_stop1: V(xu1:dst)=0.5 AT 0.869241191705
+    t_run1: V(xu1:dst)=0.5 AT 2.20956841183
+    t_stop2: V(xu1:dst)=0.5 AT 3.44942950205
+    t_run2: V(xu1:dst)=0.5 AT 4.78975647971
+    vdel_max: MAX(V(DELAY))=4.56473350525 FROM 0 TO 5
+    vfc_max: MAX(V(FC))=4.59125471115 FROM 0 TO 5
+    t_ovp1: V(xs:ovo)=6 AT 2.22068482506e-08
+    v_trip1: V(OUT1)=24 at 2.22068482506e-08
+    t_ovr1: V(xs:ovo)=6 AT 5.32760213411e-05
+    v_rel1: V(OUT1)=24.000415802 at 5.32760213411e-05
+    d_off1: t_run1-t_stop1=1.34032722012
+    d_stop: t_stop1-t_ovp1=0.869241169498
+    v_trip2: V(OUT1)=30.9380264282 at 0.867312857122
+    dok_min: MIN(V(DOK))=-0.00670553836972 FROM 0.1 TO 5
+=== 4/C4t_t5_dok.net 01:27:51
+== C4t_t5_dok.net ... 4 s
+    vref: AVG(V(xs:vr))=2.50016069412 FROM 0.01 TO 0.1
+    vdel_max: MAX(V(DELAY))=0.124818645418 FROM 0 TO 0.5
+    vfc_max: MAX(V(FC))=4.59124469757 FROM 0 TO 0.5
+    dok_rip_max: MAX(V(DOK))=3.24115205785e-07 FROM 0.38 TO 0.5
+    dkc_rip_max: MAX(V(xs:dkc))=12.0216207504 FROM 0.38 TO 0.5
+    dkc_rip_min: MIN(V(xs:dkc))=-0.00103821337689 FROM 0.38 TO 0.5
+    dkd_rip_max: MAX(V(xs:dkd))=1.92006731033 FROM 0.38 TO 0.5
+    v_open: V(OUT1)=21.5569703955 at 0.111075749119
+    v_close: V(OUT1)=22.0680065155 at 0.25170018397
+    t_close_c: V(xs:dkc)=6 AT 0.25170018397
+    t_close_o: V(DOK)=6 AT 0.261725791193
+    d_close: t_close_o-t_close_c=0.0100256072232
+    t_open_c: V(xs:dkc)=6 AT 0.111075749119
+    t_open_o: V(DOK)=6 AT 0.111076532328
+    d_open: t_open_o-t_open_c=7.83209293961e-07
+=== 4/C2_a_full.net 01:27:56
+== C2_a_full.net ... 221 s
+    vo: AVG(V(OUT)-V(SGND))=23.9971408332 FROM 0.04 TO 0.05
+    vo_prev: AVG(V(OUT)-V(SGND))=23.9973479556 FROM 0.03 TO 0.04
+    vo1: AVG(V(OUT1)-V(SGND))=24.0171207002 FROM 0.04 TO 0.05
+    vo_pp: PP(V(OUT)-V(SGND))=0.0433864902316 FROM 0.04 TO 0.05
+    vo_max: MAX(V(OUT)-V(SGND))=24.018775957 FROM 0.04 TO 0.05
+    vo_min: MIN(V(OUT)-V(SGND))=23.9753894668 FROM 0.04 TO 0.05
+    io: AVG((V(OUT)-V(RTNS))/RL)=9.98632577326 FROM 0.04 TO 0.05
+    fsw: AVG(V(xu1:fsw))=100.880072891 FROM 0.04 TO 0.05
+    fsw_min: MIN(V(xu1:fsw))=95.1494750977 FROM 0.04 TO 0.05
+    fsw_max: MAX(V(xu1:fsw))=106.657623291 FROM 0.04 TO 0.05
+    bur_max: MAX(V(xu1:bur))=0 FROM 0.04 TO 0.05
+    bur_avg: AVG(V(xu1:bur))=0 FROM 0.04 TO 0.05
+    ik: AVG(I(Rled))=0.000863777511796 FROM 0.04 TO 0.05
+    vk: AVG(V(K)-V(SGND))=7.10805531378 FROM 0.04 TO 0.05
+    vk_min: MIN(V(K)-V(SGND))=6.86372280905 FROM 0.04 TO 0.05
+    vk_max: MAX(V(K)-V(SGND))=7.4005436956 FROM 0.04 TO 0.05
+    ibus: AVG(I(VBUS))=-0.622579745222 FROM 0.04 TO 0.05
+    pbus: AVG(-V(BUS)*I(VBUS))=248.933221902 FROM 0.04 TO 0.05
+    ilr_pk: MAX(abs(I(Lr)))=3.62737298012 FROM 0 TO 0.05
+    idss_max: MAX(I(Dss))=4.99952693644e-06 FROM 0.04 TO 0.05
+    iopto: AVG(I(RFMX))=0.000274003365037 FROM 0.04 TO 0.05
+    vopc_min: MIN(V(OPC))=1.58954691887 FROM 0.04 TO 0.05
+    visen_max: MAX(V(ISEN))=0.154053002596 FROM 0.04 TO 0.05
+    visen_avg: AVG(V(ISEN))=0.13924611756 FROM 0.04 TO 0.05
+    ivcc: AVG(I(VVCC))=-0.00350051586719 FROM 0.04 TO 0.05
+    vboot_min: MIN(V(VBOOT)-V(SW))=15.5698547363 FROM 0.04 TO 0.05
+    vline: AVG(V(LINE))=1.65166241615 FROM 0.04 TO 0.05
+    vdelay_max: MAX(V(DELAY))=0 FROM 0 TO 0.05
+    lat_max: MAX(V(xu1:lat))=0 FROM 0 TO 0.05
+    visen_pk: MAX(V(ISEN))=0.221148133278 FROM 0 TO 0.05
+    fsw_start: MAX(V(xu1:fsw))=238.199645996 FROM 0 TO 0.05
+    pout: AVG((V(OUT)-V(RTNS))*(V(OUT)-V(RTNS))/RL)=239.344170778 FROM 0.04 TO 0.05
+    eta: pout/pbus=0.961479423877
+=== 4/C4_p0_full.net 01:31:37
+== C4_p0_full.net ... 592 s
+   ! Direct Newton iteration failed to find operating point.
+    vo: AVG(V(OUT)-V(SGND))=23.9971218392 FROM 0.04 TO 0.05
+    vo_prev: AVG(V(OUT)-V(SGND))=23.9973290379 FROM 0.03 TO 0.04
+    vo1: AVG(V(OUT1)-V(SGND))=24.0171019597 FROM 0.04 TO 0.05
+    vo_pp: PP(V(OUT)-V(SGND))=0.0434513369828 FROM 0.04 TO 0.05
+    vo_max: MAX(V(OUT)-V(SGND))=24.0187931277 FROM 0.04 TO 0.05
+    vo_min: MIN(V(OUT)-V(SGND))=23.9753417908 FROM 0.04 TO 0.05
+    io: AVG((V(OUT)-V(RTNS))/RL)=9.9863178689 FROM 0.04 TO 0.05
+    fsw: AVG(V(xu1:fsw))=100.881021376 FROM 0.04 TO 0.05
+    fsw_min: MIN(V(xu1:fsw))=95.2918014526 FROM 0.04 TO 0.05
+    fsw_max: MAX(V(xu1:fsw))=106.556510925 FROM 0.04 TO 0.05
+    bur_max: MAX(V(xu1:bur))=0 FROM 0.04 TO 0.05
+    bur_avg: AVG(V(xu1:bur))=0 FROM 0.04 TO 0.05
+    ik: AVG(I(Rled))=0.000863934726556 FROM 0.04 TO 0.05
+    vk: AVG(V(K)-V(SGND))=7.10732818374 FROM 0.04 TO 0.05
+    vk_min: MIN(V(K)-V(SGND))=6.86316013033 FROM 0.04 TO 0.05
+    vk_max: MAX(V(K)-V(SGND))=7.39954376341 FROM 0.04 TO 0.05
+    ibus: AVG(I(VBUS))=-0.622752050624 FROM 0.04 TO 0.05
+    pbus: AVG(-V(BUS)*I(VBUS))=249.002113043 FROM 0.04 TO 0.05
+    ilr_pk: MAX(abs(I(Lr)))=3.52823281288 FROM 0 TO 0.05
+    idss_max: MAX(I(Dss))=5.73509623791e-06 FROM 0.04 TO 0.05
+    iopto: AVG(I(RFMX))=0.000274009056019 FROM 0.04 TO 0.05
+    vopc_min: MIN(V(OPC))=1.47947180271 FROM 0.04 TO 0.05
+    visen_max: MAX(V(ISEN))=0.021281754598 FROM 0.04 TO 0.05
+    visen_avg: AVG(V(ISEN))=0.0180522989395 FROM 0.04 TO 0.05
+    ivcc: AVG(I(VVCC))=-0.00665468544636 FROM 0.04 TO 0.05
+    vboot_min: MIN(V(VBOOT)-V(SW))=15.5697631836 FROM 0.04 TO 0.05
+    vline: AVG(V(LINE))=1.6516204312 FROM 0.04 TO 0.05
+    vdelay_max: MAX(V(DELAY))=2.67032032752e-06 FROM 0 TO 0.05
+    lat_max: MAX(V(xu1:lat))=0 FROM 0 TO 0.05
+    visen_pk: MAX(V(ISEN))=0.039583247155 FROM 0 TO 0.05
+    fsw_start: MAX(V(xu1:fsw))=238.176712036 FROM 0 TO 0.05
+    pout: AVG((V(OUT)-V(RTNS))*(V(OUT)-V(RTNS))/RL)=239.343792106 FROM 0.04 TO 0.05
+    eta: pout/pbus=0.961211891665
+    t_dokoff1: V(DOK)=6 AT 0.000924086398861
+    t_dokon1: V(DOK)=6 AT 0.0131309627376
+    vo1_max: MAX(V(OUT1)-V(SGND))=24.1746406671 FROM 0 TO 0.05
+    io_max: MAX(abs(I(Rsh)))=10.0328979492 FROM 0 TO 0.05
+    tmr_max: MAX(V(xs:tmr))=0.029199950397 FROM 0 TO 0.05
+    oc1_frac: AVG(V(xu1:oc1))=0 FROM 0 TO 0.05
+    vfc_max: MAX(V(FC))=4.59124469757 FROM 0 TO 0.05
+=== 5 01:41:30
+== S4_one_way_cascade_r230.asc ... 236 s
+    vo: AVG(V(OUT)-V(SGND))=23.9979063509 FROM 0.03 TO 0.05
+    vo_prev: AVG(V(OUT)-V(SGND))=23.9979076686 FROM 0.01 TO 0.03
+    vo1: AVG(V(OUT1)-V(SGND))=24.0178780784 FROM 0.03 TO 0.05
+    vo_pp: PP(V(OUT)-V(SGND))=0.0254039940105 FROM 0.03 TO 0.05
+    vo_max: MAX(V(OUT)-V(SGND))=24.0113754224 FROM 0.03 TO 0.05
+    vo_min: MIN(V(OUT)-V(SGND))=23.9859714284 FROM 0.03 TO 0.05
+    io: AVG((V(OUT)-V(RTNS))/RL)=9.98664434076 FROM 0.03 TO 0.05
+    fsw: AVG(V(FSW))=101.171017635 FROM 0.03 TO 0.05
+    fsw_min: MIN(V(FSW))=92.1000213623 FROM 0.03 TO 0.05
+    fsw_max: MAX(V(FSW))=110.04549408 FROM 0.03 TO 0.05
+    bst_max: MAX(V(BST))=0 FROM 0.03 TO 0.05
+    bst_avg: AVG(V(BST))=0 FROM 0.03 TO 0.05
+    ik: AVG(I(Rled))=0.00139308623925 FROM 0.03 TO 0.05
+    vk: AVG(V(K)-V(SGND))=7.24901524296 FROM 0.03 TO 0.05
+    vk_min: MIN(V(K)-V(SGND))=7.04455183833 FROM 0.03 TO 0.05
+    vk_max: MAX(V(K)-V(SGND))=7.48433301574 FROM 0.03 TO 0.05
+    ibus: AVG(I(VBUS))=-0.621846557346 FROM 0.03 TO 0.05
+    pbus: AVG(-V(BUS)*I(VBUS))=248.796868185 FROM 0.03 TO 0.05
+    ilr_pk: MAX(abs(I(Lr)))=4.79324579239 FROM 0 TO 0.05
+    idss_max: MAX(I(Dss))=3.54516578227e-06 FROM 0.03 TO 0.05
+    po: AVG((V(OUT)-V(RTNS))*(V(OUT)-V(RTNS))/RL)=239.359382358 FROM 0.03 TO 0.05
+    eta_llc: po/pbus=0.962067505526
+    vbus_avg: AVG(V(BUS))=400.158839426 FROM 0.03 TO 0.05
+    vbus_pp: PP(V(BUS))=13.3811340332 FROM 0.03 TO 0.05
+=== ALL DONE 01:45:27
+C:              238G  235G  3.9G  99% /c

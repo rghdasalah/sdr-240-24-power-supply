@@ -1,0 +1,232 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S2_PFC\Characterization\C4_softstart.net
+Start Time: Thu Dec  3 13:12:21 2026
+Options:plotwinsize=0
+
+.step test=1 vss=0
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=2 vss=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=3 vss=0
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=1 vss=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=2 vss=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=3 vss=1
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=1 vss=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=2 vss=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=3 vss=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=1 vss=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=2 vss=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=3 vss=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=1 vss=4
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=2 vss=4
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=3 vss=4
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=1 vss=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=2 vss=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=3 vss=5
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=1 vss=5.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=2 vss=5.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=3 vss=5.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=1 vss=6
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=2 vss=6
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=3 vss=6
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=1 vss=6.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=2 vss=6.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=3 vss=6.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=1 vss=7
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=2 vss=7
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=3 vss=7
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=1 vss=7.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=2 vss=7.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=3 vss=7.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=1 vss=8
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=2 vss=8
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=3 vss=8
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=1 vss=9
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=2 vss=9
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=3 vss=9
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=1 vss=10
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=2 vss=10
+Direct Newton iteration succeeded in finding operating point.
+
+.step test=3 vss=10
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 32.971 seconds.
+Total iterations: 104023
+
+Files loaded:
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S2_PFC\Characterization\C4_softstart.net
+C:\Users\pc\AppData\Local\LTspice\lib\sub\LT1248.sub
+
+
+Measurement: vao
+  step	AVG(V(VAO))	FROM	TO
+     1	11.4839487076	0.0011	0.0012
+     2	11.4839487076	0.0011	0.0012
+     3	11.4839487076	0.0011	0.0012
+     4	11.4857282639	0.0011	0.0012
+     5	11.4857282639	0.0011	0.0012
+     6	11.4857282639	0.0011	0.0012
+     7	11.4857473373	0.0011	0.0012
+     8	11.4857473373	0.0011	0.0012
+     9	11.4857473373	0.0011	0.0012
+    10	11.4857654571	0.0011	0.0012
+    11	11.4857654571	0.0011	0.0012
+    12	11.4857654571	0.0011	0.0012
+    13	11.4857845306	0.0011	0.0012
+    14	11.4857845306	0.0011	0.0012
+    15	11.4857845306	0.0011	0.0012
+    16	11.4858036041	0.0011	0.0012
+    17	11.4858036041	0.0011	0.0012
+    18	11.4858036041	0.0011	0.0012
+    19	11.4858131409	0.0011	0.0012
+    20	11.4858131409	0.0011	0.0012
+    21	11.4858131409	0.0011	0.0012
+    22	11.4858226776	0.0011	0.0012
+    23	11.4858226776	0.0011	0.0012
+    24	11.4858226776	0.0011	0.0012
+    25	11.4858322144	0.0011	0.0012
+    26	11.4858322144	0.0011	0.0012
+    27	11.4858322144	0.0011	0.0012
+    28	11.4858417511	0.0011	0.0012
+    29	11.4858417511	0.0011	0.0012
+    30	11.4858417511	0.0011	0.0012
+    31	11.4858512878	0.0011	0.0012
+    32	11.4858512878	0.0011	0.0012
+    33	11.4858512878	0.0011	0.0012
+    34	11.4858512878	0.0011	0.0012
+    35	11.4858512878	0.0011	0.0012
+    36	11.4858512878	0.0011	0.0012
+    37	11.4858512878	0.0011	0.0012
+    38	11.4858512878	0.0011	0.0012
+    39	11.4858512878	0.0011	0.0012
+    40	11.4858512878	0.0011	0.0012
+    41	11.4858512878	0.0011	0.0012
+    42	11.4858512878	0.0011	0.0012
+
+Measurement: duty
+  step	AVG(V(GT)>5)	FROM	TO
+     1	0.961446244935	0.0007	0.0012
+     2	0	0.0007	0.0012
+     3	0.961446244935	0.0007	0.0012
+     4	0.961446244935	0.0007	0.0012
+     5	0	0.0007	0.0012
+     6	0.961446244935	0.0007	0.0012
+     7	0.961446244935	0.0007	0.0012
+     8	0	0.0007	0.0012
+     9	0.961446244935	0.0007	0.0012
+    10	0.961446244935	0.0007	0.0012
+    11	0	0.0007	0.0012
+    12	0.961446244935	0.0007	0.0012
+    13	0.961446244935	0.0007	0.0012
+    14	0	0.0007	0.0012
+    15	0.961446244935	0.0007	0.0012
+    16	0.961446244935	0.0007	0.0012
+    17	0	0.0007	0.0012
+    18	0.961446244935	0.0007	0.0012
+    19	0.961446244935	0.0007	0.0012
+    20	0	0.0007	0.0012
+    21	0.961446244935	0.0007	0.0012
+    22	0.961446244935	0.0007	0.0012
+    23	0	0.0007	0.0012
+    24	0.961446244935	0.0007	0.0012
+    25	0.961446244935	0.0007	0.0012
+    26	0	0.0007	0.0012
+    27	0.961446244935	0.0007	0.0012
+    28	0.961446244935	0.0007	0.0012
+    29	0	0.0007	0.0012
+    30	0.961446244935	0.0007	0.0012
+    31	0.961446244935	0.0007	0.0012
+    32	0	0.0007	0.0012
+    33	0.961446244935	0.0007	0.0012
+    34	0.961446244935	0.0007	0.0012
+    35	0	0.0007	0.0012
+    36	0.961446244935	0.0007	0.0012
+    37	0.961446244935	0.0007	0.0012
+    38	0	0.0007	0.0012
+    39	0.961446244935	0.0007	0.0012
+    40	0.961446244935	0.0007	0.0012
+    41	0	0.0007	0.0012
+    42	0.961446244935	0.0007	0.0012

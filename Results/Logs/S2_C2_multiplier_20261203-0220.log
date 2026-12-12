@@ -1,0 +1,222 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S2_PFC\Characterization\C2_multiplier.net
+Start Time: Thu Dec  3 02:19:54 2026
+Options:plotwinsize=0
+
+.step iac=2.5e-05 va=3
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step iac=5e-05 va=3
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step iac=0.0001 va=3
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step iac=0.0002 va=3
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step iac=0.0004 va=3
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step iac=2.5e-05 va=4
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step iac=5e-05 va=4
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step iac=0.0001 va=4
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step iac=0.0002 va=4
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step iac=0.0004 va=4
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step iac=2.5e-05 va=5
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step iac=5e-05 va=5
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step iac=0.0001 va=5
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step iac=0.0002 va=5
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step iac=0.0004 va=5
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step iac=2.5e-05 va=6
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step iac=5e-05 va=6
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step iac=0.0001 va=6
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step iac=0.0002 va=6
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step iac=0.0004 va=6
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step iac=2.5e-05 va=7
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step iac=5e-05 va=7
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step iac=0.0001 va=7
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step iac=0.0002 va=7
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+
+.step iac=0.0004 va=7
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+Total elapsed time: 6.452 seconds.
+Total iterations: 40027
+
+Files loaded:
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S2_PFC\Characterization\C2_multiplier.net
+C:\Users\pc\AppData\Local\LTspice\lib\sub\LT1248.sub
+
+
+Measurement: im
+  step	AVG(-I(Vmo))	FROM	TO
+     1	-2.4025523544e-06	0.001	0.002
+     2	-4.8051047088e-06	0.001	0.002
+     3	-9.61020941759e-06	0.001	0.002
+     4	-1.92204188352e-05	0.001	0.002
+     5	-3.84408376704e-05	0.001	0.002
+     6	-6.50252241031e-06	0.001	0.002
+     7	-1.30050448206e-05	0.001	0.002
+     8	-2.60100896412e-05	0.001	0.002
+     9	-5.20201792825e-05	0.001	0.002
+    10	-0.000104040358565	0.001	0.002
+    11	-1.26024424389e-05	0.001	0.002
+    12	-2.52048848779e-05	0.001	0.002
+    13	-5.04097697558e-05	0.001	0.002
+    14	-0.000100819539512	0.001	0.002
+    15	-0.000201639079023	0.001	0.002
+    16	-2.07023131225e-05	0.001	0.002
+    17	-4.14046262449e-05	0.001	0.002
+    18	-8.28092524899e-05	0.001	0.002
+    19	-0.00016561850498	0.001	0.002
+    20	-0.000248282914981	0.001	0.002
+    21	-3.08021335514e-05	0.001	0.002
+    22	-6.16042671027e-05	0.001	0.002
+    23	-0.000123208534205	0.001	0.002
+    24	-0.000246417068411	0.001	0.002
+    25	-0.000248323281994	0.001	0.002
+
+Measurement: viac
+  step	AVG(V(IAC))	FROM	TO
+     1	2.80493593216	0.001	0.002
+     2	3.60493588448	0.001	0.002
+     3	5.20493602753	0.001	0.002
+     4	8.40493583679	0.001	0.002
+     5	14.8049354553	0.001	0.002
+     6	2.80493593216	0.001	0.002
+     7	3.60493588448	0.001	0.002
+     8	5.20493602753	0.001	0.002
+     9	8.40493583679	0.001	0.002
+    10	14.8049354553	0.001	0.002
+    11	2.80493593216	0.001	0.002
+    12	3.60493588448	0.001	0.002
+    13	5.20493602753	0.001	0.002
+    14	8.40493583679	0.001	0.002
+    15	14.8049354553	0.001	0.002
+    16	2.80493593216	0.001	0.002
+    17	3.60493588448	0.001	0.002
+    18	5.20493602753	0.001	0.002
+    19	8.40493583679	0.001	0.002
+    20	14.8049354553	0.001	0.002
+    21	2.80493593216	0.001	0.002
+    22	3.60493588448	0.001	0.002
+    23	5.20493602753	0.001	0.002
+    24	8.40493583679	0.001	0.002
+    25	14.8049354553	0.001	0.002

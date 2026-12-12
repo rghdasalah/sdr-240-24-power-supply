@@ -1,0 +1,7 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\S3c\e2_ref.net
+Start Time: Thu Dec  3 23:44:51 2026
+Options:solver=alt plotwinsize=0
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\S3c\e2_ref.net(116): Instance with that name already defined.
+Bgl OUT RTNS I=V(OUT,RTNS)*table(time,0,0,0.005,0,0.00501,0.416667,0.06,0.416667)
+^^^

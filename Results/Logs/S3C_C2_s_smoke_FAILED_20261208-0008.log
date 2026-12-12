@@ -1,0 +1,3 @@
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\C\C2_s_smoke.net(77): Expected device instantiation or directive here.
+\1\n.meas TRAN iopto AVG I(RFMX) FROM {TST-TW} TO {TST}
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^

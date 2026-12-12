@@ -1,0 +1,30 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\C\C1_U2.net
+Start Time: Mon Dec  7 23:52:57 2026
+Options:plotwinsize=0 solver=alt
+solver = Alternate
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 230.938 seconds.
+Total iterations: 31324964
+
+Files loaded:
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\C\C1_U2.net
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\Models\L6599A_macro.sub
+
+v1: V(DELAY)=0.148964027402 at 0.0012
+v2: V(DELAY)=0.296734308174 at 0.0022
+ich: 1u*(v2-v1)/1m+(v1+v2)/2/100k=0.00014999877245
+t205: V(DELAY)=2.05 AT 0.0148973830713
+t35: V(DELAY)=3.5 AT 0.0267722610839
+t033: V(DELAY)=0.33 AT 0.262918935509
+tpfs: V(PFS)=7.5 AT 0.0148980886873
+Measurement "tpfsr" FAIL'ed
+lvg_off: MAX(V(LVG))=0 FROM 0.0277722610839 TO 0.261918935509
+lvg_on: MAX(V(LVG))=0 FROM 0.263918935509 TO 0.265918935509
+fsw_pre: AVG(V(xu1:fsw))=59.1023635864 FROM 0.0001 TO 0.0002
+fsw_oc: AVG(V(xu1:fsw))=286.415710449 FROM 0.005 TO 0.006
+dmax: MAX(V(DELAY))=3.50005960464 FROM 0 TO 0.6

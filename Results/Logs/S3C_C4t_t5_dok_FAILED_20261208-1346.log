@@ -1,0 +1,7 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\C\C4t_t5_dok.net
+Start Time: Tue Dec  8 13:46:32 2026
+Options:plotwinsize=0 solver=alt
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\C\C4_secprot.sub(42): Node or model name expected.
+MRS TMR OLB SGND 2N7002
+                       ^

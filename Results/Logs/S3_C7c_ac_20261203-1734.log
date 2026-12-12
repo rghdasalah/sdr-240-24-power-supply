@@ -1,0 +1,84 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\Characterization\C7c_ac.net
+Start Time: Thu Dec  3 17:34:50 2026
+
+.step iled=0.0005
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step iled=0.001
+Direct Newton iteration succeeded in finding operating point.
+
+.step iled=0.002
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 0.079 seconds.
+Total iterations: 7
+
+Files loaded:
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\Characterization\C7c_ac.net
+C:\Users\pc\AppData\Local\LTspice\lib\sub\PC817.sub
+
+
+Measurement: g_100
+  step	mag(I(Vm))	at
+     1	(3.81456039372dB,0°)	100
+     2	(5.0212740744dB,0°)	100
+     3	(5.84477126604dB,0°)	100
+
+Measurement: g_1000
+  step	mag(I(Vm))	at
+     1	(3.81450462681dB,0°)	1000
+     2	(5.0212602185dB,0°)	1000
+     3	(5.84476769325dB,0°)	1000
+
+Measurement: g_3000
+  step	mag(I(Vm))	at
+     1	(3.8140537506dB,0°)	3000
+     2	(5.02114818836dB,0°)	3000
+     3	(5.84473880564dB,0°)	3000
+
+Measurement: g_10000
+  step	mag(I(Vm))	at
+     1	(3.80893154896dB,0°)	10000
+     2	(5.01987485091dB,0°)	10000
+     3	(5.84441042937dB,0°)	10000
+
+Measurement: g_30000
+  step	mag(I(Vm))	at
+     1	(3.76413183371dB,0°)	30000
+     2	(5.00868971682dB,0°)	30000
+     3	(5.84152285794dB,0°)	30000
+
+Measurement: g_100000
+  step	mag(I(Vm))	at
+     1	(3.28490592172dB,0°)	100000
+     2	(4.88352315982dB,0°)	100000
+     3	(5.80883164161dB,0°)	100000
+
+Measurement: p_1000
+  step	ph(I(Vm))	at
+     1	(-13.7010499227dB,180°)	1000
+     2	(-19.7468224894dB,180°)	1000
+     3	(-25.6315369163dB,180°)	1000
+
+Measurement: p_3000
+  step	ph(I(Vm))	at
+     1	(-4.15892550816dB,180°)	3000
+     2	(-10.2044720909dB,180°)	3000
+     3	(-16.0891310792dB,180°)	3000
+
+Measurement: p_10000
+  step	ph(I(Vm))	at
+     1	(6.29523740792dB,180°)	10000
+     2	(0.252254842535dB,180°)	10000
+     3	(-5.63177481076dB,180°)	10000
+
+Measurement: p_30000
+  step	ph(I(Vm))	at
+     1	(15.8077613282dB,180°)	30000
+     2	(9.7872206995dB,180°)	30000
+     3	(3.90872524591dB,180°)	30000

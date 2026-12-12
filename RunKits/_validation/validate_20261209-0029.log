@@ -1,0 +1,16 @@
+=== 1_S1_FrontEnd 00:29:21
+== S1_T01_Inrush.asc ... 12 s
+== S1_T02_Leakage.asc ... 8 s
+== S1_T03_SwitchOn.asc ... 43 s
+=== 2_S2_PFC 00:30:24
+== S2_T01_Steady.asc ... 1283 s
+== S2_T02_Startup.asc ... 275 s
+== S2_T03_LoadStep.asc ... no log produced
+=== 3_S3_LLC_behavioural 00:56:23
+== S3b_LLC_feedback_frozen.asc ... 1 s
+   ! C:\Users\pc\Desktop\SDR-240-24-Project\RunKits\3_S3_LLC_behavioural\S3b_LLC_feedback_frozen.net(1): Syntax err
+== S3c_LLC_protection_frozen.asc ... Exception ignored while flushing sys.stdout:
+OSError: [Errno 28] No space left on device
+
+
+

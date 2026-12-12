@@ -1,0 +1,31 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S2_PFC\Characterization\C1_supply_osc.net
+Start Time: Thu Dec  3 02:21:07 2026
+Options:plotwinsize=0
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 33.832 seconds.
+Total iterations: 5833378
+
+Files loaded:
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S2_PFC\Characterization\C1_supply_osc.net
+C:\Users\pc\AppData\Local\LTspice\lib\sub\LT1248.sub
+
+t_on: V(GT)=5 AT 0.00500000318066
+vcc_on: V(VCC)=5.00000333786 at 0.00500000318066
+t_off: V(GT)=5 AT 0.035996721567
+vcc_off: V(VCC)=5.00327831131 at 0.035996721567
+vref: AVG(V(REF))=7.49880788202 FROM 0.015 TO 0.02
+t1: V(GT)=5 AT 0.0251106354646
+t2: V(GT)=5 AT 0.0261167550029
+fosc: 100/(t2-t1)=99391.7682691
+dmax: AVG(V(GT)>5)=0.960513924165 FROM 0.019 TO 0.02
+vgt_hi: MAX(V(GT))=15.9998178482 FROM 0.019 TO 0.02
+vgt_lo: MIN(V(GT))=4.80000562675e-06 FROM 0.019 TO 0.02
+viac: AVG(V(IAC))=5.20493602746 FROM 0.019 TO 0.02
+vss: AVG(V(SS))=2.27116969619 FROM 0.019 TO 0.02
+icc: AVG(-I(Vcc))=0.00347560784408 FROM 0.019 TO 0.02

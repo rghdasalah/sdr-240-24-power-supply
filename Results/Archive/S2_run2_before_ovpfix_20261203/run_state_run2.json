@@ -1,0 +1,56 @@
+{
+ "S2_T01_Steady": {
+  "1": {
+   "log": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S2_T01_Steady_c1_20261203-1019.log",
+   "wall": 295.035344
+  },
+  "3": {
+   "log": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S2_T01_Steady_c3_20261203-1025.log",
+   "wall": 315.04159
+  },
+  "2": {
+   "log": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S2_T01_Steady_c2_20261203-1031.log",
+   "wall": 375.091889
+  }
+ },
+ "S2_T02_Startup": {
+  "1": {
+   "log": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S2_T02_Startup_c1_20261203-1036.log",
+   "wall": 320.033355
+  },
+  "2": {
+   "log": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S2_T02_Startup_c2_20261203-1042.log",
+   "wall": 310.068117
+  }
+ },
+ "S2_T03_LoadStep": {
+  "1": {
+   "log": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S2_T03_LoadStep_c1_20261203-1048.log",
+   "wall": 345.053268
+  },
+  "2": {
+   "log": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S2_T03_LoadStep_c2_20261203-1053.log",
+   "wall": 345.041319
+  },
+  "3": {
+   "log": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S2_T03_LoadStep_c3_20261203-1058.log",
+   "wall": 276.26349
+  },
+  "4": {
+   "log": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S2_T03_LoadStep_c4_20261203-1103.log",
+   "wall": 275.051357
+  }
+ },
+ "S2_T00_R6020PNJ": {
+  "1": {
+   "log": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S2_T00_R6020PNJ_c1_20261203-1108.log",
+   "wall": 310.057401
+  }
+ },
+ "S2_T00_UPSC600": {
+  "1": {
+   "log": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S2_T00_UPSC600_c1_20261203-1113.log",
+   "wall": 305.062072
+  }
+ }
+}

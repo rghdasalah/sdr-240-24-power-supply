@@ -1,0 +1,30 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S2_PFC\S2_T03_LoadStep_c3.net
+Start Time: Thu Dec  3 10:54:00 2026
+Options:plotwinsize=0 solver=alt
+solver = Alternate
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 261.749 seconds.
+Total iterations: 18375689
+
+Files loaded:
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S2_PFC\S2_T03_LoadStep_c3.net
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\Models\SDR240_models.lib
+C:\Users\pc\AppData\Local\LTspice\lib\sub\LT1248.sub
+
+vbus_pre: AVG(V(BUS,PGND))=396.595723537 FROM 0.0333333333333 TO 0.0666666666667
+vbus_max: MAX(V(BUS,PGND))=398.380905151 FROM 0.0666666666667 TO 0.2
+vbus_min: MIN(V(BUS,PGND))=329.351071477 FROM 0.0666666666667 TO 0.2
+vbus_end: AVG(V(BUS,PGND))=378.653774109 FROM 0.166666666667 TO 0.2
+va_pre: AVG(V(VAOUT,PGND))=4.45176417811 FROM 0.0333333333333 TO 0.0666666666667
+va_end: AVG(V(VAOUT,PGND))=6.10959464675 FROM 0.166666666667 TO 0.2
+iin_pk: MAX(abs(I(Lsrc)))=3.93451189995 FROM 0.0666666666667 TO 0.2
+il_max: MAX(I(Lboost))=16.6630573273 FROM 0.0666666666667 TO 0.2
+ibyp_max: MAX(I(Dbyp))=6.49526071548 FROM 0.0666666666667 TO 0.2
+vds_max: MAX(V(PFC_SW,PGND))=396.014836431 FROM 0.0666666666667 TO 0.2

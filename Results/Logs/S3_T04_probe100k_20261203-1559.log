@@ -1,0 +1,35 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\S3_T04_probe100k.net
+Start Time: Thu Dec  3 15:58:27 2026
+Options:plotwinsize=0
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 70.788 seconds.
+Total iterations: 4376868
+
+Files loaded:
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\S3_T04_probe100k.net
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.mos
+
+vo: AVG(V(OUT)-V(SGND))=24.1036215667 FROM 0.0026 TO 0.003
+vo_prev: AVG(V(OUT)-V(SGND))=24.1036257139 FROM 0.0022 TO 0.0026
+vo1: AVG(V(OUT1)-V(SGND))=24.1236822969 FROM 0.0026 TO 0.003
+vo_pp: PP(V(OUT)-V(SGND))=0.00250243396204 FROM 0.0026 TO 0.003
+irl: AVG((V(OUT)-V(RTNS))/RL)=10.0306373561 FROM 0.0026 TO 0.003
+ibus: AVG(I(VBUS))=-0.627699539903 FROM 0.0026 TO 0.003
+ilr_rms: RMS(I(Lr))=1.7228401944 FROM 0.0026 TO 0.003
+ilr_pk: MAX(I(Lr))=2.44219732285 FROM 0.0026 TO 0.003
+ilr_hoff: I(Lr)=1.53784525394 at 0.002995
+ilr_loff: I(Lr)=-1.4840105772 at 0.003
+vsw_lon: V(SW)=-0.656584101268 at 0.0029952660538
+vds_hon: V(BUS)-V(SW)=-0.661111556075 at 0.00299026607507
+vcr_max: MAX(V(SW)-V(A))=300.368436059 FROM 0.0026 TO 0.003
+vcr_min: MIN(V(SW)-V(A))=99.6169433594 FROM 0.0026 TO 0.003
+vrd_max: MAX(V(OUT1)-V(S1))=49.3495559692 FROM 0.0026 TO 0.003
+id_pk: MAX(I(D1))=16.2667427063 FROM 0.0026 TO 0.003
+iq1_rms: RMS(Id(Q1))=1.217311004 FROM 0.0026 TO 0.003

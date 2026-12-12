@@ -1,0 +1,92 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S1_FrontEnd\S1_T01_Inrush.net
+Start Time: Thu Dec  3 01:10:33 2026
+Options:plotwinsize=0
+
+.step case=1
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step case=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step case=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step case=4
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 25.047 seconds.
+Total iterations: 385626
+
+Files loaded:
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S1_FrontEnd\S1_T01_Inrush.net
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\Models\SDR240_models.lib
+
+
+Measurement: iin_pk
+  step	MAX(abs(I(Lsrc)))	FROM	TO
+     1	42.9715232849	0	0.15
+     2	20.9786891937	0	0.15
+     3	81.9589157104	0	0.149998152639
+     4	40.7878608704	0	0.15
+
+Measurement: i2t
+  step	INTEG(I(Lsrc)*I(Lsrc))	FROM	TO
+     1	1.53558753253	0	0.15
+     2	0.352534920984	0	0.15
+     3	1.80163689649	0	0.149998152639
+     4	0.414525730078	0	0.15
+
+Measurement: ibyp_pk
+  step	MAX(I(Dbyp))	FROM	TO
+     1	42.4138374329	0	0.15
+     2	20.7261943817	0	0.15
+     3	54.3991279602	0	0.149998152639
+     4	26.7337017059	0	0.15
+
+Measurement: ibulk_pk
+  step	MAX(I(Dbyp)+I(Lboost))	FROM	TO
+     1	42.7590846717	0	0.15
+     2	20.8999327868	0	0.15
+     3	54.5815540701	0	0.149998152639
+     4	26.8177705631	0	0.15
+
+Measurement: icx_pk
+  step	MAX(abs(I(Cx1)))	FROM	TO
+     1	3.73511815071	0	0.15
+     2	1.90255498886	0	0.15
+     3	46.8293380737	0	0.149998152639
+     4	23.4991645813	0	0.15
+
+Measurement: iboost_pk
+  step	MAX(I(Lboost))	FROM	TO
+     1	0.886736214161	0	0.15
+     2	0.384023725986	0	0.15
+     3	0.86453139782	0	0.149998152639
+     4	0.374166280031	0	0.15
+
+Measurement: vbus_pk
+  step	MAX(V(BUS,PGND))	FROM	TO
+     1	322.826924086	0	0.15
+     2	160.416108847	0	0.15
+     3	322.877503276	0	0.149998152639
+     4	160.436730027	0	0.15
+
+Measurement: vbus_end
+  step	V(BUS,PGND)	at
+     1	322.78423797	0.145
+     2	160.375690634	0.145
+     3	322.85095286	0.145
+     4	160.398556703	0.145
+
+Measurement: tntc_end
+  step	V(T_NTC)	at
+     1	29.4290924072	0.145
+     2	26.0759544373	0.145
+     3	29.7633018494	0.145
+     4	26.1571273804	0.145

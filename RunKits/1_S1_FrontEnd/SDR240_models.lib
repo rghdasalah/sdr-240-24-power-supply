@@ -1,0 +1,36 @@
+* =====================================================================
+* SDR240_models.lib  -  project model library, Mean Well SDR-240-24 simulation
+* ---------------------------------------------------------------------
+* Every model is tagged with its evidence class:
+*   [A] datasheet  [B] external reference  [C] engineering assumption
+* Semiconductor models (diodes, MOSFETs) come from the LTspice standard
+* library (standard.dio / standard.mos) and are NOT redefined here.
+* =====================================================================
+
+* ---------------------------------------------------------------------
+* NTC_5R : inrush-limiting NTC thermistor with self-heating (thermal RC)
+* ---------------------------------------------------------------------
+* Electrical:  R(T) = R25 * exp( B * (1/(T+273.15) - 1/298.15) )
+* Thermal:     Cth * dT/dt = P - (T - Tamb)/Rth ,  P = V^2/R(T)
+*              (node "t" carries temperature in degC as a voltage)
+* Parameters:
+*   R25  = 5 ohm  [C] chosen from the datasheet inrush numbers:
+*                     325 V / 55 A ~ 5.9 ohm total cold-path impedance
+*                     (doc 02 sect. 5.3)
+*   B    = 3000 K [C] typical for power NTC discs (range ~2700-3500 K)
+*   Rth  = 50 K/W [C] ~ 20 mW/K dissipation constant (15 mm disc class)
+*   Cth  = 1.6 J/K[C] gives tau = Rth*Cth = 80 s (typical 60-120 s)
+*   Tamb = 25 degC[A] datasheet Note 1 reference ambient
+* Validity: the B-equation is used for 0..200 degC. Thermal values only
+* affect steady-state NTC loss, not the first-cycle inrush peak (the NTC
+* cannot heat significantly within 10 ms: tau = 80 s).
+* Pins: a b (symmetrical electrical terminals), t = body temperature output
+*       (degC as volts, observation only - leave unloaded or high-impedance)
+* ---------------------------------------------------------------------
+.subckt NTC_5R a b t params: R25=5 B=3000 Rth=50 Cth=1.6 Tamb=25
+Bntc a b I=V(a,b)/( {R25}*exp({B}*(1/(limit(V(t),-50,250)+273.15)-1/298.15)) )
+Bheat 0 t I=V(a,b)*V(a,b)/( {R25}*exp({B}*(1/(limit(V(t),-50,250)+273.15)-1/298.15)) )
+Rth t tamb {Rth}
+Vamb tamb 0 {Tamb}
+Cth t 0 {Cth}
+.ends NTC_5R

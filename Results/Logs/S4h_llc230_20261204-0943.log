@@ -1,0 +1,37 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S4_System\s4h_llc230.net
+Start Time: Fri Dec  4 09:34:46 2026
+Options:solver=alt plotwinsize=0
+solver = Alternate
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+WARNING: Node hol is floating and connected to current source xp:BHO.  It's .op solution is defined solely by a .ic statement.
+WARNING: Node hcc is floating and connected to current source xp:BHC.  It's .op solution is defined solely by a .ic statement.
+WARNING: Node tol is floating and connected to current source xp:BTO.  It's .op solution is defined solely by a .ic statement.
+WARNING: Node tcc is floating and connected to current source xp:BTC.  It's .op solution is defined solely by a .ic statement.
+WARNING: Node trs is floating and connected to current source xp:BTR.  It's .op solution is defined solely by a .ic statement.
+
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 489.514 seconds.
+Total iterations: 17923741
+
+Files loaded:
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S4_System\s4h_llc230.net
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\Users\pc\AppData\Local\LTspice\lib\sub\LT1431.sub
+C:\Users\pc\AppData\Local\LTspice\lib\sub\PC817.sub
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\S3c\S3c_prot.sub
+
+vo_pre: AVG(V(OUT)-V(SGND))=23.9979098623 FROM 0.025 TO 0.035
+pbus_pre: AVG(-V(BUS)*I(VBUS))=248.899048961 FROM 0.025 TO 0.035
+t_vo1: V(OUT)-V(SGND)=23.76 AT 0.0745166135363
+bus_vo1: V(BUS)=223.03231627 at 0.0745166135363
+Measurement "t_dok" FAIL'ed
+Measurement "bus_dok" FAIL'ed
+hold_1pct: t_vo1-0.035=0.0395166135363
+Measurement "hold_dok" FAIL'ed
+fsw_min: MIN(V(FSW))=55 FROM 0.035 TO 0.075
+vo_end: V(OUT)-V(SGND)=23.5626334918 at 0.075

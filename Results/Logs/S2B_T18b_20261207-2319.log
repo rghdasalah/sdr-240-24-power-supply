@@ -1,0 +1,33 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S2_PFC\B\B_T18b_brownout.net
+Start Time: Mon Dec  7 22:58:02 2026
+Options:plotwinsize=0 solver=alt
+solver = Alternate
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 1191.879 seconds.
+Total iterations: 64438621
+
+Files loaded:
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S2_PFC\B\B_T18b_brownout.net
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\Models\SDR240_models.lib
+C:\Users\pc\AppData\Local\LTspice\lib\sub\LT1248.sub
+
+t_en_off: V(ENS,PGND)=0.5 AT 0.351066264783
+t_en_on: V(ENS,PGND)=0.5 AT 0.647614439238
+Measurement "t_en_off2" FAIL'ed
+Measurement "t_en_on2" FAIL'ed
+t_ll_off: V(EL,PGND)=0.5 AT 0.358277330265
+t_ll_on: V(EL,PGND)=0.5 AT 0.786641437288
+Measurement "t_ll_off2" FAIL'ed
+vbus_min: MIN(V(BUS,PGND))=291.107810974 FROM 0 TO 0.95
+vbus_max: MAX(V(BUS,PGND))=410.180691004 FROM 0 TO 0.95
+vbus_end: AVG(V(BUS,PGND))=377.852787851 FROM 0.9 TO 0.95333
+iin_pk: MAX(abs(I(Lsrc)))=4.70214080811 FROM 0 TO 0.95
+il_max: MAX(I(Lboost))=18.3263053894 FROM 0 TO 0.95
+ena_min: MIN(V(ENA,PGND))=1.94891384244 FROM 0 TO 0.95

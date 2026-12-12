@@ -1,0 +1,23 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\C\C1_U1b.net
+Start Time: Mon Dec  7 23:52:19 2026
+Options:plotwinsize=0 solver=alt
+solver = Alternate
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 1.416 seconds.
+Total iterations: 165700
+
+Files loaded:
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\C\C1_U1b.net
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\Models\L6599A_macro.sub
+
+ta: V(LVG)=7.5 AT 3.6473684295e-05
+tb: V(LVG)=7.5 AT 0.000112613707792
+f_khz: 20/(tb-ta)/1k=262.673940477
+fsw_int: AVG(V(xu1:fsw))=262.674011231 FROM 0.0005 TO 0.001
+duty_l: AVG(V(LVG)/15)=0.421184758976 FROM 3.6473684295e-05 TO 0.000112613707792
+vboot_min: MIN(V(VBOOT,OUT))=15 FROM 3.6473684295e-05 TO 0.000112613707792

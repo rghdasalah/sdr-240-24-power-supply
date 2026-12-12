@@ -1,0 +1,58 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S2_PFC\B\B_T20_dc124.net
+Start Time: Mon Dec  7 20:00:45 2026
+Options:plotwinsize=0 solver=alt
+solver = Alternate
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 307.286 seconds.
+Total iterations: 22062775
+
+Files loaded:
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S2_PFC\B\B_T20_dc124.net
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\Models\SDR240_models.lib
+C:\Users\pc\AppData\Local\LTspice\lib\sub\LT1248.sub
+
+pin: AVG(V(L)*I(Lsrc))=265.17874212 FROM 0.16 TO 0.24
+vin_rms: RMS(V(L))=123.892999188 FROM 0.16 TO 0.24
+iin_rms: RMS(I(Lsrc))=2.14041084798 FROM 0.16 TO 0.24
+iin_pk: MAX(abs(I(Lsrc)))=2.17048001289 FROM 0.16 TO 0.24
+pload: AVG(V(BUS,PGND)*I(Bload))=250.002672473 FROM 0.16 TO 0.24
+vbus_avg: AVG(V(BUS,PGND))=400.660092903 FROM 0.16 TO 0.24
+vbus_max: MAX(V(BUS,PGND))=405.280008316 FROM 0.16 TO 0.24
+vbus_min: MIN(V(BUS,PGND))=390.645648956 FROM 0.16 TO 0.24
+vbus_avg0: AVG(V(BUS,PGND))=396.830186431 FROM 0.08 TO 0.16
+va_avg: AVG(V(VAOUT,PGND))=5.42912170685 FROM 0.16 TO 0.24
+va_avg0: AVG(V(VAOUT,PGND))=5.47044653069 FROM 0.08 TO 0.16
+va_pp: PP(V(VAOUT,PGND))=0.0324393510818 FROM 0.16 TO 0.24
+pbr_out: AVG(V(VRECT,RTN)*(I(D1)+I(D3)))=257.862989967 FROM 0.16 TO 0.24
+p_q1: AVG(V(PFC_SW,PGND)*Id(Q1))=4.08778861619 FROM 0.16 TO 0.24
+p_db: AVG(V(PFC_SW,BUS)*I(Dboost))=-3.0199959583 FROM 0.16 TO 0.24
+p_dbyp: AVG(V(VRECT,BUS)*I(Dbyp))=0.908172977904 FROM 0.16 TO 0.24
+ibyp_max: MAX(I(Dbyp))=5.28140449524 FROM 0.16 TO 0.24
+p_l: AVG(V(VRECT,PFC_SW)*I(Lboost))=1.04067867747 FROM 0.16 TO 0.24
+p_rs: AVG(V(PGND,RTN)*I(Rsense))=0.49143542495 FROM 0.16 TO 0.24
+p_cb: AVG(V(BUS,PGND)*I(Cbulk))=4.02177552208 FROM 0.16 TO 0.24
+p_cin: AVG(V(VRECT,RTN)*I(Cin))=0.00336695168288 FROM 0.16 TO 0.24
+p_div: AVG(V(BUS,PGND)*I(Rtop))=0.157522687539 FROM 0.16 TO 0.24
+p_br: AVG(V(L2,VRECT)*I(D1)+V(RTN,L2)*I(D2)+V(N1,VRECT)*I(D3)+V(RTN,N1)*I(D4))=3.95099781264 FROM 0.16 TO 0.24
+p_ntc: AVG(V(L1,L2)*I(Lcm1))=1.97487425213 FROM 0.16 TO 0.24
+p_cm: AVG(V(L,L1)*I(Lcm1)-V(N1)*I(Lcm2))=1.37450930955 FROM 0.16 TO 0.24
+p_rdis: AVG(V(L)*V(L)/1Meg)=0.0153494752478 FROM 0.16 TO 0.24
+p_bias: AVG(-V(VCC,PGND)*I(Vcc))=0.166238874469 FROM 0.16 TO 0.24
+vds_max: MAX(V(PFC_SW,PGND))=403.823743582 FROM 0.16 TO 0.24
+id_max: MAX(Id(Q1))=32.3429222107 FROM 0.16 TO 0.24
+id_rms: RMS(Id(Q1))=3.25236186512 FROM 0.16 TO 0.24
+il_max: MAX(I(Lboost))=10.712305069 FROM 0.16 TO 0.24
+idb_max: MAX(I(Dboost))=15.9869480133 FROM 0.16 TO 0.24
+idb_min: MIN(I(Dboost))=-30.7017116547 FROM 0.16 TO 0.24
+vdb_rev: MAX(V(BUS,PFC_SW))=403.110221148 FROM 0.16 TO 0.24
+icb_rms: RMS(I(Cbulk))=3.23223460333 FROM 0.16 TO 0.24
+tntc: AVG(V(T_NTC))=121.004929881 FROM 0.16 TO 0.24
+eta_pfc_total: Pload/Pin=0.942770413929
+eta_pfc_stage: Pload/Pbr_out=0.96951746548

@@ -1,0 +1,7 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\S3c\e4_rst.net
+Start Time: Fri Dec  4 00:13:01 2026
+Options:solver=alt plotwinsize=0
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\S3c\e4_rst.net(113): Monotonically increasing value expected.
+Vscc SCC SGND PWL(0 0 0 0 1e-06 1)
+                      ^

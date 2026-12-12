@@ -1,0 +1,72 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S2_PFC\S2_T01_Steady_c4.net
+Start Time: Thu Dec  3 03:05:26 2026
+Options:plotwinsize=0 solver=alt
+solver = Alternate
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 888.042 seconds.
+Total iterations: 23332930
+
+Files loaded:
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S2_PFC\S2_T01_Steady_c4.net
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\Models\SDR240_models.lib
+C:\Users\pc\AppData\Local\LTspice\lib\sub\LT1248.sub
+
+Fourier components of I(Lsrc)
+N-Period=4
+DC component:2.62879e-05
+
+Harmonic	Frequency	 Fourier 	Normalized	 Phase  	Normalized
+ Number 	  [Hz]   	Component	 Component	[degree]	Phase [deg]
+    1   	 5.000e+01	 1.382e+00	 1.000e+00	   82.81°	    0.00°
+    2   	 1.000e+02	 6.210e-05	 4.493e-05	  155.28°	   72.46°
+    3   	 1.500e+02	 7.416e-02	 5.366e-02	 -146.54°	 -229.35°
+    4   	 2.000e+02	 3.997e-05	 2.892e-05	  162.05°	   79.24°
+    5   	 2.500e+02	 2.452e-02	 1.774e-02	 -145.78°	 -228.59°
+    6   	 3.000e+02	 4.001e-05	 2.895e-05	 -137.28°	 -220.09°
+    7   	 3.500e+02	 1.056e-02	 7.640e-03	  -75.50°	 -158.31°
+    8   	 4.000e+02	 5.254e-05	 3.802e-05	  -98.52°	 -181.33°
+    9   	 4.500e+02	 7.627e-03	 5.518e-03	  -69.56°	 -152.37°
+   10   	 5.000e+02	 3.183e-05	 2.303e-05	  -89.47°	 -172.29°
+   11   	 5.500e+02	 9.280e-03	 6.714e-03	 -155.82°	 -238.63°
+   12   	 6.000e+02	 3.000e-05	 2.171e-05	    5.99°	  -76.82°
+   13   	 6.500e+02	 1.531e-02	 1.108e-02	 -174.41°	 -257.22°
+   14   	 7.000e+02	 4.007e-05	 2.899e-05	   64.69°	  -18.12°
+   15   	 7.500e+02	 1.047e-02	 7.575e-03	 -173.05°	 -255.87°
+   16   	 8.000e+02	 4.747e-05	 3.435e-05	  108.32°	   25.50°
+   17   	 8.500e+02	 2.352e-03	 1.702e-03	  -66.28°	 -149.09°
+   18   	 9.000e+02	 2.672e-05	 1.933e-05	   74.43°	   -8.38°
+   19   	 9.500e+02	 8.336e-03	 6.031e-03	  -16.37°	  -99.18°
+   20   	 1.000e+03	 3.863e-05	 2.795e-05	   -1.84°	  -84.66°
+   21   	 1.050e+03	 5.558e-03	 4.021e-03	  -15.87°	  -98.68°
+   22   	 1.100e+03	 7.181e-05	 5.196e-05	  -21.37°	 -104.19°
+   23   	 1.150e+03	 3.559e-03	 2.575e-03	 -161.91°	 -244.72°
+   24   	 1.200e+03	 5.190e-05	 3.755e-05	   -9.61°	  -92.43°
+   25   	 1.250e+03	 1.037e-02	 7.503e-03	 -165.84°	 -248.65°
+   26   	 1.300e+03	 2.819e-05	 2.039e-05	   41.77°	  -41.04°
+   27   	 1.350e+03	 1.088e-02	 7.871e-03	 -153.20°	 -236.02°
+   28   	 1.400e+03	 7.305e-05	 5.286e-05	 -168.38°	 -251.20°
+   29   	 1.450e+03	 6.936e-03	 5.019e-03	 -123.46°	 -206.27°
+   30   	 1.500e+03	 4.610e-05	 3.335e-05	 -138.19°	 -221.01°
+   31   	 1.550e+03	 4.595e-03	 3.324e-03	  -64.94°	 -147.76°
+   32   	 1.600e+03	 5.685e-05	 4.113e-05	 -154.49°	 -237.31°
+   33   	 1.650e+03	 3.821e-03	 2.765e-03	  -27.70°	 -110.51°
+   34   	 1.700e+03	 4.599e-05	 3.327e-05	   36.44°	  -46.37°
+   35   	 1.750e+03	 1.346e-03	 9.742e-04	  -59.82°	 -142.63°
+   36   	 1.800e+03	 4.859e-05	 3.516e-05	   50.10°	  -32.72°
+   37   	 1.850e+03	 4.115e-03	 2.978e-03	 -132.04°	 -214.85°
+   38   	 1.900e+03	 3.691e-05	 2.671e-05	  156.04°	   73.23°
+   39   	 1.950e+03	 6.448e-03	 4.666e-03	 -124.74°	 -207.56°
+   40   	 2.000e+03	 3.131e-05	 2.265e-05	   16.35°	  -66.46°
+Partial Harmonic Distortion: 6.134777%
+Total Harmonic Distortion:   6.203724%
+
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S2_PFC\S2_T01_Steady_c4.net(104): Voltage not found.
+.meas TRAN P_cm AVG V(L,L1)*I(Lcm1)+V(0,N1)*I(Lcm2) FROM {tm1} TO {tstop}
+                                    ^^^^^^^
