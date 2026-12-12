@@ -1,0 +1,34 @@
+63c63
+< .func Vline(t) Vpk*sin(2*pi*fline*t)*limit((t-ton)/1e-6,0,1)
+---
+> .func Vline(t) Vpk*sin(2*pi*fline*t)*limit((t-ton)/1e-6,0,1)*(t<toff)
+65a66,73
+> .meas TRAN vbus_pre AVG V(BUS,PGND) FROM {toff-2/fline} TO {toff}
+> .meas TRAN pload_pre AVG V(BUS,PGND)*I(Bload) FROM {toff-2/fline} TO {toff}
+> .meas TRAN vbus_off FIND V(BUS,PGND) AT {toff}
+> .meas TRAN vbus_10 FIND V(BUS,PGND) AT {toff+10m}
+> .meas TRAN vbus_20 FIND V(BUS,PGND) AT {toff+20m}
+> .meas TRAN vbus_30 FIND V(BUS,PGND) AT {toff+30m}
+> .meas TRAN vbus_40 FIND V(BUS,PGND) AT {toff+40m}
+> .meas TRAN pload_post AVG V(BUS,PGND)*I(Bload) FROM {toff} TO {toff+20m}
+74,75c82,83
+< .param Rline=0.05 Lline=20e-6 ton=0 tload=0 Vmin=200 tcc=0 kstep=table(case,1,2,2,0.5,3,2,4,0.5) tstep=4/fline
+< .param N=12 tstop=N/fline tm1=(N-4)/fline tm0=(N-8)/fline
+---
+> .param Rline=0.05 Lline=20e-6 ton=0 tload=0 Vmin=200 tcc=0 kstep=1 tstep=1 toff=8/fline
+> .param tstop=toff+45m
+77c85
+< .tran 0 {tstop} {tstep-2/fline} 0.2u
+---
+> .tran 0 {tstop} {toff-40m} 0.2u
+79,88d86
+< .meas TRAN Vbus_pre AVG V(BUS,PGND) FROM {tstep-2/fline} TO {tstep}
+< .meas TRAN Vbus_max MAX V(BUS,PGND) FROM {tstep} TO {tstop}
+< .meas TRAN Vbus_min MIN V(BUS,PGND) FROM {tstep} TO {tstop}
+< .meas TRAN Vbus_end AVG V(BUS,PGND) FROM {tstop-2/fline} TO {tstop}
+< .meas TRAN VA_pre AVG V(VAOUT,PGND) FROM {tstep-2/fline} TO {tstep}
+< .meas TRAN VA_end AVG V(VAOUT,PGND) FROM {tstop-2/fline} TO {tstop}
+< .meas TRAN Iin_pk MAX abs(I(Lsrc)) FROM {tstep} TO {tstop}
+< .meas TRAN IL_max MAX I(Lboost) FROM {tstep} TO {tstop}
+< .meas TRAN Ibyp_max MAX I(Dbyp) FROM {tstep} TO {tstop}
+< .meas TRAN Vds_max MAX V(PFC_SW,PGND) FROM {tstep} TO {tstop}

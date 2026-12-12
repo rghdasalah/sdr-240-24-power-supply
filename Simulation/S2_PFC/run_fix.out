@@ -1,0 +1,6 @@
+done S2_T02_Startup case 1: {'log': 'C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S2_T02_Startup_c1_20261203-1320.log', 'wall': 345.03769}
+done S2_T02_Startup case 2: {'log': 'C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S2_T02_Startup_c2_20261203-1327.log', 'wall': 435.086074}
+done S2_T03_LoadStep case 4: {'log': 'C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S2_T03_LoadStep_c4_20261203-1333.log', 'wall': 355.058079}
+done S2_T03_LoadStep case 3: {'log': 'C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S2_T03_LoadStep_c3_20261203-1339.log', 'wall': 360.074732}
+done S2_T03_LoadStep case 2: {'log': 'C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S2_T03_LoadStep_c2_20261203-1347.log', 'wall': 455.086265}
+done S2_T03_LoadStep case 1: {'log': 'C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S2_T03_LoadStep_c1_20261203-1354.log', 'wall': 455.089474}

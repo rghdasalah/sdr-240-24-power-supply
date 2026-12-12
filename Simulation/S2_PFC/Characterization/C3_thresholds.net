@@ -1,0 +1,24 @@
+* LT1248 characterisation 3: OVP / PKlim / Enable thresholds
+XU1 0 PK CAO ISN MO IAC VAO OVP REF ENA VSN RSET SS CSET VCC GT LT1248
+Vcc VCC 0 18
+Vvs VSN 0 0
+Iiac 0 IAC 100u
+Rmo MO 0 4k
+Risn ISN 0 4k
+Vpk PK 0 {vpk}
+Vov OVP 0 {vov}
+Ven ENA 0 {ven}
+Rset RSET 0 15k
+Cset CSET 0 1n
+Css SS 0 0.1u
+Cg GT 0 1n
+.lib LT1248.sub
+.options plotwinsize=0
+.step param test list 1 2 3
+.step param x list 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+.param vov=if(test==1, 7.0+0.15*x, 0) vpk=if(test==2, -0.10+0.01*x, 1) ven=if(test==3, 0.15*x, 5)
+.tran 0 1.2m 0 50n
+.meas TRAN gmax MAX V(GT) FROM 0.7m TO 1.2m
+.meas TRAN duty AVG (V(GT)>5) FROM 0.7m TO 1.2m
+.meas TRAN vss AVG V(SS) FROM 1.1m TO 1.2m
+.end

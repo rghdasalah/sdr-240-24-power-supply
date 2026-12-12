@@ -1,0 +1,80 @@
+* Phase D diagnostic x2_pfc_op: PFC section of the integrated netlist alone (build_D.pfc_text), no LLC, no load
+* node 0 = bus minus (PGND), NEUT = line neutral / PE, as in the integrated netlist
+B1 SRC NEUT V=Vline(time)
+Lsrc SRC L {Lline} Rser={Rline}
+Cx1 L NEUT 0.47µ Rser=10m
+Rdis L NEUT 1Meg
+Lcm1 L L1 10m Rser=0.15 Rpar=2k
+Lcm2 NEUT N1 10m Rser=0.15 Rpar=2k
+Cy1 L1 NEUT 2.2n
+Cy2 N1 NEUT 2.2n
+X§NTC1 L1 L2 T_NTC NTC_5R ;§pnba a)b)T
+DB1 L2 VRECT RR2LAM6S
+DB2 RTN L2 RR2LAM6S
+DB3 N1 VRECT RR2LAM6S
+DB4 RTN N1 RR2LAM6S
+Cin VRECT RTN 0.47µ Rser=10m
+Rsense 0 RTN 0.1
+Lboost VRECT PFC_SW 700µ Rser=0.1 Rpar=60k Cpar=20p
+M§QP PFC_SW GATE 0 0 SPA11N60C3
+Dboost PFC_SW BUS RFUH10TF6S
+Dbyp VRECT BUS RR2LAM6S
+Cbulk BUS 0 180µ Rser=0.3
+X§UP 0 PKLIM CAOUT ISNS MOUT IAC VAOUT OVPS VREF ENA VSNS RSET SSP CSET VCCP GTDR LT1248 ;§pnba GND)PKlim)CAout)Isense)Mout)Iac)VAout)OVP)Ref)Enable)Vsense)Rset)SSP)Cset)Vcc)GTDR
+Riac VRECT IAC 1Meg
+Ciac IAC 0 1n
+Rmo MOUT RTN 3k
+Risn ISNS 0 3k
+Rf CAOUT CAZ 22k
+Czp CAZ ISNS 1.5n
+Cpp CAOUT ISNS 150p
+Rpa VREF PKLIM 10k
+Rpb PKLIM RTN 866
+Cpk PKLIM 0 1n
+Rset RSET 0 15k
+Cset CSET 0 1n
+Cssp SSP 0 0.1µ
+Cref VREF 0 100n
+Vcc VCCP 0 PWL(0 0 {tcc+1u} 0 {tcc+11u} 18)
+Cvcc VCCP 0 1µ
+Rtop BUS VDIV 1Meg
+Rbot VDIV 0 19.1k
+Rin VDIV VSNS 20k
+Rzp VAOUT VAZ 37.4k
+Cfp VAZ VSNS 1.5µ
+Cpv VAOUT VSNS 150n
+Rg GTDR GATEX 10
+.include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/Models/SDR240_models.lib
+Kcm Lcm1 Lcm2 0.99
+.param Vpk=Vrms*sqrt(2)
+.func Vline(t) Vpk*sin(2*pi*fline*t)*limit((t-ton)/1e-6,0,1)
+.param case=2
+.param Vrms=table(case,1,115,2,230,3,88,4,264) fline=table(case,1,60,2,50,3,60,4,50) Pload=table(case,1,250,2,250,3,225,4,250)
+.param VA0=table(case,1,5.6,2,3.5,3,6.6,4,3.2)
+.param T0=table(case,1,126,2,85,3,138,4,78)
+.param Rline=0.05 Lline=20e-6 ton=0 tload=0 Vmin=200 tcc=0 kstep=1 tstep=1
+.lib LT1248.sub
+Rovt BUS OVPS 1Meg
+Rovb OVPS 0 19.1k
+Dvac VAOUT VSNS 1N4148
+Dls1 L2 LS RR2LAM6S
+Dls2 N1 LS RR2LAM6S
+Rls1 LS ENA 3Meg
+Rls2 ENA 0 116k
+Cena ENA 0 270n
+Bens ENSN 0 V=if(V(ENA,0)>2.6, 1, if(V(ENA,0)<2.2, 0, V(ENS,0)>0.5))
+Rens ENSN ENS 1k
+Cens ENS 0 1n
+Sen GATEX GATE ENS 0 SWEN
+.model SWEN SW(Ron=1m Roff=1G Vt=0.5 Vh=-0.4)
+Rgpd GATE 0 10k
+Bssd SSP 0 I=V(SSP,0)/100*(1-limit(V(ENS,0),0,1))
+Rcm NEUT 0 10Meg
+.lib C:/Users/pc/AppData/Local/LTspice/lib/cmp/standard.dio
+.lib C:/Users/pc/AppData/Local/LTspice/lib/cmp/standard.mos
+.options plotwinsize=0
+.options solver=alt
+.save V(BUS) V(L) V(NEUT) I(Lsrc) I(Lboost) V(VRECT) V(RTN) V(LS) V(ENA) V(ENSN) V(ENS) V(SSP) V(VSNS) V(VDIV) V(VREF) V(VAOUT) V(VAZ) V(CAOUT) V(MOUT) V(IAC) V(ISNS) V(PKLIM) V(OVPS) V(RSET) V(CSET) V(VCCP) V(GTDR) V(GATE) V(GATEX) V(PFC_SW) V(xup:*)
+.tran 0 25m 0 40n
+.backanno
+.end

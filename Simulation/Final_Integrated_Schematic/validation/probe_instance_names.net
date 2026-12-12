@@ -1,0 +1,11 @@
+* t6
+.subckt TT a b
+R1 a mid 1k
+C1 mid b 1u
+.ends
+V1 in 0 2
+X§XU3 in 0 TT
+.save V(xu3:mid) V(xxu3:mid)
+.meas TRAN vm AVG V(xu3:mid)
+.tran 0 1m 0 10u
+.end

@@ -1,0 +1,106 @@
+* Phase D diagnostic x5_llc_cold_op: LLC half of the integrated netlist alone, bus at 0 V (cold state)
+M§Q1 BUS GH SW SW IPB65R420CFD
+M§Q2 SW GL 0 0 IPB65R420CFD
+Lr SW A 65µ Rser=50m Rpar=1Meg
+Lp A P 320µ Rser=0.15
+Cr P 0 39n Rser=10m
+Ls1 S1 SGND 5µ Rser=3m
+Ls2 SGND S2 5µ Rser=3m
+D1 S1 OUT1 RB238NS100
+D2 S2 OUT1 RB238NS100
+Riso SGND 0 10Meg
+Co1 OUT1 SGND 3000µ Rser=7m
+Lf OUT1 OUT 1µ Rser=2m
+Cf OUT SGND 470µ Rser=30m
+RL OUT RTNS {RL}
+Rsh RTNS SGND 3m
+.model D D
+.lib C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.dio
+.model NMOS NMOS
+.model PMOS PMOS
+.lib C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.mos
+K1 Lp Ls1 Ls2 0.999
+.param fsw=100k
+.param Vb=400 RL=2.4 Td=2.5e-07 tr=2e-08 T=1/fsw ton_llc=T/2-Td-tr
+.param Vo0=24
+.param GLOAD=0
+.param TST=0.05 TW=0.01
+Vinj FBT OUT1 0
+Rup FBT REF 86000.0
+Rlow REF SGND 10000
+Rlead FBT LD 10k
+Clead LD REF 220p
+X2 K NCOMP K NRT SGND SGND NRM REF LT1431
+Rnc NCOMP SGND 1G
+Rnt NRT SGND 1G
+Rnm NRM SGND 1G
+Rz K ZZ 120k
+Cz ZZ REF 3.3n
+Cp K REF 22p
+Vbias VB SGND 12
+Rled VB LA 4.53k
+Rb LA K 1.65k
+X1 LAX K OPC 0 PC817 Igain=1.5m
+SLED LA LAX LEDC SGND SWF
+Css FBT SS 0.33u
+Dss SS REF 1N4148
+Rss SS SGND 1Meg
+Cm1 OUT SGND 47u Rser=20m
+Cm2 OUT SGND 0.1u
+.lib C:/Users/pc/AppData/Local/LTspice/lib/sub/LT1431.sub
+.lib C:/Users/pc/AppData/Local/LTspice/lib/sub/PC817.sub
+Dcc K CCO 1N4148
+Vledc LEDC SGND 1
+.model SWF SW(Ron=1m Roff=1G Vt=0.5)
+Vscc SCC SGND 0
+Ssc OUT RTNS SCC SGND SWSC
+.model SWSC SW(Ron=10m Roff=1G Vt=0.5)
+XU1 CSS DELAY CF RFMIN OPC ISEN LINE 0 PFS 0 LVG VCC SW HVG VBOOT L6599A CFV=1n TD=300n
+RGHX HVG GH 2.2
+RGLX LVG GL 2.2
+CBOOT VBOOT SW 220n
+VVCC VCC 0 15
+RPFS VCC PFS 10k
+RFMN RFMIN 0 6.04k
+RFMX RFMIN OPC 1.69k
+RSSX RFMIN CSS 2.32k
+CSSX CSS 0 2.2u
+CDLY DELAY 0 {2.2u*TSC}
+RDLY DELAY 0 191k
+RLN1 BUS LN1 2.05Meg
+RLN2 LN1 LN2 2.05Meg
+RLN3 LN2 LINE 2.05Meg
+RLN4 LINE 0 25.5k
+CLN LINE 0 10n
+CSN P SNS 220p
+RSN SNS 0 24.9
+DSN1 SNS IS1 1N4148
+DSN2 0 SNS 1N4148
+RISF IS1 ISEN 1k
+CISF ISEN 0 4.7n
+RISD ISEN 0 47k
+.include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/Models/L6599A_macro.sub
+.param TSC=1
+XS RTNS OUT1 K CCO VB SGND FLA DOK C4SEC TSC={TSC}
+RDOK DOK SGND 100k
+X3 FLA SGND FC DELAY PC817 Igain=1.5m
+RFC VCC FC 3.3k
+DZFC 0 FC 1N750
+VTMP TMP 0 25
+STH LINE LTH TMP 0 SWTH
+RTH LTH 0 1k
+.model SWTH SW(Ron=1 Roff=1G Vt=90 Vh=5)
+Bload OUT RTNS I=V(OUT,RTNS)*{GLOAD}
+.lib LTC.lib
+.lib LTC3.lib
+.include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/S3_LLC/C/C4_secprot.sub
+.lib C:/Users/pc/AppData/Local/LTspice/lib/cmp/standard.dio
+.lib C:/Users/pc/AppData/Local/LTspice/lib/cmp/standard.mos
+VBUSC BUS 0 0
+.options plotwinsize=0
+.options solver=alt
+.save V(OUT) V(SGND) V(K) V(CSS) V(LINE)
+.tran 0 2u 0 40n
+.savebias C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/S4_System/D/bias/llc_cold.bias internal time=1u
+.backanno
+.end

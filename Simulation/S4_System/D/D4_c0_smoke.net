@@ -1,0 +1,231 @@
+* Phase D rev 4 (cold start, normally solved DC operating point) integrated bench c0_smoke: FINAL PFC (doc 14) + FINAL L6599A LLC + protection board (doc 15)
+* 230 VAC / 50 Hz, full load RL 2.4 Ohm (10 A), COLD START from the AC line (bus 0 V, output 0 V)
+* assembled by Simulation/S4_System/D/build_D.py; node 0 = bus minus (PGND), NEUT = line neutral / PE
+* C4_secprot.sub sha256 62d02b1d5b12dd09
+* ---- PFC + front end (final Phase B design) ----
+B1 SRC NEUT V=Vline(time)
+Lsrc SRC L {Lline} Rser={Rline}
+Cx1 L NEUT 0.47µ Rser=10m
+Rdis L NEUT 1Meg
+Lcm1 L L1 10m Rser=0.15 Rpar=2k
+Lcm2 NEUT N1 10m Rser=0.15 Rpar=2k
+Cy1 L1 NEUT 2.2n
+Cy2 N1 NEUT 2.2n
+X§NTC1 L1 L2 T_NTC NTC_5R ;§pnba a)b)T
+DB1 L2 VRECT RR2LAM6S
+DB2 RTN L2 RR2LAM6S
+DB3 N1 VRECT RR2LAM6S
+DB4 RTN N1 RR2LAM6S
+Cin VRECT RTN 0.47µ Rser=10m
+Rsense 0 RTN 0.1
+Lboost VRECT PFC_SW 700µ Rser=0.1 Rpar=60k Cpar=20p
+M§QP PFC_SW GATE 0 0 SPA11N60C3
+Dboost PFC_SW BUS RFUH10TF6S
+Dbyp VRECT BUS RR2LAM6S
+Cbulk BUS 0 180µ Rser=0.3
+X§UP 0 PKLIM CAOUT ISNS MOUT IAC VAOUT OVPS VREF ENA VSNS RSET SSP CSET VCCP GTDR LT1248 ;§pnba GND)PKlim)CAout)Isense)Mout)Iac)VAout)OVP)Ref)Enable)Vsense)Rset)SSP)Cset)Vcc)GTDR
+Riac VRECT IAC 1Meg
+Ciac IAC 0 1n
+Rmo MOUT RTN 3k
+Risn ISNS 0 3k
+Rf CAOUT CAZ 22k
+Czp CAZ ISNS 1.5n
+Cpp CAOUT ISNS 150p
+Rpa VREF PKLIM 10k
+Rpb PKLIM RTN 866
+Cpk PKLIM 0 1n
+Rset RSET 0 15k
+Cset CSET 0 1n
+Cssp SSP 0 0.1µ
+Cref VREF 0 100n
+Vcc VCCP 0 PWL(0 0 {tcc+1u} 0 {tcc+11u} 18)
+Cvcc VCCP 0 1µ
+Rtop BUS VDIV 1Meg
+Rbot VDIV 0 19.1k
+Rin VDIV VSNS 20k
+Rzp VAOUT VAZ 37.4k
+Cfp VAZ VSNS 1.5µ
+Cpv VAOUT VSNS 150n
+Rg GTDR GATEX 10
+.include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/Models/SDR240_models.lib
+Kcm Lcm1 Lcm2 0.99
+.param Vpk=Vrms*sqrt(2)
+.func Vline(t) Vpk*sin(2*pi*fline*t)*limit((t-ton)/1e-6,0,1)
+.param case=2
+.param Vrms=table(case,1,115,2,230,3,88,4,264) fline=table(case,1,60,2,50,3,60,4,50) Pload=table(case,1,250,2,250,3,225,4,250)
+.param VA0=table(case,1,5.6,2,3.5,3,6.6,4,3.2)
+.param T0=table(case,1,126,2,85,3,138,4,78)
+.param Rline=0.05 Lline=20e-6 ton=0 tload=0 Vmin=200 tcc=0 kstep=1 tstep=1
+.lib LT1248.sub
+Rovt BUS OVPS 1Meg
+Rovb OVPS 0 19.1k
+Dvac VAOUT VSNS 1N4148
+Dls1 L2 LS RR2LAM6S
+Dls2 N1 LS RR2LAM6S
+Rls1 LS ENA 3Meg
+Rls2 ENA 0 116k
+Cena ENA 0 270n
+Bens ENSN 0 V=if(V(ENA,0)>2.6, 1, if(V(ENA,0)<2.2, 0, V(ENS,0)>0.5))
+Rens ENSN ENS 1k
+Cens ENS 0 1n
+Sen GATEX GATE ENS 0 SWEN
+.model SWEN SW(Ron=1m Roff=1G Vt=0.5 Vh=-0.4)
+Rgpd GATE 0 10k
+Bssd SSP 0 I=V(SSP,0)/100*(1-limit(V(ENS,0),0,1))
+* ---- LLC + L6599A + protection board (final Phase C design) ----
+M§Q1 BUS GH SW SW IPB65R420CFD
+M§Q2 SW GL 0 0 IPB65R420CFD
+Lr SW A 65µ Rser=50m Rpar=1Meg
+Lp A P 320µ Rser=0.15
+Cr P 0 39n Rser=10m
+Ls1 S1 SGND 5µ Rser=3m
+Ls2 SGND S2 5µ Rser=3m
+D1 S1 OUT1 RB238NS100
+D2 S2 OUT1 RB238NS100
+Riso SGND 0 10Meg
+Co1 OUT1 SGND 3000µ Rser=7m
+Lf OUT1 OUT 1µ Rser=2m
+Cf OUT SGND 470µ Rser=30m
+RL OUT RTNS {RL}
+Rsh RTNS SGND 3m
+.model D D
+.lib C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.dio
+.model NMOS NMOS
+.model PMOS PMOS
+.lib C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.mos
+K1 Lp Ls1 Ls2 0.999
+.param fsw=100k
+.param Vb=400 RL=2.4 Td=2.5e-07 tr=2e-08 T=1/fsw ton_llc=T/2-Td-tr
+.param Vo0=24
+.param GLOAD=0
+.param TST=0.05 TW=0.01
+Vinj FBT OUT1 0
+Rup FBT REF 86000.0
+Rlow REF SGND 10000
+Rlead FBT LD 10k
+Clead LD REF 220p
+X2 K NCOMP K NRT SGND SGND NRM REF LT1431
+Rnc NCOMP SGND 1G
+Rnt NRT SGND 1G
+Rnm NRM SGND 1G
+Rz K ZZ 120k
+Cz ZZ REF 3.3n
+Cp K REF 22p
+Vbias VB SGND 12
+Rled VB LA 4.53k
+Rb LA K 1.65k
+X1 LAX K OPC 0 PC817 Igain=1.5m
+SLED LA LAX LEDC SGND SWF
+Css FBT SS 0.33u
+Dss SS REF 1N4148
+Rss SS SGND 1Meg
+Cm1 OUT SGND 47u Rser=20m
+Cm2 OUT SGND 0.1u
+.lib C:/Users/pc/AppData/Local/LTspice/lib/sub/LT1431.sub
+.lib C:/Users/pc/AppData/Local/LTspice/lib/sub/PC817.sub
+Dcc K CCO 1N4148
+Vledc LEDC SGND 1
+.model SWF SW(Ron=1m Roff=1G Vt=0.5)
+Vscc SCC SGND 0
+Ssc OUT RTNS SCC SGND SWSC
+.model SWSC SW(Ron=10m Roff=1G Vt=0.5)
+XU1 CSS DELAY CF RFMIN OPC ISEN LINE 0 PFS 0 LVG VCC SW HVG VBOOT L6599A CFV=1n TD=300n
+RGHX HVG GH 2.2
+RGLX LVG GL 2.2
+CBOOT VBOOT SW 220n
+VVCC VCC 0 15
+RPFS VCC PFS 10k
+RFMN RFMIN 0 6.04k
+RFMX RFMIN OPC 1.69k
+RSSX RFMIN CSS 2.32k
+CSSX CSS 0 2.2u
+CDLY DELAY 0 {2.2u*TSC}
+RDLY DELAY 0 191k
+RLN1 BUS LN1 2.05Meg
+RLN2 LN1 LN2 2.05Meg
+RLN3 LN2 LINE 2.05Meg
+RLN4 LINE 0 25.5k
+CLN LINE 0 10n
+CSN P SNS 220p
+RSN SNS 0 24.9
+DSN1 SNS IS1 1N4148
+DSN2 0 SNS 1N4148
+RISF IS1 ISEN 1k
+CISF ISEN 0 4.7n
+RISD ISEN 0 47k
+.include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/Models/L6599A_macro.sub
+.param TSC=1
+XS RTNS OUT1 K CCO VB SGND FLA DOK C4SEC TSC={TSC}
+RDOK DOK SGND 100k
+X3 FLA SGND FC DELAY PC817 Igain=1.5m
+RFC VCC FC 3.3k
+DZFC 0 FC 1N750
+VTMP TMP 0 25
+STH LINE LTH TMP 0 SWTH
+RTH LTH 0 1k
+.model SWTH SW(Ron=1 Roff=1G Vt=90 Vh=5)
+Bload OUT RTNS I=V(OUT,RTNS)*{GLOAD}
+.lib LTC.lib
+.lib LTC3.lib
+.include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/S3_LLC/C/C4_secprot.sub
+* ---- Phase D integration parts ----
+Rcm NEUT 0 10Meg
+Cyiso SGND 0 2.2n
+* ---- Phase D directives ----
+.param N=0 tstop=2m tm1=1m tm0=0
+.options plotwinsize=0
+.options solver=alt
+.save V(L) V(NEUT) I(Lsrc) V(BUS) V(VAOUT) V(OUT) V(OUT1) V(SGND) V(RTNS) V(K) V(CSS) V(ISEN) V(LINE) V(DELAY) V(FLA) V(DOK) V(xu1:fsw) V(xu1:bur) V(xu1:lat) V(xu1:dst) I(Lr) Id(Q1) I(Lboost) I(Vcc) I(VVCC) I(Vbias) V(VCCP) V(VCC)
+.meas TRAN Pin AVG V(L,NEUT)*I(Lsrc) FROM {tm1} TO {tstop}
+.meas TRAN Vin_rms RMS V(L,NEUT) FROM {tm1} TO {tstop}
+.meas TRAN Iin_rms RMS I(Lsrc) FROM {tm1} TO {tstop}
+.meas TRAN PF PARAM Pin/(Vin_rms*Iin_rms)
+.meas TRAN Iin_pk MAX abs(I(Lsrc)) FROM {tm1} TO {tstop}
+.meas TRAN Vbus_avg AVG V(BUS) FROM {tm1} TO {tstop}
+.meas TRAN Vbus_avg0 AVG V(BUS) FROM {tm0} TO {tm1}
+.meas TRAN Vbus_max MAX V(BUS) FROM {tm1} TO {tstop}
+.meas TRAN Vbus_min MIN V(BUS) FROM {tm1} TO {tstop}
+.meas TRAN Vbus_max_all MAX V(BUS) FROM 0 TO {tstop}
+.meas TRAN VA_avg AVG V(VAOUT) FROM {tm1} TO {tstop}
+.meas TRAN Vo AVG V(OUT)-V(SGND) FROM {tm1} TO {tstop}
+.meas TRAN Vo_avg0 AVG V(OUT)-V(SGND) FROM {tm0} TO {tm1}
+.meas TRAN Vo_pp PP V(OUT)-V(SGND) FROM {tm1} TO {tstop}
+.meas TRAN Vo_max MAX V(OUT)-V(SGND) FROM {tm1} TO {tstop}
+.meas TRAN Vo_min MIN V(OUT)-V(SGND) FROM {tm1} TO {tstop}
+.meas TRAN Io AVG (V(OUT)-V(RTNS))/RL FROM {tm1} TO {tstop}
+.meas TRAN Po AVG (V(OUT)-V(RTNS))*(V(OUT)-V(RTNS))/RL FROM {tm1} TO {tstop}
+.meas TRAN Pllc AVG V(BUS)*Id(Q1) FROM {tm1} TO {tstop}
+.meas TRAN eta PARAM Po/Pin
+.meas TRAN eta_llc PARAM Po/Pllc
+.meas TRAN eta_fe_pfc PARAM Pllc/Pin
+.meas TRAN fsw AVG V(xu1:fsw) FROM {tm1} TO {tstop}
+.meas TRAN fsw_min MIN V(xu1:fsw) FROM {tm1} TO {tstop}
+.meas TRAN fsw_max MAX V(xu1:fsw) FROM {tm1} TO {tstop}
+.meas TRAN bur_max MAX V(xu1:bur) FROM {tm1} TO {tstop}
+.meas TRAN ilr_pk MAX abs(I(Lr)) FROM {tm1} TO {tstop}
+.meas TRAN visen_max MAX V(ISEN) FROM {tm1} TO {tstop}
+.meas TRAN vline_min MIN V(LINE) FROM {tm1} TO {tstop}
+.meas TRAN lat_max MAX V(xu1:lat) FROM 0 TO {tstop}
+.meas TRAN dst_max MAX V(xu1:dst) FROM 0 TO {tstop}
+.meas TRAN vdelay_max MAX V(DELAY) FROM 0 TO {tstop}
+.meas TRAN fla_max MAX V(FLA)-V(SGND) FROM {tm1} TO {tstop}
+.meas TRAN dok_min MIN V(DOK)-V(SGND) FROM {tm1} TO {tstop}
+.meas TRAN P_vcc_pfc AVG -V(VCCP)*I(Vcc) FROM {tm1} TO {tstop}
+.meas TRAN P_vcc_llc AVG -V(VCC)*I(VVCC) FROM {tm1} TO {tstop}
+.meas TRAN P_vb_sec AVG -12*I(Vbias) FROM {tm1} TO {tstop}
+.meas TRAN vsgnd_pp PP V(SGND) FROM {tm1} TO {tstop}
+.four {fline} 40 2 I(Lsrc)
+.meas TRAN t_bus380 WHEN V(BUS)=380 RISE=1
+.meas TRAN t_reg WHEN V(OUT,SGND)=23.76 RISE=1
+.meas TRAN vo_peak_all MAX V(OUT,SGND)
+.meas TRAN vds_pfc_max MAX V(PFC_SW)
+.meas TRAN vds_llc_hi_max MAX V(BUS,SW) FROM {tm1} TO {tstop}
+.meas TRAN vds_llc_lo_max MAX V(SW) FROM {tm1} TO {tstop}
+.meas TRAN vr_d1_max MAX V(OUT1,S1) FROM {tm1} TO {tstop}
+.meas TRAN vr_d2_max MAX V(OUT1,S2) FROM {tm1} TO {tstop}
+.meas TRAN vcr_pp PP V(P) FROM {tm1} TO {tstop}
+.meas TRAN vds_pfc_max_w MAX V(PFC_SW) FROM {tm1} TO {tstop}
+.meas TRAN vref_min MIN V(VREF) FROM {tm1} TO {tstop}
+.tran 0 {tstop} 0 40n
+.backanno
+.end

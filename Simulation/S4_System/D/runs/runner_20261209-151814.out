@@ -1,0 +1,6 @@
+﻿===== launch 2026-12-09T15:18:14 : build_D3 x6_pfc_startup x5_llc_cold_op
+x6_pfc_startup: START 2026-12-09T15:18:15
+x6_pfc_startup: wall 26 s, relaxed 0, warnings 0
+x5_llc_cold_op: START 2026-12-09T15:18:41
+x5_llc_cold_op: FAILED TimeoutExpired(['C:\\Users\\pc\\AppData\\Local\\Programs\\ADI\\LTspice\\LTspice.exe', '-b', 'C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Simulation\\S4_System\\D\\D3_x5_llc_cold_op.net'], 899.99999430 log C:\Users\pc\Desktop\SDR-240-24-Project\Results\Logs\S4D_D3_x5_llc_cold_op_FAILED_20261209-1533.log
+RUNNER DONE

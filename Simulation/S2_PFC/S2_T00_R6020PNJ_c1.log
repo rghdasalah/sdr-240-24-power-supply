@@ -1,0 +1,108 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S2_PFC\S2_T00_R6020PNJ_c1.net
+Start Time: Thu Dec  3 11:03:20 2026
+Options:plotwinsize=0 solver=alt
+solver = Alternate
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 270.135 seconds.
+Total iterations: 19335549
+
+Files loaded:
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S2_PFC\S2_T00_R6020PNJ_c1.net
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\Models\SDR240_models.lib
+C:\Users\pc\AppData\Local\LTspice\lib\sub\LT1248.sub
+
+Fourier components of I(Lsrc)
+N-Period=4
+DC component:0.00169519
+
+Harmonic	Frequency	 Fourier 	Normalized	 Phase  	Normalized
+ Number 	  [Hz]   	Component	 Component	[degree]	Phase [deg]
+    1   	 6.000e+01	 3.317e+00	 1.000e+00	   88.87°	    0.00°
+    2   	 1.200e+02	 1.195e-03	 3.603e-04	  179.53°	   90.66°
+    3   	 1.800e+02	 7.242e-02	 2.184e-02	 -109.01°	 -197.88°
+    4   	 2.400e+02	 2.321e-04	 6.998e-05	  177.56°	   88.69°
+    5   	 3.000e+02	 3.812e-02	 1.149e-02	 -114.11°	 -202.98°
+    6   	 3.600e+02	 1.124e-04	 3.389e-05	  170.24°	   81.37°
+    7   	 4.200e+02	 2.959e-02	 8.922e-03	 -115.05°	 -203.92°
+    8   	 4.800e+02	 7.396e-05	 2.230e-05	  167.74°	   78.87°
+    9   	 5.400e+02	 2.429e-02	 7.325e-03	 -112.84°	 -201.71°
+   10   	 6.000e+02	 5.366e-05	 1.618e-05	  170.51°	   81.64°
+   11   	 6.600e+02	 2.032e-02	 6.127e-03	 -108.18°	 -197.05°
+   12   	 7.200e+02	 4.771e-05	 1.438e-05	 -173.98°	 -262.85°
+   13   	 7.800e+02	 1.707e-02	 5.147e-03	 -101.56°	 -190.43°
+   14   	 8.400e+02	 2.447e-05	 7.378e-06	 -164.21°	 -253.08°
+   15   	 9.000e+02	 1.432e-02	 4.317e-03	  -93.13°	 -182.00°
+   16   	 9.600e+02	 2.804e-05	 8.455e-06	 -169.14°	 -258.01°
+   17   	 1.020e+03	 1.197e-02	 3.609e-03	  -82.95°	 -171.82°
+   18   	 1.080e+03	 3.118e-05	 9.402e-06	 -120.19°	 -209.06°
+   19   	 1.140e+03	 9.949e-03	 3.000e-03	  -70.69°	 -159.56°
+   20   	 1.200e+03	 3.125e-05	 9.421e-06	 -113.48°	 -202.35°
+   21   	 1.260e+03	 8.341e-03	 2.515e-03	  -56.05°	 -144.92°
+   22   	 1.320e+03	 2.832e-05	 8.540e-06	  -88.39°	 -177.26°
+   23   	 1.380e+03	 7.118e-03	 2.146e-03	  -38.95°	 -127.82°
+   24   	 1.440e+03	 4.203e-05	 1.267e-05	 -127.41°	 -216.28°
+   25   	 1.500e+03	 6.382e-03	 1.924e-03	  -19.75°	 -108.62°
+   26   	 1.560e+03	 2.426e-05	 7.316e-06	  -72.79°	 -161.66°
+   27   	 1.620e+03	 6.027e-03	 1.817e-03	   -0.32°	  -89.19°
+   28   	 1.680e+03	 1.704e-05	 5.139e-06	  -93.70°	 -182.57°
+   29   	 1.740e+03	 5.927e-03	 1.787e-03	   17.41°	  -71.46°
+   30   	 1.800e+03	 5.734e-05	 1.729e-05	  -89.92°	 -178.79°
+   31   	 1.860e+03	 5.913e-03	 1.783e-03	   33.34°	  -55.53°
+   32   	 1.920e+03	 3.916e-05	 1.181e-05	 -111.22°	 -200.09°
+   33   	 1.980e+03	 5.909e-03	 1.782e-03	   47.43°	  -41.44°
+   34   	 2.040e+03	 4.431e-05	 1.336e-05	 -102.54°	 -191.41°
+   35   	 2.100e+03	 5.829e-03	 1.757e-03	   60.25°	  -28.62°
+   36   	 2.160e+03	 6.260e-05	 1.888e-05	  -77.59°	 -166.46°
+   37   	 2.220e+03	 5.643e-03	 1.702e-03	   71.39°	  -17.48°
+   38   	 2.280e+03	 2.945e-05	 8.881e-06	  -26.98°	 -115.85°
+   39   	 2.340e+03	 5.411e-03	 1.632e-03	   82.24°	   -6.63°
+   40   	 2.400e+03	 4.303e-05	 1.297e-05	   11.65°	  -77.22°
+Partial Harmonic Distortion: 2.971780%
+Total Harmonic Distortion:   3.062105%
+
+pin: AVG(V(L)*I(Lsrc))=269.374811383 FROM 0.133333333333 TO 0.2
+vin_rms: RMS(V(L))=114.88314151 FROM 0.133333333333 TO 0.2
+iin_rms: RMS(I(Lsrc))=2.34633939158 FROM 0.133333333333 TO 0.2
+pf: Pin/(Vin_rms*Iin_rms)=0.999332124882
+iin_pk: MAX(abs(I(Lsrc)))=3.39527511597 FROM 0.133333333333 TO 0.2
+pload: AVG(V(BUS,PGND)*I(Bload))=250.000322796 FROM 0.133333333333 TO 0.2
+vbus_avg: AVG(V(BUS,PGND))=399.793856379 FROM 0.133333333333 TO 0.2
+vbus_max: MAX(V(BUS,PGND))=411.861465454 FROM 0.133333333333 TO 0.2
+vbus_min: MIN(V(BUS,PGND))=381.397826672 FROM 0.133333333333 TO 0.2
+vbus_avg0: AVG(V(BUS,PGND))=396.467535705 FROM 0.0666666666667 TO 0.133333333333
+va_avg: AVG(V(VAOUT,PGND))=5.76038690621 FROM 0.133333333333 TO 0.2
+va_avg0: AVG(V(VAOUT,PGND))=5.77445509355 FROM 0.0666666666667 TO 0.133333333333
+va_pp: PP(V(VAOUT,PGND))=0.0666990280151 FROM 0.133333333333 TO 0.2
+pbr_out: AVG(V(VRECT,RTN)*(I(D1)+I(D3)))=261.635114136 FROM 0.133333333333 TO 0.2
+p_q1: AVG(V(PFC_SW,PGND)*Id(Q1))=6.25232659945 FROM 0.133333333333 TO 0.2
+p_db: AVG(V(PFC_SW,BUS)*I(Dboost))=0.458120945327 FROM 0.133333333333 TO 0.2
+p_dbyp: AVG(V(VRECT,BUS)*I(Dbyp))=0.0662524351208 FROM 0.133333333333 TO 0.2
+ibyp_max: MAX(I(Dbyp))=6.14267015457 FROM 0.133333333333 TO 0.2
+p_l: AVG(V(VRECT,PFC_SW)*I(Lboost))=1.02338725079 FROM 0.133333333333 TO 0.2
+p_rs: AVG(V(PGND,RTN)*I(Rsense))=0.559895386796 FROM 0.133333333333 TO 0.2
+p_cb: AVG(V(BUS,PGND)*I(Cbulk))=3.1064372853 FROM 0.133333333333 TO 0.2
+p_cin: AVG(V(VRECT,RTN)*I(Cin))=0.000965929645954 FROM 0.133333333333 TO 0.2
+p_div: AVG(V(BUS,PGND)*I(Rtop))=0.156850638277 FROM 0.133333333333 TO 0.2
+p_br: AVG(V(L2,VRECT)*I(D1)+V(RTN,L2)*I(D2)+V(N1,VRECT)*I(D3)+V(RTN,N1)*I(D4))=3.91876290434 FROM 0.133333333333 TO 0.2
+p_ntc: AVG(V(L1,L2)*I(Lcm1))=2.1565886712 FROM 0.133333333333 TO 0.2
+p_cm: AVG(V(L,L1)*I(Lcm1)-V(N1)*I(Lcm2))=1.65114486101 FROM 0.133333333333 TO 0.2
+p_rdis: AVG(V(L)*V(L)/1Meg)=0.0131981362032 FROM 0.133333333333 TO 0.2
+p_bias: AVG(-V(VCC,PGND)*I(Vcc))=0.211627076346 FROM 0.133333333333 TO 0.2
+vds_max: MAX(V(PFC_SW,PGND))=407.55569458 FROM 0.133333333333 TO 0.2
+id_max: MAX(Id(Q1))=51.6206169128 FROM 0.133333333333 TO 0.2
+id_rms: RMS(Id(Q1))=2.20293739625 FROM 0.133333333333 TO 0.2
+il_max: MAX(I(Lboost))=9.8028087616 FROM 0.133333333333 TO 0.2
+idb_max: MAX(I(Dboost))=32.3999404907 FROM 0.133333333333 TO 0.2
+idb_min: MIN(I(Dboost))=-48.7418899536 FROM 0.133333333333 TO 0.2
+vdb_rev: MAX(V(BUS,PFC_SW))=407.901687622 FROM 0.133333333333 TO 0.2
+icb_rms: RMS(I(Cbulk))=1.62282028985 FROM 0.133333333333 TO 0.2
+tntc: AVG(V(T_NTC))=126.00878295 FROM 0.133333333333 TO 0.2
+eta_pfc_total: Pload/Pin=0.928076094093
+eta_pfc_stage: Pload/Pbr_out=0.955530467009

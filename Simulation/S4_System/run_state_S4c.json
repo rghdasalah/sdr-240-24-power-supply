@@ -1,0 +1,294 @@
+{
+ "r230": {
+  "case": [
+   "S2_T01_Steady_c2.raw",
+   50.0,
+   2.4,
+   250.0
+  ],
+  "pwl": {
+   "t_start": 0.16,
+   "points": 102001,
+   "vmin": 392.89046797614634,
+   "vmax": 406.66704968964405,
+   "vavg": 400.1110944439437
+  },
+  "meas": {
+   "vo": 23.9979063786,
+   "vo_prev": 23.9979077235,
+   "vo1": 24.0178780369,
+   "vo_pp": 0.0253810824831,
+   "vo_max": 24.011358251,
+   "vo_min": 23.9859771686,
+   "io": 9.98664435227,
+   "fsw": 101.171218561,
+   "fsw_min": 92.1010131836,
+   "fsw_max": 110.046333313,
+   "bst_max": 0.0,
+   "bst_avg": 0.0,
+   "ik": 0.00139308765094,
+   "vk": 7.24901134575,
+   "vk_min": 7.04451655564,
+   "vk_max": 7.48435497529,
+   "ibus": -0.621825816509,
+   "pbus": 248.789210958,
+   "ilr_pk": 4.79315185547,
+   "idss_max": 3.9464589463e-06,
+   "po": 239.359382907,
+   "eta_llc": 0.962097118218,
+   "vbus_avg": 400.158839636,
+   "vbus_pp": 13.3811340332
+  },
+  "warnings": [
+   "WARNING: Node hol is floating and connected to current source xp:BHO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node hcc is floating and connected to current source xp:BHC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tol is floating and connected to current source xp:BTO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tcc is floating and connected to current source xp:BTC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node trs is floating and connected to current source xp:BTR.  It's .op solution is defined solely by a .ic statement."
+  ],
+  "wall": 288.992145,
+  "log": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S4c_r230_20261204-0914.log"
+ },
+ "r115": {
+  "case": [
+   "S2_T01_Steady_c1.raw",
+   60.0,
+   2.4,
+   250.0
+  ],
+  "pwl": {
+   "t_start": 0.13333333333333333,
+   "points": 102001,
+   "vmin": 385.5940725072187,
+   "vmax": 407.62412434161035,
+   "vavg": 399.6020850058852
+  },
+  "meas": {
+   "vo": 23.9979824823,
+   "vo_prev": 23.9980158059,
+   "vo1": 24.0179531134,
+   "vo_pp": 0.0291385808711,
+   "vo_max": 24.0152091919,
+   "vo_min": 23.9860706111,
+   "io": 9.98667602255,
+   "fsw": 101.133178142,
+   "fsw_min": 92.2121124268,
+   "fsw_max": 109.79927063,
+   "bst_max": 0.0,
+   "bst_avg": 0.0,
+   "ik": 0.00139283369609,
+   "vk": 7.24970896287,
+   "vk_min": 7.04839086947,
+   "vk_max": 7.48124169288,
+   "ibus": -0.622145487095,
+   "pbus": 248.895035203,
+   "ilr_pk": 4.76589584351,
+   "idss_max": 3.69345161744e-06,
+   "po": 239.360901885,
+   "eta_llc": 0.96169416031,
+   "vbus_avg": 400.149623632,
+   "vbus_pp": 19.7659912109
+  },
+  "warnings": [
+   "WARNING: Node hol is floating and connected to current source xp:BHO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node hcc is floating and connected to current source xp:BHC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tol is floating and connected to current source xp:BTO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tcc is floating and connected to current source xp:BTC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node trs is floating and connected to current source xp:BTR.  It's .op solution is defined solely by a .ic statement."
+  ],
+  "wall": 277.576855,
+  "log": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S4c_r115_20261204-0919.log"
+ },
+ "r88": {
+  "case": [
+   "S2_T01_Steady_c3.raw",
+   60.0,
+   2.6666666666666665,
+   225.0
+  ],
+  "pwl": {
+   "t_start": 0.13333333333333333,
+   "points": 102001,
+   "vmin": 380.2112491573799,
+   "vmax": 406.31935671971297,
+   "vavg": 397.4922072998161
+  },
+  "meas": {
+   "vo": 24.0001338256,
+   "vo_prev": 24.0001666466,
+   "vo1": 24.0181133746,
+   "vo_pp": 0.0278110776178,
+   "vo_max": 24.0169944859,
+   "vo_min": 23.9891834083,
+   "io": 8.98992528123,
+   "fsw": 100.707217364,
+   "fsw_min": 92.7573013306,
+   "fsw_max": 108.92502594,
+   "bst_max": 0.0,
+   "bst_avg": 0.0,
+   "ik": 0.00138982010467,
+   "vk": 7.25801484766,
+   "vk_min": 7.06705233863,
+   "vk_max": 7.46473026251,
+   "ibus": -0.561112414735,
+   "pbus": 223.767336278,
+   "ilr_pk": 4.68804073334,
+   "idss_max": 3.51186849912e-06,
+   "po": 215.516973351,
+   "eta_llc": 0.963129726331,
+   "vbus_avg": 398.863923264,
+   "vbus_pp": 15.6676940918
+  },
+  "warnings": [
+   "WARNING: Node hol is floating and connected to current source xp:BHO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node hcc is floating and connected to current source xp:BHC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tol is floating and connected to current source xp:BTO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tcc is floating and connected to current source xp:BTC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node trs is floating and connected to current source xp:BTR.  It's .op solution is defined solely by a .ic statement."
+  ],
+  "wall": 346.978423,
+  "log": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S4c_r88_20261204-0925.log"
+ },
+ "r264": {
+  "case": [
+   "S2_T01_Steady_c4.raw",
+   50.0,
+   2.4,
+   250.0
+  ],
+  "pwl": {
+   "t_start": 0.16,
+   "points": 102001,
+   "vmin": 390.2711077235247,
+   "vmax": 406.42335110769557,
+   "vavg": 400.0786931342239
+  },
+  "meas": {
+   "vo": 23.9979080961,
+   "vo_prev": 23.9979101872,
+   "vo1": 24.0178845451,
+   "vo_pp": 0.0248852204123,
+   "vo_max": 24.0108871543,
+   "vo_min": 23.9860019339,
+   "io": 9.986645067,
+   "fsw": 101.161515175,
+   "fsw_min": 92.0207061768,
+   "fsw_max": 110.006980896,
+   "bst_max": 0.0,
+   "bst_avg": 0.0,
+   "ik": 0.00139302086422,
+   "vk": 7.24919593499,
+   "vk_min": 7.04536962689,
+   "vk_max": 7.48626376863,
+   "ibus": -0.622119307725,
+   "pbus": 248.890943821,
+   "ilr_pk": 4.79113769531,
+   "idss_max": 3.56207442564e-06,
+   "po": 239.359417194,
+   "eta_llc": 0.961704003848,
+   "vbus_avg": 400.136718812,
+   "vbus_pp": 16.1350402832
+  },
+  "warnings": [
+   "WARNING: Node hol is floating and connected to current source xp:BHO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node hcc is floating and connected to current source xp:BHC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tol is floating and connected to current source xp:BTO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tcc is floating and connected to current source xp:BTC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node trs is floating and connected to current source xp:BTR.  It's .op solution is defined solely by a .ic statement."
+  ],
+  "wall": 239.737048,
+  "log": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S4c_r264_20261204-0929.log"
+ },
+ "h_pfc230": {
+  "pwl": null,
+  "meas": {
+   "vbus_pre": 400.090501869,
+   "pload_pre": 250.000057967,
+   "vbus_off": 399.62210548,
+   "vbus_10": 363.141902199,
+   "vbus_20": 322.569064139,
+   "vbus_30": 276.097958127,
+   "vbus_40": 220.010714374,
+   "pload_post": 249.999999967
+  },
+  "warnings": [],
+  "wall": 285.744563,
+  "log": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S4h_pfc230_20261204-0934.log"
+ },
+ "h_llc230": {
+  "pwl": {
+   "t_start": 0.125,
+   "points": 152001,
+   "vmin": 213.59184321212308,
+   "vmax": 406.54612332657746,
+   "vavg": 354.97490841276715
+  },
+  "meas": {
+   "vo_pre": 23.9979098623,
+   "pbus_pre": 248.899048961,
+   "t_vo1": 0.0745166135363,
+   "bus_vo1": 223.03231627,
+   "hold_1pct": 0.0395166135363,
+   "fsw_min": 55.0,
+   "vo_end": 23.5626334918
+  },
+  "warnings": [
+   "WARNING: Node hol is floating and connected to current source xp:BHO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node hcc is floating and connected to current source xp:BHC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tol is floating and connected to current source xp:BTO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tcc is floating and connected to current source xp:BTC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node trs is floating and connected to current source xp:BTR.  It's .op solution is defined solely by a .ic statement.",
+   "Measurement \"t_dok\" FAIL'ed",
+   "Measurement \"bus_dok\" FAIL'ed",
+   "Measurement \"hold_dok\" FAIL'ed"
+  ],
+  "wall": 503.093316,
+  "log": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S4h_llc230_20261204-0943.log"
+ },
+ "h_pfc115": {
+  "pwl": null,
+  "meas": {
+   "vbus_pre": 397.388643087,
+   "pload_pre": 250.000624315,
+   "vbus_off": 398.258004338,
+   "vbus_10": 361.642834667,
+   "vbus_20": 320.880635974,
+   "vbus_30": 274.123331153,
+   "vbus_40": 217.526643555,
+   "pload_post": 250.000000049
+  },
+  "warnings": [],
+  "wall": 237.954754,
+  "log": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S4h_pfc115_20261204-0947.log"
+ },
+ "h_llc115": {
+  "pwl": {
+   "t_start": 0.09833333333333333,
+   "points": 152001,
+   "vmin": 211.03203600165648,
+   "vmax": 407.68491692142595,
+   "vavg": 352.5595050918859
+  },
+  "meas": {
+   "vo_pre": 23.9970203386,
+   "pbus_pre": 248.590559318,
+   "t_vo1": 0.0741165390729,
+   "bus_vo1": 223.095239018,
+   "hold_1pct": 0.0391165390729,
+   "fsw_min": 54.9999465942,
+   "vo_end": 23.3587761286
+  },
+  "warnings": [
+   "WARNING: Node hol is floating and connected to current source xp:BHO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node hcc is floating and connected to current source xp:BHC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tol is floating and connected to current source xp:BTO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tcc is floating and connected to current source xp:BTC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node trs is floating and connected to current source xp:BTR.  It's .op solution is defined solely by a .ic statement.",
+   "Measurement \"t_dok\" FAIL'ed",
+   "Measurement \"bus_dok\" FAIL'ed",
+   "Measurement \"hold_dok\" FAIL'ed"
+  ],
+  "wall": 434.773175,
+  "log": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S4h_llc115_20261204-0954.log"
+ }
+}

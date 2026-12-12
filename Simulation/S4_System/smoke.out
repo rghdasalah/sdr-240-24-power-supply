@@ -1,0 +1,19 @@
+FAILED, archived: C:\Users\pc\Desktop\SDR-240-24-Project\Results\Logs\S4_s4_0_smoke_FAILED_20261204-0856.log
+Traceback (most recent call last):
+  File "C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S4_System\run_S4.py", line 21, in <module>
+    log, wall = simulate(net, timeout=TIMEOUT.get(name, 2400))
+                ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S4_System\..\Tools\ltspice_run.py", line 27, in simulate
+    subprocess.run([LTSPICE, "-b", os.path.abspath(net)], check=True, timeout=timeout)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Python\pythoncore-3.14-64\Lib\subprocess.py", line 557, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Python\pythoncore-3.14-64\Lib\subprocess.py", line 1240, in communicate
+    sts = self.wait(timeout=self._remaining_time(endtime))
+  File "C:\Users\pc\AppData\Local\Python\pythoncore-3.14-64\Lib\subprocess.py", line 1279, in wait
+    return self._wait(timeout=timeout)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Python\pythoncore-3.14-64\Lib\subprocess.py", line 1608, in _wait
+    raise TimeoutExpired(self.args, timeout)
+subprocess.TimeoutExpired: Command '['C:\\Users\\pc\\AppData\\Local\\Programs\\ADI\\LTspice\\LTspice.exe', '-b', 'C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Simulation\\S4_System\\s4_0_smoke.net']' timed out after 900 seconds

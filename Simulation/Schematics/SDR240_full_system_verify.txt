@@ -1,0 +1,27 @@
+== SDR240_full_system.asc vs S4_System/s4_0_smoke.net (LTspice -netlist; no simulation run)
+   elements: source 128, schematic 128; missing []; extra []; differing 0
+   directives: source 58, schematic 58; identical and in the same order: True
+   auto-generated model/lib lines identical: True
+   RESULT: IDENTICAL (electrically unchanged)
+
+== provenance of the 128 elements (identical line in the frozen stage netlist)
+   from S2_T03_LoadStep_c2.net: 47
+   from S3c/c0_reg.net: 67
+   in neither unchanged: ['M§QH', 'M§Q2', 'BGL', 'Lp', 'DR1', 'DR2', 'Cfo', 'Rzl', 'Czl', 'Cpl', 'Cssl', 'Dss', 'Rss', 'Scsr']
+      M§QH: = S3c line after the build_S4.py rename/remap: 'M§QH BUS GH SW SW IPB65R420CFD'
+      M§Q2: = S3c line after the build_S4.py rename/remap: 'M§Q2 SW GL PGND PGND IPB65R420CFD'
+      BGL: = S3c line after the build_S4.py rename/remap: 'BGL GLB PGND V=if(V(BST)<0.5 & V(SD,SGND)<0.5 & (V(PHI)-floor(V(PHI)))'
+      Lp: = S3c line after the build_S4.py rename/remap: 'Lp P PGND 320u Rser=0.15'
+      DR1: = S3c line after the build_S4.py rename/remap: 'DR1 S1 OUT1 RB238NS100'
+      DR2: = S3c line after the build_S4.py rename/remap: 'DR2 S2 OUT1 RB238NS100'
+      Cfo: = S3c line after the build_S4.py rename/remap: 'Cfo OUT SGND 470u Rser=30m'
+      Rzl: = S3c line after the build_S4.py rename/remap: 'Rzl K ZZ 120k'
+      Czl: = S3c line after the build_S4.py rename/remap: 'Czl ZZ REF 3.3n'
+      Cpl: = S3c line after the build_S4.py rename/remap: 'Cpl K REF 22p'
+      Cssl: = S3c line after the build_S4.py rename/remap: 'Cssl FBT SSL 0.33u'
+      Dss: = S3c line after the build_S4.py rename/remap: 'Dss SSL REF 1N4148'
+      Rss: = S3c line after the build_S4.py rename/remap: 'Rss SSL SGND 1Meg'
+      Scsr: = S3c line after the build_S4.py rename/remap: 'Scsr SSL SGND SD SGND SWCS'
+   all remaining elements explained by the build_S4.py renames: True
+   S2 elements not in the integrated netlist: ['Bload']
+   S3c elements not in the integrated netlist: ['VBUS']

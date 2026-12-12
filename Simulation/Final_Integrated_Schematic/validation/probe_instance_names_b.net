@@ -1,0 +1,10 @@
+* t5
+.subckt TT a b
+R1 a mid 1k
+C1 mid b 1u
+.ends
+V1 in 0 2
+X§U2 in 0 TT
+.save V(u2:mid) V(x§u2:mid) V(X§U2:mid) V(xu2:mid)
+.tran 0 1m 0 10u
+.end

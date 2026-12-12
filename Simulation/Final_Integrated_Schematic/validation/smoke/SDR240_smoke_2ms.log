@@ -1,0 +1,128 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\Final_Integrated_Schematic\validation\smoke\SDR240_smoke_2ms.net
+Start Time: Thu Dec 10 14:10:38 2026
+Options:plotwinsize=0 solver=alt
+solver = Alternate
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+Total elapsed time: 129.964 seconds.
+Total iterations: 987681
+
+Files loaded:
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\Final_Integrated_Schematic\validation\smoke\SDR240_smoke_2ms.net
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\Final_Integrated_Schematic\validation\smoke\models\SDR240_models.lib
+C:\Users\pc\AppData\Local\LTspice\lib\sub\LT1431.sub
+C:\Users\pc\AppData\Local\LTspice\lib\sub\PC817.sub
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\Final_Integrated_Schematic\validation\smoke\models\D5_merged.nodeset
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\Final_Integrated_Schematic\validation\smoke\models\L6599A_macro.sub
+C:\Users\pc\AppData\Local\LTspice\lib\sub\LTC.lib
+C:\Users\pc\AppData\Local\LTspice\lib\sub\LTC3.lib
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\Final_Integrated_Schematic\validation\smoke\models\C4_secprot.sub
+C:\Users\pc\AppData\Local\LTspice\lib\sub\LT1248.sub
+
+Fourier components of I(Lsrc)
+N-Period=0
+DC component:0.359144
+
+Harmonic	Frequency	 Fourier 	Normalized	 Phase  	Normalized
+ Number 	  [Hz]   	Component	 Component	[degree]	Phase [deg]
+    1   	 5.000e+01	 1.052e-01	 1.000e+00	  110.07°	    0.00°
+    2   	 1.000e+02	 2.045e-01	 1.945e+00	  130.17°	   20.10°
+    3   	 1.500e+02	 2.927e-01	 2.784e+00	  150.35°	   40.28°
+    4   	 2.000e+02	 3.652e-01	 3.472e+00	  170.64°	   60.57°
+    5   	 2.500e+02	 4.183e-01	 3.978e+00	 -168.89°	 -278.96°
+    6   	 3.000e+02	 4.500e-01	 4.279e+00	 -148.18°	 -258.25°
+    7   	 3.500e+02	 4.595e-01	 4.369e+00	 -127.13°	 -237.20°
+    8   	 4.000e+02	 4.476e-01	 4.256e+00	 -105.58°	 -215.65°
+    9   	 4.500e+02	 4.167e-01	 3.963e+00	  -83.32°	 -193.39°
+   10   	 5.000e+02	 3.705e-01	 3.523e+00	  -59.97°	 -170.04°
+   11   	 5.500e+02	 3.140e-01	 2.986e+00	  -34.91°	 -144.98°
+   12   	 6.000e+02	 2.535e-01	 2.411e+00	   -7.02°	 -117.09°
+   13   	 6.500e+02	 1.973e-01	 1.876e+00	   25.63°	  -84.44°
+   14   	 7.000e+02	 1.558e-01	 1.481e+00	   65.29°	  -44.77°
+   15   	 7.500e+02	 1.388e-01	 1.320e+00	  110.64°	    0.57°
+   16   	 8.000e+02	 1.447e-01	 1.376e+00	  153.79°	   43.72°
+   17   	 8.500e+02	 1.592e-01	 1.514e+00	 -169.86°	 -279.93°
+   18   	 9.000e+02	 1.704e-01	 1.620e+00	 -138.77°	 -248.84°
+   19   	 9.500e+02	 1.723e-01	 1.638e+00	 -110.50°	 -220.56°
+   20   	 1.000e+03	 1.634e-01	 1.553e+00	  -83.26°	 -193.33°
+   21   	 1.050e+03	 1.446e-01	 1.375e+00	  -55.59°	 -165.66°
+   22   	 1.100e+03	 1.190e-01	 1.131e+00	  -25.69°	 -135.76°
+   23   	 1.150e+03	 9.138e-02	 8.689e-01	    9.58°	 -100.49°
+   24   	 1.200e+03	 7.030e-02	 6.685e-01	   55.12°	  -54.95°
+   25   	 1.250e+03	 6.657e-02	 6.330e-01	  109.23°	   -0.84°
+   26   	 1.300e+03	 7.957e-02	 7.567e-01	  156.36°	   46.29°
+   27   	 1.350e+03	 9.722e-02	 9.245e-01	 -167.37°	 -277.43°
+   28   	 1.400e+03	 1.112e-01	 1.058e+00	 -137.10°	 -247.17°
+   29   	 1.450e+03	 1.181e-01	 1.123e+00	 -109.49°	 -219.55°
+   30   	 1.500e+03	 1.167e-01	 1.110e+00	  -82.69°	 -192.76°
+   31   	 1.550e+03	 1.077e-01	 1.024e+00	  -55.37°	 -165.44°
+   32   	 1.600e+03	 9.281e-02	 8.826e-01	  -26.01°	 -136.08°
+   33   	 1.650e+03	 7.540e-02	 7.170e-01	    7.77°	 -102.30°
+   34   	 1.700e+03	 6.077e-02	 5.779e-01	   49.33°	  -60.74°
+   35   	 1.750e+03	 5.577e-02	 5.303e-01	   98.45°	  -11.62°
+   36   	 1.800e+03	 6.231e-02	 5.926e-01	  145.08°	   35.02°
+   37   	 1.850e+03	 7.417e-02	 7.053e-01	 -176.97°	 -287.04°
+   38   	 1.900e+03	 8.496e-02	 8.079e-01	 -145.28°	 -255.35°
+   39   	 1.950e+03	 9.128e-02	 8.680e-01	 -116.78°	 -226.84°
+   40   	 2.000e+03	 9.178e-02	 8.728e-01	  -89.51°	 -199.58°
+Partial Harmonic Distortion: 1314.987261%
+Total Harmonic Distortion:   422.481752%
+
+Measurement "pin" FAIL'ed
+Measurement "vin_rms" FAIL'ed
+Measurement "iin_rms" FAIL'ed
+Measurement "pf" FAIL'ed
+Measurement "iin_pk" FAIL'ed
+Measurement "vbus_avg" FAIL'ed
+Measurement "vbus_avg0" FAIL'ed
+Measurement "vbus_max" FAIL'ed
+Measurement "vbus_min" FAIL'ed
+vbus_max_all: MAX(V(BUS))=400.688323975 FROM 0 TO 0.12
+Measurement "va_avg" FAIL'ed
+Measurement "vo" FAIL'ed
+Measurement "vo_avg0" FAIL'ed
+Measurement "vo_pp" FAIL'ed
+Measurement "vo_max" FAIL'ed
+Measurement "vo_min" FAIL'ed
+Measurement "io" FAIL'ed
+Measurement "po" FAIL'ed
+Measurement "pllc" FAIL'ed
+Measurement "eta" FAIL'ed
+Measurement "eta_llc" FAIL'ed
+Measurement "eta_fe_pfc" FAIL'ed
+Measurement "fsw" FAIL'ed
+Measurement "fsw_min" FAIL'ed
+Measurement "fsw_max" FAIL'ed
+Measurement "bur_max" FAIL'ed
+Measurement "ilr_pk" FAIL'ed
+Measurement "visen_max" FAIL'ed
+Measurement "vline_min" FAIL'ed
+lat_max: MAX(V(xu1:lat))=0 FROM 0 TO 0.12
+dst_max: MAX(V(xu1:dst))=0 FROM 0 TO 0.12
+vdelay_max: MAX(V(DELAY))=2.67032032752e-06 FROM 0 TO 0.12
+Measurement "fla_max" FAIL'ed
+Measurement "dok_min" FAIL'ed
+Measurement "p_vcc_pfc" FAIL'ed
+Measurement "p_vcc_llc" FAIL'ed
+Measurement "p_vb_sec" FAIL'ed
+Measurement "vsgnd_pp" FAIL'ed
+Measurement "t_bus380" FAIL'ed
+t_reg: V(OUT,SGND)=23.76 AT 5.37514937828e-05
+vo_peak_all: MAX(V(OUT,SGND))=24 FROM 0 TO 0.002
+vds_pfc_max: MAX(V(PFC_SW))=401.956817627 FROM 0 TO 0.002
+Measurement "vds_llc_hi_max" FAIL'ed
+Measurement "vds_llc_lo_max" FAIL'ed
+Measurement "vr_d1_max" FAIL'ed
+Measurement "vr_d2_max" FAIL'ed
+Measurement "vcr_pp" FAIL'ed
+Measurement "vds_pfc_max_w" FAIL'ed
+Measurement "vref_min" FAIL'ed

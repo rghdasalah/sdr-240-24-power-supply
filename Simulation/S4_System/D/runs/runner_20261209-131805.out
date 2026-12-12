@@ -1,0 +1,4 @@
+﻿===== launch 2026-12-09T13:18:05 : build_D d0_smoke d1_230_full --wait
+d0_smoke: START 2026-12-09T13:43:07
+d0_smoke: FAILED TimeoutExpired(['C:\\Users\\pc\\AppData\\Local\\Programs\\ADI\\LTspice\\LTspice.exe', '-b', 'C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Simulation\\S4_System\\D\\D_d0_smoke.net'], 1799.999996300001) log C:\Users\pc\Desktop\SDR-240-24-Project\Results\Logs\S4D_D_d0_smoke_FAILED_20261209-1413.log
+RUNNER DONE

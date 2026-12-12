@@ -1,0 +1,50 @@
+Version 4
+SymbolType CELL
+RECTANGLE Normal -96 -96 96 96
+TEXT 0 -40 Center 2 LT1431
+TEXT 0 -8 Center 1 shunt regulator
+TEXT 0 16 Center 1 (2.5 V ref)
+LINE Normal -16 40 16 40
+LINE Normal -16 40 0 64
+LINE Normal 16 40 0 64
+LINE Normal -16 64 16 64
+LINE Normal 16 64 24 56
+LINE Normal 0 64 0 72
+LINE Normal 0 32 0 40
+WINDOW 0 -136 -104 Right 2
+WINDOW 3 -136 -72 Right 2
+SYMATTR Value LT1431
+SYMATTR Prefix X
+SYMATTR Description LT1431 programmable shunt regulator (LTspice LT1431.sub); pins in netlist order
+LINE Normal -32 -128 -32 -96
+PIN -32 -128 TOP 40
+PINATTR PinName COLL
+PINATTR SpiceOrder 1
+LINE Normal -128 -48 -96 -48
+PIN -128 -48 LEFT 40
+PINATTR PinName COMP
+PINATTR SpiceOrder 2
+LINE Normal 32 -128 32 -96
+PIN 32 -128 TOP 40
+PINATTR PinName K
+PINATTR SpiceOrder 3
+LINE Normal -128 0 -96 0
+PIN -128 0 LEFT 40
+PINATTR PinName RT
+PINATTR SpiceOrder 4
+LINE Normal -32 128 -32 96
+PIN -32 128 BOTTOM 40
+PINATTR PinName GND1
+PINATTR SpiceOrder 5
+LINE Normal 32 128 32 96
+PIN 32 128 BOTTOM 40
+PINATTR PinName GND2
+PINATTR SpiceOrder 6
+LINE Normal -128 48 -96 48
+PIN -128 48 LEFT 40
+PINATTR PinName RM
+PINATTR SpiceOrder 7
+LINE Normal 128 0 96 0
+PIN 128 0 RIGHT 40
+PINATTR PinName REF
+PINATTR SpiceOrder 8

@@ -1,0 +1,200 @@
+* S4 system bench s4_0_smoke: FROZEN S2 (front end + PFC) + FROZEN S3c LLC, assembled by build_S4.py
+* 230 VAC / 50 Hz, LLC load RL = 2.4 Ohm
+* S2 source: ..\S2_PFC\S2_T03_LoadStep_c2.net; S3c_prot.sub sha256 0f38cd9c689acd06
+* ---- S2 (frozen) ----
+B1 SRC 0 V=Vline(time)
+Lsrc SRC L {Lline} Rser={Rline}
+Cx1 L 0 0.47µ Rser=10m
+Rdis L 0 1Meg
+Lcm1 L L1 10m Rser=0.15 Rpar=2k
+Lcm2 0 N1 10m Rser=0.15 Rpar=2k
+Cy1 L1 0 2.2n
+Cy2 N1 0 2.2n
+X§NTC1 L1 L2 T_NTC NTC_5R ;§pnba a)b)T
+D1 L2 VRECT RR2LAM6S
+D2 RTN L2 RR2LAM6S
+D3 N1 VRECT RR2LAM6S
+D4 RTN N1 RR2LAM6S
+Cin VRECT RTN 0.47µ Rser=10m
+Rsense PGND RTN 0.1
+Lboost VRECT PFC_SW 700µ Rser=0.1 Rpar=60k Cpar=20p
+M§Q1 PFC_SW GATE PGND PGND SPA11N60C3
+Dboost PFC_SW BUS RFUH10TF6S
+Dbyp VRECT BUS RR2LAM6S
+Cbulk BUS PGND 180µ Rser=0.3
+X§U1 PGND PKLIM CAOUT ISNS MOUT IAC VAOUT OVPS VREF ENA VSNS RSET SS CSET VCC GTDR LT1248 ;§pnba GND)PKlim)CAout)Isense)Mout)Iac)VAout)OVP)Ref)Enable)Vsense)Rset)SS)Cset)Vcc)GTDR
+Riac VRECT IAC 1Meg
+Ciac IAC PGND 1n
+Rmo MOUT RTN 3k
+Risn ISNS PGND 3k
+Rf CAOUT CAZ 22k
+Cz CAZ ISNS 1.5n
+Cp CAOUT ISNS 150p
+Rpa VREF PKLIM 10k
+Rpb PKLIM RTN 866
+Cpk PKLIM PGND 1n
+Rset RSET PGND 15k
+Cset CSET PGND 1n
+Css SS PGND 0.1µ
+Cref VREF PGND 100n
+Vcc VCC PGND PWL(0 0 {tcc+1u} 0 {tcc+11u} 18)
+Cvcc VCC PGND 1µ
+Ren VCC ENA 100k
+Rtop BUS VDIV 1Meg
+Rbot VDIV PGND 19.1k
+Rin VDIV VSNS 20k
+Rz VAOUT VAZ 37.4k
+Cf VAZ VSNS 1.5µ
+Cpv VAOUT VSNS 150n
+Rg GTDR GATE 10
+Rovt BUS OVPS 1Meg
+Rovb OVPS PGND 19.1k
+.model D D
+.lib C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.dio
+.model NMOS NMOS
+.model PMOS PMOS
+.lib C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.mos
+.include ../Models/SDR240_models.lib
+K1 Lcm1 Lcm2 0.99
+.func Vline(t) Vpk*sin(2*pi*fline*t)*limit((t-ton)/1e-6,0,1)*(t<toff)
+.lib LT1248.sub
+* ---- S3c LLC (frozen) ----
+M§QH BUS GH SW SW IPB65R420CFD
+M§Q2 SW GL PGND PGND IPB65R420CFD
+BGH GHB SW V=if(V(BST)<0.5 & V(SD,SGND)<0.5 & (V(PHI)-floor(V(PHI)))>Td*V(FSW)*1e3 & (V(PHI)-floor(V(PHI)))<0.5, 12, 0) tripdv=1 tripdt=5n
+RGH GHB GH 5
+BGL GLB PGND V=if(V(BST)<0.5 & V(SD,SGND)<0.5 & (V(PHI)-floor(V(PHI)))>0.5+Td*V(FSW)*1e3, 12, 0) tripdv=1 tripdt=5n
+RGL GLB GL 5
+Cr SW A 39n Rser=10m
+Lr A P 65µ Rser=50m Rpar=1Meg
+Lp P PGND 320µ Rser=0.15
+Ls1 S1 SGND 5µ Rser=3m
+Ls2 SGND S2 5µ Rser=3m
+DR1 S1 OUT1 RB238NS100
+DR2 S2 OUT1 RB238NS100
+Riso SGND 0 10Meg
+Co1 OUT1 SGND 3000µ Rser=7m
+Lf OUT1 OUT 1µ Rser=2m
+Cfo OUT SGND 470µ Rser=30m
+RL OUT RTNS {RL}
+Rsh RTNS SGND 3m
+KT Lp Ls1 Ls2 0.999
+.param fsw=100k
+.param Vb=400 RL=2.4 Td=2.5e-07 tr=2e-08 T=1/fsw ton_llc=T/2-Td-tr
+.param Vo0=24
+.param TST=0.1 TW=0.01
+Vinj FBT OUT1 0
+Rup FBT REF 86000.0
+Rlow REF SGND 10000
+Rlead FBT LD 10k
+Clead LD REF 220p
+X2 K NCOMP K NRT SGND SGND NRM REF LT1431
+Rnc NCOMP SGND 1G
+Rnt NRT SGND 1G
+Rnm NRM SGND 1G
+Rzl K ZZ 120k
+Czl ZZ REF 3.3n
+Cpl K REF 22p
+Vbias VB SGND 12
+Rled VB LA 2.7k
+Rb LA K 1k
+X1 LAX K RT 0 PC817 Igain=1.5m
+SLED LA LAX LEDC SGND SWF
+Cssl FBT SSL 0.33u
+Dss SSL REF 1N4148
+Rss SSL SGND 1Meg
+Cm1 OUT SGND 47u Rser=20m
+Cm2 OUT SGND 0.1u
+VRT RT 0 2
+Rfmin RT 0 3.64k
+.param SSEN=0
+BF FSW 0 V=min(max(max(max(1e5*(-I(VRT)), 55+145*SSEN*exp(-time/5m)), 55+145*V(PSS)), 55+145*V(OCH)), 200)
+BBN BN 0 V=if(1e5*(-I(VRT))>210, 1, if(1e5*(-I(VRT))<190, 0, V(BST)))
+RBS BN BST 1k
+CBS BST 0 1n
+Bphi 0 PHI I=V(FSW)*1e3
+Cphi PHI 0 1
+Rphi PHI 0 1e15
+.lib C:/Users/pc/AppData/Local/LTspice/lib/sub/LT1431.sub
+.lib C:/Users/pc/AppData/Local/LTspice/lib/sub/PC817.sub
+Vccr CCR SGND 46.5m
+Rccin RTNS CCN 10k
+Rccf CCO CCF1 390k
+Cccf CCF1 CCN 390p
+Bccop SGND OPI I=1m*(V(CCR)-V(CCN))
+Rccop OPI SGND 100Meg
+Cccop OPI SGND 160p
+Dcl1 OPI VCH DIDEAL
+Dcl2 VCL OPI DIDEAL
+Bcch VCH SGND V=V(K,SGND)+0.3
+Vccl VCL SGND 0.2
+.model DIDEAL D(Ron=1m Roff=1G Vfwd=0)
+Bccout CCO SGND V=V(OPI,SGND)
+Dcc K CCO 1N4148
+Bccin CCIV SGND V=I(Dcc)
+Coch OCH 0 1u
+Boch 0 OCH I=if(abs(I(Lr))>5.5, 10*(1-V(OCH)), 0)
+Roch OCH 0 500
+Cpss PSS 0 1u
+Bpss 0 PSS I=if(V(SD,SGND)>0.5, 1*(1-V(PSS)), 0)
+Rpss PSS 0 5k
+Scsr SSL SGND SD SGND SWCS
+.model SWCS SW(Ron=100 Roff=1G Vt=0.5)
+Rov1 OUT1 OVS 114k
+Rov2 OVS SGND 10k
+Bdcr DCR SGND V=V(OUT1,SGND)/24
+Vdka DOKA SGND 5
+Sdok DOKA DOKB DOK SGND SWDK
+Rdkb DOKB SGND 1k
+.model SWDK SW(Ron=1 Roff=1G Vt=0.5)
+XP RTNS CCIV OVS DCR SD OLF CCF HOL HCC TOL TCC TRS DOK SGND S3C_PROT TSCALE=1 TRST=0.05
+.include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/S3_LLC/S3c/S3c_prot.sub
+Vledc LEDC SGND 1
+.model SWF SW(Ron=1m Roff=1G Vt=0.5)
+Vscc SCC SGND 0
+Ssc OUT RTNS SCC SGND SWSC
+.model SWSC SW(Ron=10m Roff=1G Vt=0.5)
+* ---- S4 directives ----
+.param case=0 Vrms=230 fline=50 VA0=3.5 T0=85
+.param Rline=0.05 Lline=20e-6 ton=0 tcc=0 toff=1000
+.param tstop=0.02 tm0=0 tm1=0.01
+.param Vpk=Vrms*sqrt(2)
+.options plotwinsize=0
+.options solver=alt
+.ic V(BUS)=400 V(PGND)=0 V(VRECT)=0 V(RTN)=0 V(VAOUT)={VA0} V(VAZ)={VA0} V(VSNS)=7.5 V(VDIV)=7.5 V(SS)=15 V(T_NTC)={T0} V(PHI)=0 V(SW)={Vb/2} V(A)=0 V(OUT1)=24 V(OUT)=24 V(FBT)=24 V(SGND)=0 V(RTNS)=0 V(SSL)=0 V(K)=7.25 V(BST)=0 V(OCH)=0 V(SD)=0 V(OLF)=0 V(CCF)=0 V(HOL)=0 V(HCC)=0 V(TOL)=0 V(TCC)=0 V(TRS)=0 V(DOK)=1 V(PSS)=0
+.save V(L) I(Lsrc) V(BUS) V(PGND) V(RTN) V(VAOUT) V(OUT) V(OUT1) V(SGND) V(RTNS) V(K) V(FSW) V(BST) V(SD) V(OCH) V(DOK) V(CCIV) V(SW) I(Lr) Id(QH) I(Vcc) V(VCC)
+.meas TRAN Pin AVG V(L)*I(Lsrc) FROM {tm1} TO {tstop}
+.meas TRAN Vin_rms RMS V(L) FROM {tm1} TO {tstop}
+.meas TRAN Iin_rms RMS I(Lsrc) FROM {tm1} TO {tstop}
+.meas TRAN PF PARAM Pin/(Vin_rms*Iin_rms)
+.meas TRAN Iin_pk MAX abs(I(Lsrc)) FROM {tm1} TO {tstop}
+.meas TRAN Vbus_avg AVG V(BUS,PGND) FROM {tm1} TO {tstop}
+.meas TRAN Vbus_avg0 AVG V(BUS,PGND) FROM {tm0} TO {tm1}
+.meas TRAN Vbus_max MAX V(BUS,PGND) FROM {tm1} TO {tstop}
+.meas TRAN Vbus_min MIN V(BUS,PGND) FROM {tm1} TO {tstop}
+.meas TRAN Vbus_t1 FIND V(BUS,PGND) AT {tm1}
+.meas TRAN Vbus_t2 FIND V(BUS,PGND) AT {tstop}
+.meas TRAN Vo AVG V(OUT)-V(SGND) FROM {tm1} TO {tstop}
+.meas TRAN Vo_avg0 AVG V(OUT)-V(SGND) FROM {tm0} TO {tm1}
+.meas TRAN Vo_pp PP V(OUT)-V(SGND) FROM {tm1} TO {tstop}
+.meas TRAN Vo_max MAX V(OUT)-V(SGND) FROM {tm1} TO {tstop}
+.meas TRAN Vo_min MIN V(OUT)-V(SGND) FROM {tm1} TO {tstop}
+.meas TRAN Vo1_t1 FIND V(OUT1)-V(SGND) AT {tm1}
+.meas TRAN Vo1_t2 FIND V(OUT1)-V(SGND) AT {tstop}
+.meas TRAN Io AVG V(OUT,RTNS)/RL FROM {tm1} TO {tstop}
+.meas TRAN Po AVG V(OUT,RTNS)*V(OUT,RTNS)/RL FROM {tm1} TO {tstop}
+.meas TRAN Pbus AVG V(BUS,PGND)*Id(QH) FROM {tm1} TO {tstop}
+.meas TRAN fsw AVG V(FSW) FROM {tm1} TO {tstop}
+.meas TRAN fsw_min MIN V(FSW) FROM {tm1} TO {tstop}
+.meas TRAN fsw_max MAX V(FSW) FROM {tm1} TO {tstop}
+.meas TRAN bst_avg AVG V(BST) FROM {tm1} TO {tstop}
+.meas TRAN sd_max MAX V(SD,SGND) FROM {tm1} TO {tstop}
+.meas TRAN och_max MAX V(OCH) FROM {tm1} TO {tstop}
+.meas TRAN dok_min MIN V(DOK,SGND) FROM {tm1} TO {tstop}
+.meas TRAN VA_avg AVG V(VAOUT,PGND) FROM {tm1} TO {tstop}
+.meas TRAN P_bias AVG -V(VCC,PGND)*I(Vcc) FROM {tm1} TO {tstop}
+.meas TRAN eta PARAM Po/Pin
+.four {fline} 40 2 I(Lsrc)
+.tran 0 {tstop} 0 40n
+.backanno
+.end

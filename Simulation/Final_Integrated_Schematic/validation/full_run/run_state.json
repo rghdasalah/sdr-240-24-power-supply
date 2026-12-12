@@ -1,0 +1,19 @@
+{
+ "start": "2026-12-10T14:13:23",
+ "inputs_sha256": {
+  "SDR240_Final_Integrated_System.asc": "6fc63e30266d37aa450a407b79526595721c9c2ddaf764c8549eb728df91e234",
+  "NTC_5R.asy": "0ec2cd719030407c1f349d89b8af6d96e8e5f128e3bcc7b1d13afec3172cd0ba",
+  "SDR_C4SEC.asy": "c96f3bffe622b6564218dbc5b8ffc514b0eb275f66eeccd2fc72ed0981369ae2",
+  "SDR_L6599A.asy": "8e89960d8297dd2b3a64fc6d4af9cc242dd3112cfea0abc0a5078824f729a783",
+  "SDR_LT1431.asy": "c8ab0739eabce3cd4f5cede0e226de334728b112c89c9b44e6da54e31c003f58",
+  "SDR_PC817.asy": "64c3a4eea24ca755c5b02df2b9bd2a205616d8714b996822f380a7171a7e35f8",
+  "models/C4_secprot.sub": "62d02b1d5b12dd092135d2a5935bfc021e53df1513e22b7fec5b8434872e201b",
+  "models/D5_merged.nodeset": "9f6305b3f7c4f28beb82171e3d43cd1aa1a5be2077c2e7f478f52f71feb9c2f7",
+  "models/L6599A_macro.sub": "56d8ea2bab7117fb1c4a056197f706e59fe43ae81de944f0301675be7f5fefc6",
+  "models/SDR240_models.lib": "a2fc73ac3bdae191370d62e82f8c30a71be820914c8ee79d68aa78b9dd2f65c1"
+ },
+ "status": "finished",
+ "end": "2026-12-10T15:05:07",
+ "wall_s": 3103.906987,
+ "returncode": 0
+}

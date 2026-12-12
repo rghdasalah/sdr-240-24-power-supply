@@ -1,0 +1,88 @@
+﻿window 133.33-200.00 ms
+P_Dboost split: positive part 362.331 W, negative part -364.776 W (net -2.444 W)
+Dbyp forward (>50 mA) for 26.317 ms of 66.7 ms
+
+== I(Lboost) = 15.149 at t = 154.33248 ms; state around it (every ~sample):
+  t=154.332422ms V(sw,pgnd)=  402.2 V(bus,pgnd)= 400.8 V(vrect,pgnd)= 157.0 V(gate,pgnd)=-0.00 IL=   2.66 Id=  -0.00 IDb=   2.66 IDbyp=  0.00 Icin=   0.68
+  t=154.332425ms V(sw,pgnd)=  402.2 V(bus,pgnd)= 400.8 V(vrect,pgnd)= 157.0 V(gate,pgnd)= 0.00 IL=   2.66 Id=  -0.00 IDb=   2.66 IDbyp=  0.00 Icin=   0.68
+  t=154.332427ms V(sw,pgnd)=  402.2 V(bus,pgnd)= 400.8 V(vrect,pgnd)= 157.0 V(gate,pgnd)= 0.00 IL=   2.66 Id=  -0.00 IDb=   2.66 IDbyp=  0.00 Icin=   0.69
+  t=154.332430ms V(sw,pgnd)=  402.2 V(bus,pgnd)= 400.8 V(vrect,pgnd)= 157.0 V(gate,pgnd)= 0.00 IL=   2.66 Id=  -0.00 IDb=   2.66 IDbyp=  0.00 Icin=   0.69
+  t=154.332432ms V(sw,pgnd)=  402.2 V(bus,pgnd)= 400.8 V(vrect,pgnd)= 157.0 V(gate,pgnd)= 0.00 IL=   2.66 Id=  -0.00 IDb=   2.66 IDbyp=  0.00 Icin=   0.69
+  t=154.332434ms V(sw,pgnd)=  402.2 V(bus,pgnd)= 400.8 V(vrect,pgnd)= 157.0 V(gate,pgnd)= 0.00 IL=   2.66 Id=  -0.00 IDb=   2.66 IDbyp=  0.00 Icin=   0.69
+  t=154.332437ms V(sw,pgnd)=  402.2 V(bus,pgnd)= 400.8 V(vrect,pgnd)= 157.0 V(gate,pgnd)= 0.00 IL=   2.65 Id=  -0.00 IDb=   2.65 IDbyp=  0.00 Icin=   0.69
+  t=154.332439ms V(sw,pgnd)=  402.2 V(bus,pgnd)= 400.8 V(vrect,pgnd)= 157.0 V(gate,pgnd)= 0.00 IL=   2.65 Id=  -0.00 IDb=   2.65 IDbyp=  0.00 Icin=   0.69
+  t=154.332442ms V(sw,pgnd)=  402.2 V(bus,pgnd)= 400.8 V(vrect,pgnd)= 157.0 V(gate,pgnd)= 0.00 IL=   2.65 Id=  -0.00 IDb=   2.65 IDbyp=  0.00 Icin=   0.69
+  t=154.332444ms V(sw,pgnd)=  402.2 V(bus,pgnd)= 400.8 V(vrect,pgnd)= 157.0 V(gate,pgnd)= 0.00 IL=   2.65 Id=  -0.00 IDb=   2.65 IDbyp=  0.00 Icin=   0.69
+  t=154.332447ms V(sw,pgnd)=  402.2 V(bus,pgnd)= 400.8 V(vrect,pgnd)= 157.0 V(gate,pgnd)= 0.01 IL=   2.65 Id=  -0.00 IDb=   2.65 IDbyp=  0.00 Icin=   0.69
+  t=154.332449ms V(sw,pgnd)=  402.2 V(bus,pgnd)= 400.8 V(vrect,pgnd)= 157.0 V(gate,pgnd)= 0.02 IL=   2.65 Id=  -0.00 IDb=   2.65 IDbyp=  0.00 Icin=   0.69
+  t=154.332452ms V(sw,pgnd)=  402.2 V(bus,pgnd)= 400.8 V(vrect,pgnd)= 157.1 V(gate,pgnd)= 0.04 IL=   2.65 Id=  -0.00 IDb=   2.65 IDbyp=  0.00 Icin=   0.69
+  t=154.332455ms V(sw,pgnd)=  402.2 V(bus,pgnd)= 400.8 V(vrect,pgnd)= 157.1 V(gate,pgnd)= 0.08 IL=   2.65 Id=  -0.00 IDb=   2.65 IDbyp=  0.00 Icin=   0.70
+  t=154.332457ms V(sw,pgnd)=  402.2 V(bus,pgnd)= 400.8 V(vrect,pgnd)= 157.1 V(gate,pgnd)= 0.16 IL=   2.65 Id=  -0.00 IDb=   2.65 IDbyp=  0.00 Icin=   0.70
+
+== I(Dbyp) = 5.572 at t = 152.15680 ms; state around it (every ~sample):
+  t=152.156783ms V(sw,pgnd)=    0.9 V(bus,pgnd)= 397.0 V(vrect,pgnd)= 113.2 V(gate,pgnd)=16.05 IL=   6.90 Id=  -4.54 IDb=  11.44 IDbyp= -3.05 Icin=  -1.38
+  t=152.156801ms V(sw,pgnd)=    1.1 V(bus,pgnd)= 391.9 V(vrect,pgnd)= 113.4 V(gate,pgnd)=16.08 IL=  -1.01 Id=  10.42 IDb= -11.44 IDbyp=  3.05 Icin=   0.31
+  t=152.156801ms V(sw,pgnd)=    1.0 V(bus,pgnd)= 393.9 V(vrect,pgnd)= 113.4 V(gate,pgnd)=16.07 IL=   7.72 Id=   3.77 IDb=   3.95 IDbyp= -5.70 Icin=   0.40
+  t=152.156801ms V(sw,pgnd)=    1.0 V(bus,pgnd)= 394.9 V(vrect,pgnd)= 113.2 V(gate,pgnd)=16.06 IL=  -1.90 Id=   2.21 IDb=  -4.11 IDbyp=  5.57 Icin=  -1.28
+  t=152.156801ms V(sw,pgnd)=    1.0 V(bus,pgnd)= 394.3 V(vrect,pgnd)= 113.3 V(gate,pgnd)=16.07 IL=   7.98 Id=   3.42 IDb=   4.57 IDbyp= -5.14 Icin=  -0.42
+  t=152.156801ms V(sw,pgnd)=    1.0 V(bus,pgnd)= 394.6 V(vrect,pgnd)= 113.3 V(gate,pgnd)=16.06 IL=  -2.08 Id=   2.54 IDb=  -4.62 IDbyp=  5.02 Icin=  -0.55
+  t=152.156801ms V(sw,pgnd)=    1.0 V(bus,pgnd)= 394.3 V(vrect,pgnd)= 113.3 V(gate,pgnd)=16.07 IL=   7.96 Id=   3.32 IDb=   4.64 IDbyp= -4.97 Icin=  -0.57
+  t=152.156801ms V(sw,pgnd)=    1.0 V(bus,pgnd)= 394.5 V(vrect,pgnd)= 113.3 V(gate,pgnd)=16.06 IL=  -2.05 Id=   2.59 IDb=  -4.64 IDbyp=  4.92 Icin=  -0.48
+  t=152.156802ms V(sw,pgnd)=    1.0 V(bus,pgnd)= 394.4 V(vrect,pgnd)= 113.3 V(gate,pgnd)=16.07 IL=   7.93 Id=   3.29 IDb=   4.63 IDbyp= -4.90 Icin=  -0.60
+  t=152.156802ms V(sw,pgnd)=    1.0 V(bus,pgnd)= 394.5 V(vrect,pgnd)= 113.3 V(gate,pgnd)=16.06 IL=  -2.03 Id=   2.60 IDb=  -4.63 IDbyp=  4.89 Icin=  -0.47
+  t=152.156802ms V(sw,pgnd)=    1.0 V(bus,pgnd)= 394.4 V(vrect,pgnd)= 113.3 V(gate,pgnd)=16.07 IL=   7.92 Id=   3.29 IDb=   4.63 IDbyp= -4.87 Icin=  -0.61
+  t=152.156802ms V(sw,pgnd)=    1.0 V(bus,pgnd)= 394.5 V(vrect,pgnd)= 113.3 V(gate,pgnd)=16.06 IL=  -2.02 Id=   2.61 IDb=  -4.63 IDbyp=  4.87 Icin=  -0.46
+  t=152.156803ms V(sw,pgnd)=    1.0 V(bus,pgnd)= 394.4 V(vrect,pgnd)= 113.3 V(gate,pgnd)=16.07 IL=   7.91 Id=   3.28 IDb=   4.63 IDbyp= -4.87 Icin=  -0.62
+  t=152.156804ms V(sw,pgnd)=    1.0 V(bus,pgnd)= 394.5 V(vrect,pgnd)= 113.3 V(gate,pgnd)=16.06 IL=  -2.01 Id=   2.61 IDb=  -4.63 IDbyp=  4.86 Icin=  -0.46
+  t=152.156805ms V(sw,pgnd)=    1.0 V(bus,pgnd)= 394.4 V(vrect,pgnd)= 113.3 V(gate,pgnd)=16.07 IL=   7.91 Id=   3.28 IDb=   4.63 IDbyp= -4.86 Icin=  -0.62
+
+== Id(Q1) = 45.229 at t = 137.16188 ms; state around it (every ~sample):
+  t=137.161822ms V(sw,pgnd)=  399.6 V(bus,pgnd)= 398.3 V(vrect,pgnd)= 156.0 V(gate,pgnd)=-0.00 IL=   2.66 Id=  -0.00 IDb=   2.66 IDbyp=  0.00 Icin=   0.69
+  t=137.161825ms V(sw,pgnd)=  399.6 V(bus,pgnd)= 398.3 V(vrect,pgnd)= 156.0 V(gate,pgnd)= 0.00 IL=   2.66 Id=  -0.00 IDb=   2.66 IDbyp=  0.00 Icin=   0.69
+  t=137.161828ms V(sw,pgnd)=  399.6 V(bus,pgnd)= 398.3 V(vrect,pgnd)= 156.0 V(gate,pgnd)= 0.00 IL=   2.66 Id=  -0.00 IDb=   2.66 IDbyp=  0.00 Icin=   0.69
+  t=137.161830ms V(sw,pgnd)=  399.6 V(bus,pgnd)= 398.3 V(vrect,pgnd)= 156.1 V(gate,pgnd)= 0.00 IL=   2.66 Id=  -0.00 IDb=   2.66 IDbyp=  0.00 Icin=   0.69
+  t=137.161832ms V(sw,pgnd)=  399.6 V(bus,pgnd)= 398.3 V(vrect,pgnd)= 156.1 V(gate,pgnd)= 0.00 IL=   2.66 Id=  -0.00 IDb=   2.66 IDbyp=  0.00 Icin=   0.69
+  t=137.161835ms V(sw,pgnd)=  399.6 V(bus,pgnd)= 398.3 V(vrect,pgnd)= 156.1 V(gate,pgnd)= 0.00 IL=   2.65 Id=  -0.00 IDb=   2.65 IDbyp=  0.00 Icin=   0.69
+  t=137.161837ms V(sw,pgnd)=  399.6 V(bus,pgnd)= 398.3 V(vrect,pgnd)= 156.1 V(gate,pgnd)= 0.00 IL=   2.65 Id=  -0.00 IDb=   2.65 IDbyp=  0.00 Icin=   0.69
+  t=137.161840ms V(sw,pgnd)=  399.6 V(bus,pgnd)= 398.3 V(vrect,pgnd)= 156.1 V(gate,pgnd)= 0.00 IL=   2.65 Id=  -0.00 IDb=   2.65 IDbyp=  0.00 Icin=   0.69
+  t=137.161842ms V(sw,pgnd)=  399.6 V(bus,pgnd)= 398.3 V(vrect,pgnd)= 156.1 V(gate,pgnd)= 0.00 IL=   2.65 Id=  -0.00 IDb=   2.65 IDbyp=  0.00 Icin=   0.69
+  t=137.161845ms V(sw,pgnd)=  399.6 V(bus,pgnd)= 398.3 V(vrect,pgnd)= 156.1 V(gate,pgnd)= 0.00 IL=   2.65 Id=  -0.00 IDb=   2.65 IDbyp=  0.00 Icin=   0.69
+  t=137.161847ms V(sw,pgnd)=  399.6 V(bus,pgnd)= 398.3 V(vrect,pgnd)= 156.1 V(gate,pgnd)= 0.01 IL=   2.65 Id=  -0.00 IDb=   2.65 IDbyp=  0.00 Icin=   0.70
+  t=137.161850ms V(sw,pgnd)=  399.6 V(bus,pgnd)= 398.3 V(vrect,pgnd)= 156.1 V(gate,pgnd)= 0.02 IL=   2.65 Id=  -0.00 IDb=   2.65 IDbyp=  0.00 Icin=   0.70
+  t=137.161853ms V(sw,pgnd)=  399.6 V(bus,pgnd)= 398.3 V(vrect,pgnd)= 156.1 V(gate,pgnd)= 0.04 IL=   2.65 Id=  -0.00 IDb=   2.65 IDbyp=  0.00 Icin=   0.70
+  t=137.161855ms V(sw,pgnd)=  399.6 V(bus,pgnd)= 398.3 V(vrect,pgnd)= 156.1 V(gate,pgnd)= 0.08 IL=   2.65 Id=  -0.00 IDb=   2.65 IDbyp=  0.00 Icin=   0.70
+  t=137.161858ms V(sw,pgnd)=  399.6 V(bus,pgnd)= 398.3 V(vrect,pgnd)= 156.1 V(gate,pgnd)= 0.16 IL=   2.65 Id=  -0.00 IDb=   2.65 IDbyp=  0.00 Icin=   0.70
+
+== I(Dboost) = 28.120 at t = 170.52742 ms; state around it (every ~sample):
+  t=170.527364ms V(sw,pgnd)=  401.0 V(bus,pgnd)= 399.6 V(vrect,pgnd)= 156.3 V(gate,pgnd)=-0.00 IL=   2.64 Id=  -0.00 IDb=   2.64 IDbyp=  0.00 Icin=   0.69
+  t=170.527367ms V(sw,pgnd)=  401.0 V(bus,pgnd)= 399.6 V(vrect,pgnd)= 156.3 V(gate,pgnd)= 0.00 IL=   2.64 Id=  -0.00 IDb=   2.64 IDbyp=  0.00 Icin=   0.69
+  t=170.527370ms V(sw,pgnd)=  401.0 V(bus,pgnd)= 399.6 V(vrect,pgnd)= 156.3 V(gate,pgnd)= 0.00 IL=   2.64 Id=  -0.00 IDb=   2.64 IDbyp=  0.00 Icin=   0.69
+  t=170.527372ms V(sw,pgnd)=  401.0 V(bus,pgnd)= 399.6 V(vrect,pgnd)= 156.3 V(gate,pgnd)= 0.00 IL=   2.64 Id=  -0.00 IDb=   2.64 IDbyp=  0.00 Icin=   0.69
+  t=170.527374ms V(sw,pgnd)=  401.0 V(bus,pgnd)= 399.6 V(vrect,pgnd)= 156.3 V(gate,pgnd)= 0.00 IL=   2.64 Id=  -0.00 IDb=   2.64 IDbyp=  0.00 Icin=   0.69
+  t=170.527377ms V(sw,pgnd)=  401.0 V(bus,pgnd)= 399.6 V(vrect,pgnd)= 156.3 V(gate,pgnd)= 0.00 IL=   2.64 Id=  -0.00 IDb=   2.64 IDbyp=  0.00 Icin=   0.69
+  t=170.527379ms V(sw,pgnd)=  401.0 V(bus,pgnd)= 399.6 V(vrect,pgnd)= 156.3 V(gate,pgnd)= 0.00 IL=   2.64 Id=  -0.00 IDb=   2.64 IDbyp=  0.00 Icin=   0.69
+  t=170.527382ms V(sw,pgnd)=  401.0 V(bus,pgnd)= 399.6 V(vrect,pgnd)= 156.3 V(gate,pgnd)= 0.00 IL=   2.63 Id=  -0.00 IDb=   2.63 IDbyp=  0.00 Icin=   0.69
+  t=170.527384ms V(sw,pgnd)=  401.0 V(bus,pgnd)= 399.6 V(vrect,pgnd)= 156.3 V(gate,pgnd)= 0.00 IL=   2.63 Id=  -0.00 IDb=   2.63 IDbyp=  0.00 Icin=   0.69
+  t=170.527387ms V(sw,pgnd)=  401.0 V(bus,pgnd)= 399.6 V(vrect,pgnd)= 156.3 V(gate,pgnd)= 0.00 IL=   2.63 Id=  -0.00 IDb=   2.63 IDbyp=  0.00 Icin=   0.70
+  t=170.527389ms V(sw,pgnd)=  401.0 V(bus,pgnd)= 399.6 V(vrect,pgnd)= 156.3 V(gate,pgnd)= 0.01 IL=   2.63 Id=  -0.00 IDb=   2.63 IDbyp=  0.00 Icin=   0.70
+  t=170.527392ms V(sw,pgnd)=  401.0 V(bus,pgnd)= 399.6 V(vrect,pgnd)= 156.3 V(gate,pgnd)= 0.02 IL=   2.63 Id=  -0.00 IDb=   2.63 IDbyp=  0.00 Icin=   0.70
+  t=170.527395ms V(sw,pgnd)=  401.0 V(bus,pgnd)= 399.6 V(vrect,pgnd)= 156.3 V(gate,pgnd)= 0.04 IL=   2.63 Id=  -0.00 IDb=   2.63 IDbyp=  0.00 Icin=   0.70
+  t=170.527397ms V(sw,pgnd)=  401.0 V(bus,pgnd)= 399.6 V(vrect,pgnd)= 156.3 V(gate,pgnd)= 0.09 IL=   2.63 Id=  -0.00 IDb=   2.63 IDbyp=  0.00 Icin=   0.70
+  t=170.527400ms V(sw,pgnd)=  401.0 V(bus,pgnd)= 399.6 V(vrect,pgnd)= 156.3 V(gate,pgnd)= 0.18 IL=   2.63 Id=  -0.00 IDb=   2.63 IDbyp=  0.00 Icin=   0.70
+
+== I(Dboost) min = -42.254 at t = 137.16188 ms; state around it (every ~sample):
+  t=137.161822ms V(sw,pgnd)=  399.6 V(bus,pgnd)= 398.3 V(vrect,pgnd)= 156.0 V(gate,pgnd)=-0.00 IL=   2.66 Id=  -0.00 IDb=   2.66 IDbyp=  0.00 Icin=   0.69
+  t=137.161825ms V(sw,pgnd)=  399.6 V(bus,pgnd)= 398.3 V(vrect,pgnd)= 156.0 V(gate,pgnd)= 0.00 IL=   2.66 Id=  -0.00 IDb=   2.66 IDbyp=  0.00 Icin=   0.69
+  t=137.161828ms V(sw,pgnd)=  399.6 V(bus,pgnd)= 398.3 V(vrect,pgnd)= 156.0 V(gate,pgnd)= 0.00 IL=   2.66 Id=  -0.00 IDb=   2.66 IDbyp=  0.00 Icin=   0.69
+  t=137.161830ms V(sw,pgnd)=  399.6 V(bus,pgnd)= 398.3 V(vrect,pgnd)= 156.1 V(gate,pgnd)= 0.00 IL=   2.66 Id=  -0.00 IDb=   2.66 IDbyp=  0.00 Icin=   0.69
+  t=137.161832ms V(sw,pgnd)=  399.6 V(bus,pgnd)= 398.3 V(vrect,pgnd)= 156.1 V(gate,pgnd)= 0.00 IL=   2.66 Id=  -0.00 IDb=   2.66 IDbyp=  0.00 Icin=   0.69
+  t=137.161835ms V(sw,pgnd)=  399.6 V(bus,pgnd)= 398.3 V(vrect,pgnd)= 156.1 V(gate,pgnd)= 0.00 IL=   2.65 Id=  -0.00 IDb=   2.65 IDbyp=  0.00 Icin=   0.69
+  t=137.161837ms V(sw,pgnd)=  399.6 V(bus,pgnd)= 398.3 V(vrect,pgnd)= 156.1 V(gate,pgnd)= 0.00 IL=   2.65 Id=  -0.00 IDb=   2.65 IDbyp=  0.00 Icin=   0.69
+  t=137.161840ms V(sw,pgnd)=  399.6 V(bus,pgnd)= 398.3 V(vrect,pgnd)= 156.1 V(gate,pgnd)= 0.00 IL=   2.65 Id=  -0.00 IDb=   2.65 IDbyp=  0.00 Icin=   0.69
+  t=137.161842ms V(sw,pgnd)=  399.6 V(bus,pgnd)= 398.3 V(vrect,pgnd)= 156.1 V(gate,pgnd)= 0.00 IL=   2.65 Id=  -0.00 IDb=   2.65 IDbyp=  0.00 Icin=   0.69
+  t=137.161845ms V(sw,pgnd)=  399.6 V(bus,pgnd)= 398.3 V(vrect,pgnd)= 156.1 V(gate,pgnd)= 0.00 IL=   2.65 Id=  -0.00 IDb=   2.65 IDbyp=  0.00 Icin=   0.69
+  t=137.161847ms V(sw,pgnd)=  399.6 V(bus,pgnd)= 398.3 V(vrect,pgnd)= 156.1 V(gate,pgnd)= 0.01 IL=   2.65 Id=  -0.00 IDb=   2.65 IDbyp=  0.00 Icin=   0.70
+  t=137.161850ms V(sw,pgnd)=  399.6 V(bus,pgnd)= 398.3 V(vrect,pgnd)= 156.1 V(gate,pgnd)= 0.02 IL=   2.65 Id=  -0.00 IDb=   2.65 IDbyp=  0.00 Icin=   0.70
+  t=137.161853ms V(sw,pgnd)=  399.6 V(bus,pgnd)= 398.3 V(vrect,pgnd)= 156.1 V(gate,pgnd)= 0.04 IL=   2.65 Id=  -0.00 IDb=   2.65 IDbyp=  0.00 Icin=   0.70
+  t=137.161855ms V(sw,pgnd)=  399.6 V(bus,pgnd)= 398.3 V(vrect,pgnd)= 156.1 V(gate,pgnd)= 0.08 IL=   2.65 Id=  -0.00 IDb=   2.65 IDbyp=  0.00 Icin=   0.70
+  t=137.161858ms V(sw,pgnd)=  399.6 V(bus,pgnd)= 398.3 V(vrect,pgnd)= 156.1 V(gate,pgnd)= 0.16 IL=   2.65 Id=  -0.00 IDb=   2.65 IDbyp=  0.00 Icin=   0.70

@@ -1,0 +1,4 @@
+﻿===== launch 2026-12-09T14:13:27 : build_D d0_smoke d1_230_full
+d0_smoke: START 2026-12-09T14:13:27
+d0_smoke: FAILED CalledProcessError(1, ['C:\\Users\\pc\\AppData\\Local\\Programs\\ADI\\LTspice\\LTspice.exe', '-b', 'C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Simulation\\S4_System\\D\\D_d0_smoke.net']) log C:\Users\pc\Desktop\SDR-240-24-Project\Results\Logs\S4D_D_d0_smoke_FAILED_20261209-1413.log
+RUNNER DONE

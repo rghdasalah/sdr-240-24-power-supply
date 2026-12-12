@@ -1,0 +1,12 @@
+* .SAVEBIAS from circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S4_System\D\bias\pfc_cold_op.net
+
+* time=1e-06
+.ic V(src)=0.1026003232 V(neut)=0.0004140173475 V(l)=0.001335001143 V(l1)=0.0005125034049
++ V(n1)=0.0003569048223 V(l2)=0.0005122232339 V(t_ntc)=25 V(vrect)=0.001299316382
++ V(rtn)=6.895601458e-05 V(pfc_sw)=0.001299316393 V(gate)=1.300054344e-14 V(bus)=0.001751746077
++ V(pklim)=0.5972279788 V(caout)=0.9999997625 V(isns)=2.999996397e-05 V(mout)=6.895601456e-05
++ V(iac)=0.001298018361 V(vaout)=0.2045588138 V(ovps)=3.283065745e-05 V(vref)=7.492759661
++ V(ena)=6.131427595e-06 V(vsns)=0.007490459977 V(rset)=7.447864945 V(ssp)=0 V(cset)=0.4867885585
++ V(vccp)=0 V(gtdr)=2.601551931e-23 V(caz)=0.9999997625 V(vdiv)=0.003640569185 V(vaz)=0.2045588138
++ V(gatex)=1.561509576e-22 V(ls)=0.0001648922205 V(ensn)=0 V(ens)=0 V(ntc1:tamb)=25
++ I(Lcm1)=8.146402139e-07 I(Lcm2)=-8.056890002e-07

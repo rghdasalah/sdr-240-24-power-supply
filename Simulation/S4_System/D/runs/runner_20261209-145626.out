@@ -1,0 +1,8 @@
+﻿===== launch 2026-12-09T14:56:26 : build_D3 x2_pfc_op x0_int x1_pfc_uic
+x2_pfc_op: START 2026-12-09T14:56:27
+x2_pfc_op: wall 26 s, relaxed 0, warnings 0
+x0_int: START 2026-12-09T14:56:53
+x0_int: wall 104 s, relaxed 0, warnings 3
+x1_pfc_uic: START 2026-12-09T14:58:37
+x1_pfc_uic: wall 31 s, relaxed 0, warnings 1
+RUNNER DONE

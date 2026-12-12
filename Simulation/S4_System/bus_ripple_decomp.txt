@@ -1,0 +1,4 @@
+115 V: raw pp(4 cyc) 27.70 | 10us-avg pp(4 cyc) 11.40 | per-cycle 10us-avg pp ['10.21', '10.04', '9.86', '9.72'] | avg first/last cycle 399.03/400.46
+230 V: raw pp(4 cyc) 19.06 | 10us-avg pp(4 cyc) 11.50 | per-cycle 10us-avg pp ['11.48', '11.47', '11.46', '11.46'] | avg first/last cycle 400.14/400.17
+88 V: raw pp(4 cyc) 34.35 | 10us-avg pp(4 cyc) 13.69 | per-cycle 10us-avg pp ['10.11', '9.95', '9.73', '9.47'] | avg first/last cycle 396.04/399.95
+264 V: raw pp(4 cyc) 18.83 | 10us-avg pp(4 cyc) 11.61 | per-cycle 10us-avg pp ['11.56', '11.54', '11.53', '11.52'] | avg first/last cycle 400.10/400.16

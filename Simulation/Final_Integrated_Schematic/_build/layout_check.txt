@@ -1,0 +1,59 @@
+source: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S4_System\D\D5_p1_230_full.net
+elements in source: 134; drawn: 134; directives: 83
+wire segments: 532; labels/ground flags: 137
+geometric check: 0 errors, 48 warnings, 7 wire crossings (no dot = not connected)
+warn  Dboost.2: exit stub 32 px
+warn  Rmo.1: exit stub 32 px
+warn  Rpb.1: exit stub 32 px
+warn  Cref.1: exit stub 32 px
+warn  Rf.2: exit stub 16 px
+warn  Czp.1: exit stub 32 px
+warn  Bssd.1: exit stub 32 px
+warn  Cena.1: exit stub 32 px
+warn  Rzp.2: exit stub 16 px
+warn  Cfp.1: exit stub 16 px
+warn  Rovt.2: exit stub 32 px
+warn  Rovb.1: exit stub 32 px
+warn  Rens.1: exit stub 32 px
+warn  Cr.1: exit stub 32 px
+warn  Ls1.2: exit stub 32 px
+warn  Ls2.1: exit stub 32 px
+warn  Riso.1: exit stub 32 px
+warn  XU1.11: exit stub 16 px
+warn  XU1.14: exit stub 16 px
+warn  XU1.15: exit stub 16 px
+warn  RGHX.1: exit stub 32 px
+warn  RGLX.1: exit stub 32 px
+warn  CBOOT.1: exit stub 32 px
+warn  RLN1.2: exit stub 32 px
+warn  RLN2.1: exit stub 16 px
+warn  RLN2.2: exit stub 32 px
+warn  RLN3.1: exit stub 16 px
+warn  STH.2: exit stub 16 px
+warn  RTH.1: exit stub 32 px
+warn  CSN.2: exit stub 32 px
+warn  RSN.1: exit stub 32 px
+warn  SLED.2: exit stub 32 px
+warn  SLED.3: exit stub 16 px
+warn  Rled.2: exit stub 16 px
+warn  Vledc.1: exit stub 32 px
+warn  X2.2: exit stub 16 px
+warn  X2.4: exit stub 16 px
+warn  X2.7: exit stub 16 px
+warn  Rnc.1: exit stub 32 px
+warn  Rnt.1: exit stub 32 px
+warn  Rnm.1: exit stub 32 px
+warn  Rz.2: exit stub 24 px
+warn  Cz.1: exit stub 24 px
+warn  Rlead.2: exit stub 16 px
+warn  Clead.1: exit stub 32 px
+warn  Css.2: exit stub 32 px
+warn  Dss.1: exit stub 32 px
+warn  XS.4: exit stub 32 px
+cross N1 x RTN at (1264, 640)
+cross N1 x L2 at (1168, 640)
+cross LS x RTN at (1264, 848)
+cross LS x VRECT at (1808, 848)
+cross VSNS x GATE at (2016, 2048)
+cross OVPS x GATE at (2016, 2304)
+cross RTNS x OUT1 at (5632, 528)

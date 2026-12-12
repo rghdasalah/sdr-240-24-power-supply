@@ -1,0 +1,51 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S4_System\s4c_r88.net
+Start Time: Fri Dec  4 09:19:38 2026
+Options:solver=alt plotwinsize=0
+solver = Alternate
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+WARNING: Node hol is floating and connected to current source xp:BHO.  It's .op solution is defined solely by a .ic statement.
+WARNING: Node hcc is floating and connected to current source xp:BHC.  It's .op solution is defined solely by a .ic statement.
+WARNING: Node tol is floating and connected to current source xp:BTO.  It's .op solution is defined solely by a .ic statement.
+WARNING: Node tcc is floating and connected to current source xp:BTC.  It's .op solution is defined solely by a .ic statement.
+WARNING: Node trs is floating and connected to current source xp:BTR.  It's .op solution is defined solely by a .ic statement.
+
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 335.476 seconds.
+Total iterations: 10844959
+
+Files loaded:
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S4_System\s4c_r88.net
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\Users\pc\AppData\Local\LTspice\lib\sub\LT1431.sub
+C:\Users\pc\AppData\Local\LTspice\lib\sub\PC817.sub
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\S3c\S3c_prot.sub
+
+vo: AVG(V(OUT)-V(SGND))=24.0001338256 FROM 0.033333 TO 0.05
+vo_prev: AVG(V(OUT)-V(SGND))=24.0001666466 FROM 0.016666 TO 0.033333
+vo1: AVG(V(OUT1)-V(SGND))=24.0181133746 FROM 0.033333 TO 0.05
+vo_pp: PP(V(OUT)-V(SGND))=0.0278110776178 FROM 0.033333 TO 0.05
+vo_max: MAX(V(OUT)-V(SGND))=24.0169944859 FROM 0.033333 TO 0.05
+vo_min: MIN(V(OUT)-V(SGND))=23.9891834083 FROM 0.033333 TO 0.05
+io: AVG((V(OUT)-V(RTNS))/RL)=8.98992528123 FROM 0.033333 TO 0.05
+fsw: AVG(V(FSW))=100.707217364 FROM 0.033333 TO 0.05
+fsw_min: MIN(V(FSW))=92.7573013306 FROM 0.033333 TO 0.05
+fsw_max: MAX(V(FSW))=108.92502594 FROM 0.033333 TO 0.05
+bst_max: MAX(V(BST))=0 FROM 0.033333 TO 0.05
+bst_avg: AVG(V(BST))=0 FROM 0.033333 TO 0.05
+ik: AVG(I(Rled))=0.00138982010467 FROM 0.033333 TO 0.05
+vk: AVG(V(K)-V(SGND))=7.25801484766 FROM 0.033333 TO 0.05
+vk_min: MIN(V(K)-V(SGND))=7.06705233863 FROM 0.033333 TO 0.05
+vk_max: MAX(V(K)-V(SGND))=7.46473026251 FROM 0.033333 TO 0.05
+ibus: AVG(I(VBUS))=-0.561112414735 FROM 0.033333 TO 0.05
+pbus: AVG(-V(BUS)*I(VBUS))=223.767336278 FROM 0.033333 TO 0.05
+ilr_pk: MAX(abs(I(Lr)))=4.68804073334 FROM 0 TO 0.05
+idss_max: MAX(I(Dss))=3.51186849912e-06 FROM 0.033333 TO 0.05
+po: AVG((V(OUT)-V(RTNS))*(V(OUT)-V(RTNS))/RL)=215.516973351 FROM 0.033333 TO 0.05
+eta_llc: po/pbus=0.963129726331
+vbus_avg: AVG(V(BUS))=398.863923264 FROM 0.033333 TO 0.05
+vbus_pp: PP(V(BUS))=15.6676940918 FROM 0.033333 TO 0.05

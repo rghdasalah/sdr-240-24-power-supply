@@ -1,0 +1,4 @@
+﻿===== launch 2026-12-09T15:17:41 : build_D3 x6_pfc_startup x5_llc_cold_op
+x6_pfc_startup: START 2026-12-09T15:17:41
+x6_pfc_startup: FAILED CalledProcessError(1, ['C:\\Users\\pc\\AppData\\Local\\Programs\\ADI\\LTspice\\LTspice.exe', '-b', 'C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Simulation\\S4_System\\D\\D3_x6_pfc_startup.net']) log C:\Users\pc\Desktop\SDR-240-24-Project\Results\Logs\S4D_D3_x6_pfc_startup_FAILED_20261209-1517.log
+RUNNER DONE

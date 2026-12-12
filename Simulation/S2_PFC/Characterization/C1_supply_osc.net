@@ -1,0 +1,31 @@
+* LT1248 characterisation 1: UVLO / Vref / oscillator / max duty / gate drive
+XU1 0 PK CAO ISN MO IAC VAO OVP REF ENA VSN RSET SS CSET VCC GT LT1248
+Vcc VCC 0 PWL(0 0 20m 20 21m 20 41m 0)
+Vvs VSN 0 0
+Iiac 0 IAC 100u
+Rmo MO 0 4k
+Risn ISN 0 4k
+Rpk PK REF 10k
+Rov OVP 0 10k
+Rset RSET 0 15k
+Cset CSET 0 1n
+Css SS 0 0.1u
+Cg GT 0 1n
+.lib LT1248.sub
+.options plotwinsize=0
+.tran 0 42m 0 20n
+.meas TRAN t_on WHEN V(GT)=5 RISE=1
+.meas TRAN vcc_on FIND V(VCC) AT t_on
+.meas TRAN t_off WHEN V(GT)=5 RISE=LAST
+.meas TRAN vcc_off FIND V(VCC) AT t_off
+.meas TRAN vref AVG V(REF) FROM 15m TO 20m
+.meas TRAN t1 WHEN V(GT)=5 RISE=2000
+.meas TRAN t2 WHEN V(GT)=5 RISE=2100
+.meas TRAN fosc PARAM 100/(t2-t1)
+.meas TRAN dmax AVG (V(GT)>5) FROM 19m TO 20m
+.meas TRAN vgt_hi MAX V(GT) FROM 19m TO 20m
+.meas TRAN vgt_lo MIN V(GT) FROM 19m TO 20m
+.meas TRAN viac AVG V(IAC) FROM 19m TO 20m
+.meas TRAN vss AVG V(SS) FROM 19m TO 20m
+.meas TRAN icc AVG -I(Vcc) FROM 19m TO 20m
+.end
