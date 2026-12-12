@@ -1,0 +1,9 @@
+{
+  "name": "sdr240-deck-src",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dependency of the SDR-240-24 presentation build scripts. Run `npm install` in this folder.",
+  "dependencies": {
+    "pptxgenjs": "3.12.0"
+  }
+}

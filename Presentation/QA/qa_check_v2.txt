@@ -1,0 +1,91 @@
+S01 ok
+S02 ok
+S03 ok
+S04 ok
+S05 ok
+S06 ok
+S07 ok
+S08 ok
+S09 ok
+S10 ok
+S11 ok
+S12 ok
+S13 ok
+S14 ok
+S15 ok
+S16 
+    OVERLAP text "230 V, stiff source: 54.6 A (datasheet 5" on picture (100%)
+S17 ok
+S18 ok
+S19 ok
+S20 ok
+S21 ok
+S22 ok
+S23 
+    OVERLAP text "Bus avg 400.16 V: 100 Hz ripple + 100 kH" on picture (100%)
+S24 ok
+S25 
+    OVERLAP text "250 W load applied: OVP-limited bursts a" on picture (100%)
+S26 ok
+S27 ok
+S28 ok
+S29 ok
+S30 ok
+S31 ok
+S32 ok
+S33 ok
+S34 ok
+S35 ok
+S36 ok
+S37 ok
+S38 ok
+S39 
+    OVERLAP text "Step 10 → 5 A at 35 ms: peak 24.164 V (+" on picture (100%)
+    OVERLAP text "f_sw [kHz] follows the 100 Hz bus ripple" on picture (100%)
+S40 ok
+S41 ok
+S42 ok
+S43 ok
+S44 ok
+S45 ok
+S46 ok
+S47 ok
+S48 ok
+S49 ok
+S50 ok
+S51 
+    OVERLAP text "V_out 23.9979 V, ripple 25.4 mV p-p (≤ 5" on picture (100%)
+S52 ok
+S53 
+    OVERLAP text "V_out < 23.76 V after 39.5 ms, bus 223 V" on picture (100%)
+S54 ok
+S55 ok
+S56 ok
+S57 ok
+S58 ok
+S59 ok
+S60 ok
+S61 ok
+S62 ok
+S63 ok
+S64 ok
+S65 ok
+S66 ok
+S67 ok
+S68 ok
+S69 ok
+S70 ok
+S71 ok
+S72 ok
+S73 ok
+S74 ok
+S75 ok
+S76 ok
+S77 ok
+S78 ok
+S79 ok
+S80 ok
+S81 ok
+S82 ok
+S83 ok
+media files: 35 | picture placements: 34

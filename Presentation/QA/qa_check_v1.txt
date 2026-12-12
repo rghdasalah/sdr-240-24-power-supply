@@ -1,0 +1,99 @@
+S01 ok
+S02 ok
+S03 ok
+S04 ok
+S05 ok
+S06 ok
+S07 
+    FIT 130% (need 67pt/have 52pt, est bottom 1.21in) "Protections, gaps in the datasheet, and derived design targe"
+S08 ok
+S09 ok
+S10 ok
+S11 ok
+S12 
+    FIT 130% (need 67pt/have 52pt, est bottom 1.21in) "Simulation methodology and the rules that kept it credible"
+S13 ok
+S14 ok
+S15 ok
+S16 
+    FIT 130% (need 67pt/have 52pt, est bottom 1.21in) "S1 result: cold-start inrush at the worst-case phase (90°)"
+S17 
+    FIT 130% (need 67pt/have 52pt, est bottom 1.21in) "S1 results: earth leakage and switch-on sensitivity"
+S18 ok
+S19 ok
+S20 ok
+S21 
+    FIT 130% (need 67pt/have 52pt, est bottom 1.21in) "PFC controller LT1248 and its compensation (LTspice)"
+S22 ok
+S23 
+    OVERLAP text "Bus avg 400.16 V: 100 Hz ripple + 100 kH" on picture (100%)
+S24 ok
+S25 
+    FIT 130% (need 67pt/have 52pt, est bottom 1.21in) "Start-up: a failed test, its diagnosis and one design change"
+    OVERLAP text "250 W load applied: OVP-limited bursts a" on picture (100%)
+S26 ok
+S27 ok
+S28 ok
+S29 ok
+S30 ok
+S31 ok
+S32 
+    FIT 130% (need 67pt/have 52pt, est bottom 1.21in) "S3a result: zero-voltage switching at the nominal point"
+S33 
+    FIT 130% (need 67pt/have 52pt, est bottom 1.21in) "S3a result: open-loop gain sweep (51 operating points)"
+S34 ok
+S35 
+    FIT 130% (need 67pt/have 52pt, est bottom 1.21in) "Feedback path from the 24 V output to the switching frequenc"
+S36 
+    FIT 130% (need 67pt/have 52pt, est bottom 1.21in) "Why a type III compensator: the 100 Hz ripple requirement"
+S37 
+    FIT 130% (need 67pt/have 52pt, est bottom 1.21in) "Primary-side LLC control and primary protection (behavioural"
+S38 
+    FIT 130% (need 67pt/have 52pt, est bottom 1.21in) "S3b result: measured loop gain (series injection at OUT1)"
+S39 
+    OVERLAP text "Step 10 → 5 A at 35 ms: peak 24.164 V (+" on picture (100%)
+    OVERLAP text "f_sw [kHz] follows the 100 Hz bus ripple" on picture (100%)
+S40 ok
+S41 
+    FIT 130% (need 67pt/have 52pt, est bottom 1.21in) "Protection circuits and how they map to the datasheet"
+S42 
+    FIT 130% (need 67pt/have 52pt, est bottom 1.21in) "How 2–3 second fault timers were verified with a 40 ns time "
+S43 
+    FIT 130% (need 67pt/have 52pt, est bottom 1.21in) "S3c result: constant-current limit and hard short (E2)"
+S44 
+    FIT 130% (need 67pt/have 52pt, est bottom 1.21in) "S3c result: over-voltage protection at no load (E3a)"
+S45 
+    FIT 130% (need 67pt/have 52pt, est bottom 1.21in) "S3c result: OVP hiccup auto-restart at full timescale (B2ovp"
+S46 
+    FIT 130% (need 67pt/have 52pt, est bottom 1.21in) "S3c gap: feedback failure at full load — OVP never trips (O-"
+S47 ok
+S48 ok
+S49 ok
+S50 ok
+S51 
+    OVERLAP text "V_out 23.9979 V, ripple 25.4 mV p-p (≤ 5" on picture (100%)
+S52 ok
+S53 
+    FIT 130% (need 67pt/have 52pt, est bottom 1.21in) "S4 result: hold-up time after AC removal (230 VAC, full load"
+S54 ok
+S55 ok
+S56 
+    FIT 130% (need 67pt/have 52pt, est bottom 1.21in) "Requirement status (2/2): dynamics, protections, environment"
+S57 
+    FIT 130% (need 67pt/have 52pt, est bottom 1.21in) "Scorecard: what is proven, partial, open or out of scope"
+S58 
+    FIT 133% (need 96pt/have 72pt, est bottom 4.33in) "Limitations, assumptions and unresolved issues"
+S59 ok
+S60 ok
+S61 ok
+S62 ok
+S63 ok
+S64 ok
+S65 ok
+S66 ok
+S67 ok
+S68 
+    FIT 130% (need 67pt/have 52pt, est bottom 1.21in) "Scripts, result tables, logs and presentation assets"
+S69 ok
+S70 ok
+media files: 24 | picture placements: 23
