@@ -1,0 +1,102 @@
+board solid: 307.1 x 114.0 x 1.51 mm at X 3.5, Z 3.5, Y 10.5
+board STEP placed: X 3.5..310.6  Y(depth) -3.9..42.1  Z 3.5..117.5
+housing outer L x H x D = 314.2 x 121.1 x 69.6 mm (+7.5 mm DIN clips); walls 2.5 mm
+board bottom at 10.5 mm from the back; tallest part top 52.1 mm; cover inner face 67.1 mm -> clearance 15.0 mm (lip zone starts 61.1 mm, only at the walls)
+board + modelled parts inside the cavity (X, Z, above the board): YES
+under-board space 8.0 mm; KiCad 3D models with UNTRIMMED leads deeper than 2.5 mm: 4 (X 62..72 / Z 74..79: 8.2 mm; X 4..26 / Z 99..102: 14.4 mm; X 226..236 / Z 74..79: 4.4 mm; X 49..59 / Z 74..79: 8.2 mm) -> assembly note: trim THT leads to <= 2.5 mm (Q1, D1, BR1, RV1)
+interference check (solids vs ledges, tabs, cover): 0 overlaps
+vent area: bottom 3600 mm2, top 3600 mm2 (slots 2.0 x 40.0 mm)
+terminal windows (housing X/Z, mm): J1 4-30 / 4-25; J2 215-248 / 55-78; J3 270-293 / 40-63; RV1 230-240 / 77-82
+view front_open: 6584 polylines
+view front_closed: 286 polylines
+view top: 404 polylines
+view side: 20 polylines
+view iso_open: 1409 polylines
+view iso_closed: 647 polylines
+FreeCAD 26.3.0, Libs: 26.3.0R20261203 (Git shallow)
+(C) 2001-2026 FreeCAD contributors
+FreeCAD is free and open-source software licensed under the terms of LGPL2+ license.
+
+OCCT(trace):       ...    Step File Reading : 'C:/Users/pc/Desktop/SDR-240-24-Project/Hardware/KiCad/SDR240/SDR240.step'      ...    STEP File   Read    ...
+      ... Step File loaded  ...
+   123592 records (entities,sub-lists,scopes), 350954 parameters      ... Parameters prepared ...
+      ...   Objects analysed  ...
+  STEP Loading done : 81906 Entities
+
+*******************************************************************
+******        Statistics on Transfer (Write)                 ******
+
+*******************************************************************
+******        Transfer Mode = 0  I.E.  As Is       ******
+
+OCCT: 
+*******************************************************************
+******        Statistics on Transfer (Write)                 ******
+
+*******************************************************************
+******        Transfer Mode = 0  I.E.  As Is       ******
+
+******        Transferring Shape, ShapeType = 0                      ******
+
+OCCT: ******        Transferring Shape, ShapeType = 0                      ******
+
+** WorkSession : Sending all data
+
+OCCT: ** WorkSession : Sending all data
+
+ Step File Name : C:\Users\pc\Desktop\SDR-240-24-Project\Hardware\FreeCAD\v2\SDR240_enclosure_v2_base.step(15448 ents)  Write  Done
+
+OCCT:  Step File Name : C:\Users\pc\Desktop\SDR-240-24-Project\Hardware\FreeCAD\v2\SDR240_enclosure_v2_base.step(15448 ents)  Write  Done
+
+
+*******************************************************************
+******        Statistics on Transfer (Write)                 ******
+
+*******************************************************************
+******        Transfer Mode = 0  I.E.  As Is       ******
+
+OCCT: 
+*******************************************************************
+******        Statistics on Transfer (Write)                 ******
+
+*******************************************************************
+******        Transfer Mode = 0  I.E.  As Is       ******
+
+******        Transferring Shape, ShapeType = 0                      ******
+
+OCCT: ******        Transferring Shape, ShapeType = 0                      ******
+
+** WorkSession : Sending all data
+
+OCCT: ** WorkSession : Sending all data
+
+ Step File Name : C:\Users\pc\Desktop\SDR-240-24-Project\Hardware\FreeCAD\v2\SDR240_enclosure_v2_cover.step(10834 ents)  Write  Done
+
+OCCT:  Step File Name : C:\Users\pc\Desktop\SDR-240-24-Project\Hardware\FreeCAD\v2\SDR240_enclosure_v2_cover.step(10834 ents)  Write  Done
+
+
+*******************************************************************
+******        Statistics on Transfer (Write)                 ******
+
+*******************************************************************
+******        Transfer Mode = 0  I.E.  As Is       ******
+
+OCCT: 
+*******************************************************************
+******        Statistics on Transfer (Write)                 ******
+
+*******************************************************************
+******        Transfer Mode = 0  I.E.  As Is       ******
+
+******        Transferring Shape, ShapeType = 0                      ******
+
+OCCT: ******        Transferring Shape, ShapeType = 0                      ******
+
+** WorkSession : Sending all data
+
+OCCT: ** WorkSession : Sending all data
+
+ Step File Name : C:\Users\pc\Desktop\SDR-240-24-Project\Hardware\FreeCAD\v2\SDR240_assembly_v2.step(253261 ents)  Write  Done
+
+OCCT:  Step File Name : C:\Users\pc\Desktop\SDR-240-24-Project\Hardware\FreeCAD\v2\SDR240_assembly_v2.step(253261 ents)  Write  Done
+

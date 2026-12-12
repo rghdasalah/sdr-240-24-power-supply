@@ -1,0 +1,101 @@
+2026-12-09 00:17:44.448 INFO   Freerouting v2.6.0 (build-date: 2026-11-25)
+2026-12-09 00:17:44.755 INFO   Hardware: 8 CPU cores, 432 CPU score, 1998 MB RAM
+2026-12-09 00:17:44.757 WARN   GUI is disabled and you don't have a console available, so the only feedback from Freerouting is in the log.
+2026-12-09 00:17:46.121 INFO   [91F704\CF4C6E] Loading board file 'SDR240.dsn'...
+2026-12-09 00:17:46.466 INFO   [91F704\CF4C6E] Job '91F704\CF4C6E' started at 2026-12-08T22:17:46.465525200Z.
+2026-12-09 00:17:46.672 WARN   Design Warning: Board has 4 pre-existing clearance violation(s) in the loaded design (before routing):
+  - 4 unfixable violation(s) (cannot be resolved by Freerouting):
+      * 4 pin-to-pin clearance violations:
+          - Q1.3 [net PGND] <-> Q1.2 [net PFC_SW]
+          - Q1.3 [net PGND] <-> Q1.2 [net PFC_SW]
+          - Q1.2 [net PFC_SW] <-> Q1.1 [net GATE]
+          - Q1.2 [net PFC_SW] <-> Q1.1 [net GATE]
+  - 0 potentially fixable violations
+Notice: Freerouting does not modify component placement, board outlines, or fixed items.
+Resolving these 4 unfixable violation(s) is the responsibility of the board author in their EDA tool (e.g. KiCad).
+2026-12-09 00:17:46.804 INFO   [91F704\CF4C6E] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=1.
+2026-12-09 00:17:46.895 INFO   [91F704\CF4C6E] Auto-routing stage started on board '94f6ac736ef1c08fd22d8fdb494862e0' with baseline score 0.00 for 313 unrouted items.
+2026-12-09 00:17:59.972 INFO   [91F704\CF4C6E] Auto-routing pass #1 on board '94f6ac736ef1c08fd22d8fdb494862e0' was completed in 13.02 seconds with score 782.75 (51 unrouted and 4 violations), using 12.48 CPU seconds and the job allocated 5.06 GB of memory so far.
+2026-12-09 00:18:04.186 INFO   [91F704\CF4C6E] Auto-routing pass #2 on board 'b54d0a2a007762efa059f664748fd96e' was completed in 4.13 seconds with score 902.02 (23 unrouted and 4 violations), using 16.39 CPU seconds and the job allocated 7.61 GB of memory so far.
+2026-12-09 00:18:06.610 INFO   [91F704\CF4C6E] Auto-routing pass #3 on board 'f5abbe392f11a0184f91e78d36d7d350' was completed in 2.34 seconds with score 914.80 (20 unrouted and 4 violations), using 19.34 CPU seconds and the job allocated 9.56 GB of memory so far.
+2026-12-09 00:18:08.388 INFO   [91F704\CF4C6E] Auto-routing pass #4 on board '7f95f7a4d55822e532f05ae9bd5e9ac6' was completed in 1.71 seconds with score 948.88 (12 unrouted and 4 violations), using 20.31 CPU seconds and the job allocated 10.21 GB of memory so far.
+2026-12-09 00:18:10.188 INFO   [91F704\CF4C6E] Auto-routing pass #5 on board '78d77482eb9f79a08216c69a24a56c9d' was completed in 1.74 seconds with score 944.62 (13 unrouted and 4 violations), using 22.25 CPU seconds and the job allocated 11.55 GB of memory so far.
+2026-12-09 00:18:11.993 INFO   [91F704\CF4C6E] Auto-routing pass #6 on board '1588905089df3eea01db776d6998b4db' was completed in 1.74 seconds with score 944.62 (13 unrouted and 4 violations), using 24.19 CPU seconds and the job allocated 12.89 GB of memory so far.
+2026-12-09 00:18:13.748 INFO   [91F704\CF4C6E] Auto-routing pass #7 on board 'a04ce1bf690819cba4599110d6d4f208' was completed in 1.70 seconds with score 948.88 (12 unrouted and 4 violations), using 26.17 CPU seconds and the job allocated 14.26 GB of memory so far.
+2026-12-09 00:18:15.692 INFO   [91F704\CF4C6E] Auto-routing pass #8 on board '78d77482eb9f79a08216c69a24a56c9d' was completed in 1.88 seconds with score 948.88 (12 unrouted and 4 violations), using 28.09 CPU seconds and the job allocated 15.64 GB of memory so far.
+2026-12-09 00:18:17.382 INFO   [91F704\CF4C6E] Auto-routing pass #9 on board '78d77482eb9f79a08216c69a24a56c9d' was completed in 1.66 seconds with score 944.62 (13 unrouted and 4 violations), using 29.03 CPU seconds and the job allocated 16.26 GB of memory so far.
+2026-12-09 00:18:19.036 INFO   [91F704\CF4C6E] Auto-routing pass #10 on board '88a7f56d7ee808ba54dd0f17b7cb8561' was completed in 1.59 seconds with score 944.62 (13 unrouted and 4 violations), using 31.03 CPU seconds and the job allocated 17.57 GB of memory so far.
+2026-12-09 00:18:20.666 INFO   [91F704\CF4C6E] Auto-routing pass #11 on board '536ff9a82cb23fdc55449c0191ca8a80' was completed in 1.57 seconds with score 944.62 (13 unrouted and 4 violations), using 32.98 CPU seconds and the job allocated 18.93 GB of memory so far.
+2026-12-09 00:18:22.476 INFO   [91F704\CF4C6E] Auto-routing pass #12 on board '78d77482eb9f79a08216c69a24a56c9d' was completed in 1.75 seconds with score 948.88 (12 unrouted and 4 violations), using 33.97 CPU seconds and the job allocated 19.60 GB of memory so far.
+2026-12-09 00:18:24.103 INFO   [91F704\CF4C6E] Auto-routing pass #13 on board '78d77482eb9f79a08216c69a24a56c9d' was completed in 1.60 seconds with score 944.62 (13 unrouted and 4 violations), using 35.92 CPU seconds and the job allocated 20.94 GB of memory so far.
+2026-12-09 00:18:25.721 INFO   [91F704\CF4C6E] Auto-routing pass #14 on board '9c6cb9792c776ae85e351eaa71a4f74d' was completed in 1.56 seconds with score 944.62 (13 unrouted and 4 violations), using 37.88 CPU seconds and the job allocated 22.29 GB of memory so far.
+2026-12-09 00:18:27.326 INFO   [91F704\CF4C6E] Auto-routing pass #15 on board '922a4ef9538f27d09cceef99725a0b11' was completed in 1.55 seconds with score 944.62 (13 unrouted and 4 violations), using 38.86 CPU seconds and the job allocated 22.97 GB of memory so far.
+2026-12-09 00:18:29.029 INFO   [91F704\CF4C6E] Auto-routing pass #16 on board 'd376477ea556b982f8bcd63098a6f997' was completed in 1.64 seconds with score 948.88 (12 unrouted and 4 violations), using 40.81 CPU seconds and the job allocated 24.31 GB of memory so far.
+2026-12-09 00:18:30.629 INFO   [91F704\CF4C6E] Auto-routing pass #17 on board '958e654d990d8c0b30da35469f0a4890' was completed in 1.54 seconds with score 940.36 (14 unrouted and 4 violations), using 42.81 CPU seconds and the job allocated 25.68 GB of memory so far.
+2026-12-09 00:18:32.284 INFO   [91F704\CF4C6E] Auto-routing pass #18 on board 'af563a37fa8249180fd8a345a20ee1db' was completed in 1.60 seconds with score 944.62 (13 unrouted and 4 violations), using 43.78 CPU seconds and the job allocated 26.37 GB of memory so far.
+2026-12-09 00:18:32.307 INFO   [91F704\CF4C6E] The router's best score (948.88) has not improved by more than 0.5 points since pass #8. Stopping the auto-router after 18 passes (12 items still unconnected).
+The following connections could not be routed -- please review your design (e.g. check pad clearances, trace width rules, and available routing space):
+  Net 'BUS' (2 unrouted connections):
+    - Q2-2  ->  ROVT1-1
+    - RTOP1-1  ->  D1-1
+  Net 'PFC_SW' (2 unrouted connections):
+    - D1-2  ->  Q1-2
+    - D1-2  ->  L1-2
+  Net 'OUT1' (6 unrouted connections):
+    - L3-1  ->  C22-1
+    - D4-1  ->  D3-1
+    - C21-1  ->  D4-1
+    - RDK15-1  ->  ROV15-1
+    - ROV15-1  ->  C21-1
+    - RFBX3-2  ->  L3-1
+  Net 'RTNS' (3 unrouted connections):
+    - J2-3  ->  RSH3-1
+    - RCCIN5-1  ->  U7-5
+    - RCCIN5-1  ->  J2-4
+2026-12-09 00:18:32.525 INFO   [91F704\CF4C6E] Routing fallback: the default configuration stopped at stagnation with 12 unrouted, 0 new violations (4 total), score 948.88; trying 1 alternative strategy.
+2026-12-09 00:18:32.571 INFO   [91F704\CF4C6E] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=1.
+2026-12-09 00:18:32.589 INFO   [91F704\CF4C6E] Auto-routing stage started on board '94f6ac736ef1c08fd22d8fdb494862e0' with baseline score 0.00 for 313 unrouted items.
+2026-12-09 00:18:32.872 INFO   Necked retry routed net 'RTNS' at 150.0 um trace width.
+2026-12-09 00:18:34.581 INFO   Necked retry routed net 'BUS' at 150.0 um trace width.
+2026-12-09 00:18:35.259 INFO   Necked retry routed net 'OUT1' at 150.0 um trace width.
+2026-12-09 00:18:35.954 INFO   Necked retry routed net 'ISNS' at 150.0 um trace width.
+2026-12-09 00:18:36.401 INFO   Necked retry routed net 'VRECT' at 150.0 um trace width.
+2026-12-09 00:18:36.988 INFO   Necked retry routed net 'DKC' at 150.0 um trace width.
+2026-12-09 00:18:37.780 INFO   Necked retry routed net 'PFC_SW' at 150.0 um trace width.
+2026-12-09 00:18:41.041 INFO   [91F704\CF4C6E] Auto-routing pass #1 [continue-auto-neck] on board '94f6ac736ef1c08fd22d8fdb494862e0' was completed in 8.43 seconds with score 778.49 (52 unrouted and 4 violations), using 52.61 CPU seconds and the job allocated 31.92 GB of memory so far.
+2026-12-09 00:18:41.457 INFO   Necked retry routed net 'GTDR' at 150.0 um trace width.
+2026-12-09 00:18:42.723 INFO   Necked retry routed net 'OPC' at 150.0 um trace width.
+2026-12-09 00:18:43.113 INFO   Necked retry routed net 'ISEN' at 150.0 um trace width.
+2026-12-09 00:18:44.108 INFO   Necked retry routed net 'VR' at 150.0 um trace width.
+2026-12-09 00:18:44.499 INFO   [91F704\CF4C6E] Auto-routing pass #2 [continue-auto-neck] on board 'ce201409a202f737b2cc0d73ec7a3acc' was completed in 3.40 seconds with score 902.02 (23 unrouted and 4 violations), using 55.56 CPU seconds and the job allocated 33.86 GB of memory so far.
+2026-12-09 00:18:54.900 INFO   [91F704\CF4C6E] Auto-routing pass #3 [continue-auto-neck] on board 'e7b67a77e1e9f1e103c90d25f4dce4b4' was completed in 10.34 seconds with score 957.40 (10 unrouted and 4 violations), using 66.47 CPU seconds and the job allocated 39.29 GB of memory so far.
+2026-12-09 00:18:55.911 INFO   [91F704\CF4C6E] Auto-routing pass #4 [continue-auto-neck] on board '0a32e0f12a333e67b61885f08f4a4334' was completed in 0.95 seconds with score 978.70 (5 unrouted and 4 violations), using 67.45 CPU seconds and the job allocated 39.94 GB of memory so far.
+2026-12-09 00:18:56.335 INFO   [91F704\CF4C6E] Auto-routing pass #5 [continue-auto-neck] on board 'a635c9b5949771b4399a10fc22fda2fc' was completed in 0.36 seconds with score 987.22 (3 unrouted and 4 violations), using 67.45 CPU seconds and the job allocated 39.94 GB of memory so far.
+2026-12-09 00:18:56.922 INFO   [91F704\CF4C6E] Auto-routing pass #6 [continue-auto-neck] on board 'c744bf582914678d6a1d1edad1ac8956' was completed in 0.52 seconds with score 987.22 (3 unrouted and 4 violations), using 68.44 CPU seconds and the job allocated 40.58 GB of memory so far.
+2026-12-09 00:18:57.178 INFO   [91F704\CF4C6E] Auto-routing pass #7 [continue-auto-neck] on board '5c3035fb9f5005e04b304bbafadf5747' was completed in 0.20 seconds with score 995.74 (1 unrouted and 4 violations), using 68.44 CPU seconds and the job allocated 40.58 GB of memory so far.
+2026-12-09 00:18:57.388 INFO   [91F704\CF4C6E] Auto-routing pass #8 [continue-auto-neck] on board 'e1ba84ab8ec6f385bb939555b60d2de0' was completed in 0.15 seconds with score 1000.00 (0 unrouted and 4 violations), using 68.44 CPU seconds and the job allocated 40.58 GB of memory so far.
+2026-12-09 00:18:57.479 INFO   [91F704\CF4C6E] Auto-routing pass #9 [continue-auto-neck] on board 'b60696a2137bcfada06d4abc998f0934' was completed in 0.03 seconds with score 1000.00 (0 unrouted and 4 violations), using 68.44 CPU seconds and the job allocated 40.58 GB of memory so far.
+2026-12-09 00:18:57.541 INFO   [91F704\CF4C6E] Start necked: 56 connection(s) of nets that needed the neck before routed at the neck width without a class-width search, 7 did not route.
+2026-12-09 00:18:57.593 INFO   [91F704\CF4C6E] Routing fallback 'continue-auto-neck': 0 unrouted, 0 new violations (4 total), score 1000.00 after completed.
+2026-12-09 00:18:57.602 INFO   [91F704\CF4C6E] Routing fallback chose 'continue-auto-neck': 0 unrouted, 0 new violations (4 total), score 1000.00.
+2026-12-09 00:18:57.602 WARN   [91F704\CF4C6E] Fallback auto-neckdown (neck_width_um=150.0) was used because routing remained incomplete with no explicit neck_width_um configured.
+2026-12-09 00:18:57.636 INFO   [91F704\CF4C6E] Auto-routing stage completed: started with 313 unrouted nets, completed in 25.03 seconds, final score: 1000.00 (0 unrouted and 4 violations), using 69.44 total CPU seconds, 41.16 GB total allocated, and 263.7 MB peak heap usage.
+2026-12-09 00:18:57.745 INFO   [91F704\CF4C6E] Optimization stage started on board 'b60696a2137bcfada06d4abc998f0934'. Baseline router score: 1000.00, optimizer score: 149.39, incomplete connections: 0, clearance violations: 4.
+2026-12-09 00:18:57.746 INFO   [91F704\CF4C6E] Optimizer improvement threshold appears to be specified as a fraction (0.0100). Auto-scaling to percentage (1.00%).
+2026-12-09 00:19:28.852 INFO   [91F704\CF4C6E] Stopping optimization pass #1 early after 12 consecutive items could not be improved.
+2026-12-09 00:19:29.138 INFO   [91F704\CF4C6E] Optimizer pass #1 on board 'bc17d1fd14932d4ca4d4960d3bf8a2af' was completed in 31.17 seconds with the score of 143.37 (0 unrouted and 4 violations).
+2026-12-09 00:19:29.158 INFO   [91F704\CF4C6E] Optimizer pass #1 candidate rejected: OPTIMIZER_SCORE_NOT_IMPROVED. Restoring incumbent (optimizer score 149.39, incomplete connections: 0, clearance violations: 4).
+2026-12-09 00:19:29.238 INFO   [91F704\CF4C6E] Optimizer pass #1: optimizer score 149.39 -> 143.37 (REGRESSED, -4.0263%), router score: 1000.00, incomplete connections: 0, clearance violations: 4.
+2026-12-09 00:21:44.224 INFO   [91F704\CF4C6E] Optimizer pass #2 on board '5a82a517df876f364ce7f1204a487d88' was completed in 134.84 seconds with the score of 161.76 (0 unrouted and 4 violations).
+2026-12-09 00:21:44.279 INFO   [91F704\CF4C6E] Optimizer pass #2: optimizer score 149.39 -> 161.76 (IMPROVED, 8.2783%), router score: 1000.00, incomplete connections: 0, clearance violations: 4.
+2026-12-09 00:24:03.354 INFO   [91F704\CF4C6E] Optimizer pass #3 on board '491ade00698673aea7f4f2a50fda676b' was completed in 138.93 seconds with the score of 169.47 (0 unrouted and 4 violations).
+2026-12-09 00:24:03.412 INFO   [91F704\CF4C6E] Optimizer pass #3: optimizer score 161.76 -> 169.47 (IMPROVED, 4.7677%), router score: 1000.00, incomplete connections: 0, clearance violations: 4.
+2026-12-09 00:26:12.800 INFO   [91F704\CF4C6E] Optimizer pass #4 on board '9c0e5dd7a9212b6210cda04729260d70' was completed in 129.24 seconds with the score of 181.31 (0 unrouted and 4 violations).
+2026-12-09 00:26:12.862 INFO   [91F704\CF4C6E] Optimizer pass #4: optimizer score 169.47 -> 181.31 (IMPROVED, 6.9898%), router score: 1000.00, incomplete connections: 0, clearance violations: 4.
+2026-12-09 00:28:14.426 INFO   [91F704\CF4C6E] Optimizer pass #5 on board '6b065944c06c096f7fffbf6e35ebb9e8' was completed in 121.43 seconds with the score of 187.18 (0 unrouted and 4 violations).
+2026-12-09 00:28:14.485 INFO   [91F704\CF4C6E] Optimizer pass #5: optimizer score 181.31 -> 187.18 (IMPROVED, 3.2371%), router score: 1000.00, incomplete connections: 0, clearance violations: 4.
+2026-12-09 00:28:14.556 INFO   [91F704\CF4C6E] Step slide: 0 of 0 tried moves kept in 0 passes, trace length 7778.89 -> 7778.89 mm, bends 666 -> 666, vias 168 -> 168, incomplete connections 0 -> 0, clearance violations 4 -> 4, in 0.05 seconds using 0.05 CPU seconds.
+2026-12-09 00:28:14.581 INFO   [91F704\CF4C6E] Optimization stage completed:. Baseline router score: 1000.00, baseline optimizer score: 149.39, final router score: 1000.00, final optimizer score: 187.18, completed in 556.82 seconds, using 545.94 total CPU seconds, 445.40 GB total allocated, and 459.6 MB peak heap usage.
+2026-12-09 00:28:14.596 INFO   [91F704\CF4C6E] Job '91F704\CF4C6E' finished with state: COMPLETED (elapsed: 10 minutes 28.13 seconds, finished at UTC: 2026-12-08T22:28:14.595235300Z).
+2026-12-09 00:28:14.615 INFO   Saving output file 'C:\Users\pc\Desktop\SDR-240-24-Project\Hardware\KiCad\SDR240\SDR240.ses' (SES)...
+2026-12-09 00:28:14.618 INFO   Successfully saved output file 'C:\Users\pc\Desktop\SDR-240-24-Project\Hardware\KiCad\SDR240\SDR240.ses' (109050 bytes).

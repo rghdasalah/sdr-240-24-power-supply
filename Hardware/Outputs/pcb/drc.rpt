@@ -1,0 +1,540 @@
+** Drc report for SDR240.kicad_pcb **
+** Created on 2026-12-09T00:28:18 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 165 DRC violations **
+[clearance]: Clearance violation (netclass 'HV_400V' clearance 1.0000 mm; actual 0.6350 mm)
+    Rule: netclass 'HV_400V'; error
+    @(53.9450 mm, 77.6475 mm): PTH pad 2 [PFC_SW] of Q1
+    @(51.4050 mm, 77.6475 mm): PTH pad 1 [GATE] of Q1
+[clearance]: Clearance violation (netclass 'HV_400V' clearance 1.0000 mm; actual 0.6350 mm)
+    Rule: netclass 'HV_400V'; error
+    @(53.9450 mm, 77.6475 mm): PTH pad 2 [PFC_SW] of Q1
+    @(56.4850 mm, 77.6475 mm): PTH pad 3 [PGND] of Q1
+[clearance]: Clearance violation (netclass 'HV_400V' clearance 1.0000 mm; actual 0.6350 mm)
+    Rule: netclass 'HV_400V'; error
+    @(53.9450 mm, 77.6475 mm): PTH pad 2 [PFC_SW] of Q1
+    @(56.4850 mm, 77.6475 mm): PTH pad 3 [PGND] of Q1
+[clearance]: Clearance violation (netclass 'HV_400V' clearance 1.0000 mm; actual 0.6350 mm)
+    Rule: netclass 'HV_400V'; error
+    @(53.9450 mm, 77.6475 mm): PTH pad 2 [PFC_SW] of Q1
+    @(51.4050 mm, 77.6475 mm): PTH pad 1 [GATE] of Q1
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(62.1829 mm, 102.0171 mm): Track [BUS] on F.Cu, length 1.9168 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(93.5087 mm, 47.0750 mm): Track [BUS] on F.Cu, length 2.9085 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(62.1829 mm, 101.3803 mm): Track [BUS] on F.Cu, length 0.6368 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(91.4521 mm, 45.0184 mm): Track [BUS] on F.Cu, length 20.3664 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(71.0857 mm, 45.0184 mm): Track [BUS] on F.Cu, length 15.9899 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(188.5650 mm, 47.0750 mm): Track [BUS] on F.Cu, length 95.0563 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(62.1829 mm, 101.7954 mm): Track [BUS] on B.Cu, length 0.4151 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(43.0882 mm, 95.7804 mm): Track [BUS] on B.Cu, length 14.1369 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(62.1383 mm, 72.0730 mm): Track [BUS] on B.Cu, length 5.5745 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(43.0882 mm, 93.8017 mm): Track [BUS] on B.Cu, length 1.9787 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(60.3941 mm, 103.5842 mm): Track [BUS] on B.Cu, length 2.5297 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(59.7791 mm, 56.3250 mm): Track [BUS] on B.Cu, length 15.7480 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(60.2788 mm, 105.7767 mm): Track [BUS] on B.Cu, length 0.1631 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(32.5163 mm, 86.0898 mm): Track [BUS] on B.Cu, length 1.7311 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(64.2150 mm, 77.6475 mm): Track [BUS] on B.Cu, length 2.0767 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(53.0845 mm, 105.7767 mm): Track [BUS] on B.Cu, length 7.1943 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(30.7852 mm, 86.0898 mm): Track [BUS] on B.Cu, length 6.1663 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(53.9450 mm, 75.5708 mm): Track [PFC_SW] on F.Cu, length 4.2299 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(53.9450 mm, 77.6475 mm): Track [PFC_SW] on F.Cu, length 2.0767 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(58.1749 mm, 75.5708 mm): Track [PFC_SW] on F.Cu, length 0.3586 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(60.7105 mm, 75.8244 mm): Track [PFC_SW] on F.Cu, length 0.3947 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(60.9896 mm, 75.5453 mm): Track [PFC_SW] on F.Cu, length 6.2032 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(58.4285 mm, 75.8244 mm): Track [PFC_SW] on F.Cu, length 2.2820 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(67.1928 mm, 75.5453 mm): Track [PFC_SW] on F.Cu, length 2.9730 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(73.5650 mm, 73.3775 mm): Track [PFC_SW] on B.Cu, length 6.0387 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(73.5650 mm, 21.5250 mm): Track [PFC_SW] on B.Cu, length 51.8525 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(276.1247 mm, 34.0329 mm): Track [OUT1] on F.Cu, length 0.7323 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(235.7579 mm, 3.7892 mm): Track [OUT1] on F.Cu, length 2.3658 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(223.5108 mm, 3.7892 mm): Track [OUT1] on F.Cu, length 12.2471 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(237.3692 mm, 27.5943 mm): Track [OUT1] on F.Cu, length 1.7193 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(281.8442 mm, 33.4450 mm): Track [OUT1] on F.Cu, length 1.7584 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(220.1650 mm, 7.1350 mm): Track [OUT1] on F.Cu, length 4.7317 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(276.7802 mm, 34.6884 mm): Track [OUT1] on F.Cu, length 0.9270 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(266.8987 mm, 30.8445 mm): Track [OUT1] on F.Cu, length 5.3026 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(280.6008 mm, 34.6884 mm): Track [OUT1] on F.Cu, length 3.8206 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(273.6686 mm, 30.8445 mm): Track [OUT1] on F.Cu, length 6.7699 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(276.1247 mm, 33.3006 mm): Track [OUT1] on F.Cu, length 3.4734 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(263.1492 mm, 27.0950 mm): Track [OUT1] on F.Cu, length 0.7061 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(237.3692 mm, 27.5943 mm): Track [OUT1] on F.Cu, length 13.6828 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(242.2575 mm, 81.8400 mm): Track [OUT1] on F.Cu, length 1.1203 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(223.6864 mm, 27.5943 mm): Track [OUT1] on F.Cu, length 2.4315 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(237.4308 mm, 6.7008 mm): Track [OUT1] on F.Cu, length 1.2387 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(262.6499 mm, 27.5943 mm): Track [OUT1] on F.Cu, length 25.2807 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(237.8650 mm, 7.1350 mm): Track [OUT1] on F.Cu, length 0.6141 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(236.2671 mm, 40.1750 mm): Track [OUT1] on B.Cu, length 1.7767 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(236.2671 mm, 26.9771 mm): Track [OUT1] on B.Cu, length 1.5586 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(238.0438 mm, 40.1750 mm): Track [OUT1] on B.Cu, length 2.5276 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(237.4308 mm, 25.8134 mm): Track [OUT1] on B.Cu, length 20.3513 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(239.8311 mm, 38.3877 mm): Track [OUT1] on B.Cu, length 2.2197 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(243.3778 mm, 39.7147 mm): Track [OUT1] on B.Cu, length 42.1253 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(242.0508 mm, 38.3877 mm): Track [OUT1] on B.Cu, length 1.8767 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(237.3692 mm, 25.8750 mm): Track [OUT1] on B.Cu, length 0.0871 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(236.2671 mm, 40.1750 mm): Track [OUT1] on B.Cu, length 13.1979 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(221.9671 mm, 40.9250 mm): Track [OUT1] on B.Cu, length 15.0500 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(240.5074 mm, 101.1650 mm): Track [RTNS] on F.Cu, length 1.7041 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(202.1637 mm, 53.9992 mm): Track [RTNS] on F.Cu, length 1.1214 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(235.8950 mm, 63.0950 mm): Track [RTNS] on F.Cu, length 5.0800 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(244.5125 mm, 97.3750 mm): Track [RTNS] on F.Cu, length 3.6557 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(241.9275 mm, 99.9600 mm): Track [RTNS] on F.Cu, length 0.2151 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(202.1637 mm, 55.1206 mm): Track [RTNS] on F.Cu, length 8.6188 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(223.7900 mm, 101.1650 mm): Track [RTNS] on F.Cu, length 16.7174 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(228.9350 mm, 61.2150 mm): Track [RTNS] on F.Cu, length 2.6587 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(204.7579 mm, 51.4050 mm): Track [RTNS] on F.Cu, length 3.6688 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(218.4825 mm, 51.4050 mm): Track [RTNS] on F.Cu, length 13.7246 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(208.2581 mm, 61.2150 mm): Track [RTNS] on F.Cu, length 20.6769 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(241.7124 mm, 68.9124 mm): Track [RTNS] on B.Cu, length 31.0476 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'OUT_10A'; error
+    @(235.8950 mm, 63.0950 mm): Track [RTNS] on B.Cu, length 8.2270 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(250.1297 mm, 89.0264 mm): Track [VR] on F.Cu, length 0.9173 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(231.0812 mm, 97.5763 mm): Track [VR] on F.Cu, length 0.2847 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(264.4097 mm, 15.8100 mm): Track [VR] on F.Cu, length 1.0109 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(250.1297 mm, 88.9395 mm): Track [VR] on F.Cu, length 0.0869 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(263.6067 mm, 15.8100 mm): Track [VR] on F.Cu, length 0.8030 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(249.4811 mm, 89.6750 mm): Track [VR] on F.Cu, length 8.6858 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(267.7696 mm, 4.6024 mm): Track [VR] on B.Cu, length 2.9539 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(264.6698 mm, 14.6405 mm): Track [VR] on B.Cu, length 0.6430 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(267.7696 mm, 7.6815 mm): Track [VR] on B.Cu, length 2.7065 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(265.0542 mm, 2.5137 mm): Track [VR] on B.Cu, length 0.5436 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(265.6809 mm, 2.5137 mm): Track [VR] on B.Cu, length 0.6267 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(267.7696 mm, 4.9750 mm): Track [VR] on B.Cu, length 0.3726 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(264.6698 mm, 2.8981 mm): Track [VR] on B.Cu, length 11.7424 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(16.3646 mm, 108.6896 mm): Track [VRECT] on F.Cu, length 50.4389 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(63.4825 mm, 85.7375 mm): Track [VRECT] on F.Cu, length 0.7736 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(7.6750 mm, 100.0000 mm): Track [VRECT] on F.Cu, length 12.2890 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(9.8894 mm, 87.7356 mm): Track [VRECT] on F.Cu, length 29.0612 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(5.7750 mm, 91.8500 mm): Track [VRECT] on F.Cu, length 5.8186 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(38.9506 mm, 87.7356 mm): Track [VRECT] on F.Cu, length 3.8387 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(64.0295 mm, 86.2845 mm): Track [VRECT] on F.Cu, length 0.9426 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(41.6650 mm, 90.4500 mm): Track [VRECT] on B.Cu, length 30.2148 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(66.8035 mm, 90.0011 mm): Track [VRECT] on B.Cu, length 18.6885 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(58.5650 mm, 43.3352 mm): Track [VRECT] on B.Cu, length 21.8102 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(5.7750 mm, 91.8500 mm): Track [VRECT] on B.Cu, length 2.6870 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(64.0295 mm, 87.2271 mm): Track [VRECT] on B.Cu, length 3.9230 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(7.6750 mm, 93.7500 mm): Track [VRECT] on B.Cu, length 6.2500 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'HV_400V'; error
+    @(41.6650 mm, 60.2352 mm): Track [VRECT] on B.Cu, length 23.9002 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(267.5172 mm, 37.8705 mm): Track [DKC] on F.Cu, length 27.5415 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(271.6933 mm, 35.1164 mm): Track [DKC] on F.Cu, length 2.0998 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(271.6933 mm, 33.7616 mm): Track [DKC] on F.Cu, length 1.3548 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(295.0587 mm, 37.8705 mm): Track [DKC] on F.Cu, length 6.2586 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(271.5767 mm, 33.6450 mm): Track [DKC] on F.Cu, length 0.1649 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(270.2085 mm, 36.6012 mm): Track [DKC] on F.Cu, length 2.6695 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(267.2500 mm, 36.8902 mm): Track [DKC] on F.Cu, length 0.7131 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(267.2500 mm, 37.6033 mm): Track [DKC] on F.Cu, length 0.3779 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(267.5390 mm, 36.6012 mm): Track [DKC] on F.Cu, length 0.4087 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(106.2155 mm, 102.3506 mm): Track [ISEN] on F.Cu, length 2.1889 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(94.4290 mm, 103.3391 mm): Track [ISEN] on F.Cu, length 2.8932 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(86.3065 mm, 104.2550 mm): Track [ISEN] on F.Cu, length 7.2066 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(94.4290 mm, 103.3391 mm): Track [ISEN] on F.Cu, length 0.7450 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(103.7218 mm, 99.8569 mm): Track [ISEN] on F.Cu, length 3.5266 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(92.7900 mm, 83.6150 mm): Track [ISEN] on F.Cu, length 6.4835 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(94.9558 mm, 103.8659 mm): Track [ISEN] on F.Cu, length 22.6058 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(94.4290 mm, 100.4459 mm): Track [ISEN] on F.Cu, length 0.8330 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(108.4044 mm, 102.3506 mm): Track [ISEN] on F.Cu, length 1.6272 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(117.5616 mm, 103.8659 mm): Track [ISEN] on F.Cu, length 3.8126 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(93.5131 mm, 104.2550 mm): Track [ISEN] on F.Cu, length 1.2953 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(95.0180 mm, 99.8569 mm): Track [ISEN] on F.Cu, length 8.7038 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(86.3065 mm, 104.2550 mm): Track [ISEN] on B.Cu, length 20.6400 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(74.6707 mm, 74.2932 mm): Track [GTDR] on F.Cu, length 0.3985 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(70.2904 mm, 74.2932 mm): Track [GTDR] on F.Cu, length 4.3803 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(75.9073 mm, 86.1198 mm): Track [ISNS] on F.Cu, length 0.8479 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(78.7611 mm, 86.6514 mm): Track [ISNS] on F.Cu, length 1.5046 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(52.1206 mm, 89.9825 mm): Track [ISNS] on F.Cu, length 0.8980 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(56.1300 mm, 90.1625 mm): Track [ISNS] on F.Cu, length 0.2546 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(55.9500 mm, 89.9825 mm): Track [ISNS] on F.Cu, length 3.8294 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(51.4856 mm, 89.3475 mm): Track [ISNS] on F.Cu, length 1.6956 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(67.0925 mm, 97.1825 mm): Track [ISNS] on F.Cu, length 1.4619 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(75.9073 mm, 86.1198 mm): Track [ISNS] on F.Cu, length 0.7517 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(68.1262 mm, 98.2162 mm): Track [ISNS] on F.Cu, length 1.7472 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(69.7425 mm, 90.1625 mm): Track [ISNS] on F.Cu, length 13.6125 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(75.3750 mm, 85.5875 mm): Track [ISNS] on F.Cu, length 0.7529 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(76.4389 mm, 86.6514 mm): Track [ISNS] on F.Cu, length 2.3222 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(69.7425 mm, 90.1625 mm): Track [ISNS] on B.Cu, length 2.6478 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(71.6148 mm, 83.7933 mm): Track [ISNS] on B.Cu, length 2.5604 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(69.7425 mm, 90.1625 mm): Track [ISNS] on B.Cu, length 7.9228 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(74.0532 mm, 81.9828 mm): Track [ISNS] on B.Cu, length 1.7743 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(75.3078 mm, 83.2374 mm): Track [ISNS] on B.Cu, length 3.4820 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(71.6148 mm, 88.2902 mm): Track [ISNS] on B.Cu, length 4.4969 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(73.4253 mm, 81.9828 mm): Track [ISNS] on B.Cu, length 0.6279 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(69.7425 mm, 98.0853 mm): Track [ISNS] on B.Cu, length 0.1851 mm
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(268.4717 mm, 25.4450 mm): Reference field of ROV25
+    @(272.8817 mm, 25.4450 mm): Reference field of ROVH5
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(272.5117 mm, 3.3250 mm): Reference field of ROR15
+    @(276.9217 mm, 3.3250 mm): Reference field of ROR25
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(288.7417 mm, 3.3250 mm): Reference field of RKD15
+    @(293.1517 mm, 3.3250 mm): Reference field of RKD25
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(282.7567 mm, 31.7950 mm): Reference field of RDK15
+    @(287.1667 mm, 31.7950 mm): Reference field of RDK1B5
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(264.0617 mm, 19.4950 mm): Reference field of RTLT5
+    @(264.0217 mm, 19.0050 mm): Segment of U9 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(264.0617 mm, 19.4950 mm): Reference field of RTLT5
+    @(268.1417 mm, 19.0050 mm): Segment of U9 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(268.4717 mm, 25.4450 mm): Reference field of ROV25
+    @(264.0617 mm, 25.4450 mm): Reference field of ROV15
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(295.9867 mm, 31.7950 mm): Reference field of RDKH5
+    @(291.5767 mm, 31.7950 mm): Reference field of RDK25
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(287.1667 mm, 31.7950 mm): Reference field of RDK1B5
+    @(291.5767 mm, 31.7950 mm): Reference field of RDK25
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(245.4250 mm, 95.7250 mm): Reference field of RCCIN5
+    @(241.0150 mm, 95.7250 mm): Reference field of RCR25
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(245.4250 mm, 95.7250 mm): Reference field of RCCIN5
+    @(249.8350 mm, 95.7250 mm): Reference field of RCCF5
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(236.6050 mm, 95.7250 mm): Reference field of RCR1B5
+    @(241.0150 mm, 95.7250 mm): Reference field of RCR25
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(236.6050 mm, 95.7250 mm): Reference field of RCR1B5
+    @(232.1950 mm, 95.7250 mm): Reference field of RCR15
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(232.1950 mm, 95.7250 mm): Reference field of RCR15
+    @(227.7650 mm, 95.7250 mm): Reference field of CCCF5
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(223.7050 mm, 80.1900 mm): Reference field of RLEAD3
+    @(219.2950 mm, 80.1900 mm): Reference field of RLOW3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(93.2450 mm, 87.2600 mm): Reference field of RFMX2
+    @(97.3250 mm, 86.7700 mm): Segment of U2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(97.6550 mm, 87.2600 mm): Reference field of RSS2
+    @(97.3250 mm, 86.7700 mm): Segment of U2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(97.3250 mm, 86.7150 mm): Segment of U2 on F.Silkscreen
+    @(97.6550 mm, 87.2600 mm): Reference field of RSS2
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(102.0650 mm, 87.2600 mm): Reference field of RDLY2
+    @(106.4750 mm, 87.2600 mm): Reference field of RPFS2
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(50.2050 mm, 95.0425 mm): Segment of U1 on F.Silkscreen
+    @(50.2650 mm, 95.5325 mm): Reference field of CSET1
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(54.3250 mm, 95.0425 mm): Segment of U1 on F.Silkscreen
+    @(50.2650 mm, 95.5325 mm): Reference field of CSET1
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(54.7150 mm, 95.5325 mm): Reference field of CSS1
+    @(54.3250 mm, 95.0425 mm): Segment of U1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(54.3250 mm, 94.9875 mm): Segment of U1 on F.Silkscreen
+    @(54.7150 mm, 95.5325 mm): Reference field of CSS1
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

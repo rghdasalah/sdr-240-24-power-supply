@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "SDR240")(type "KiCad")(uri "${KIPRJMOD}/SDR240.kicad_sym")(options "")(descr "SDR240 symbols (copy of the original)"))
+  (lib (name "SDR240_Power")(type "KiCad")(uri "${KIPRJMOD}/SDR240_Power.kicad_sym")(options "")(descr "ground symbols / PWR_FLAG of the integrated sheet"))
+)

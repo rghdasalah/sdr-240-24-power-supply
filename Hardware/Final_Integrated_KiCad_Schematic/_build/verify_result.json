@@ -1,0 +1,80 @@
+{
+ "components": {
+  "original": 167,
+  "new": 167,
+  "differences": []
+ },
+ "connectivity": {
+  "original_nets": 106,
+  "original_unconnected_pins": 5,
+  "new_nets": 106,
+  "new_unconnected_pins": 5,
+  "pin_count_original": 426,
+  "pin_count_new": 426,
+  "nets_only_in_original": [],
+  "nets_only_in_new": [],
+  "identical": true,
+  "net_names_identical": 65,
+  "renamed_nets": [
+   "AC_L -> Net-(F1-Pad1)",
+   "AUXFB -> Net-(DZA1-K)",
+   "AUXLED -> Net-(U12-A)",
+   "AUXP_A -> Net-(DA11-A)",
+   "BP -> Net-(U11-BP)",
+   "CAZ -> Net-(CZ1-Pad1)",
+   "CCF1 -> Net-(CCCF5-Pad1)",
+   "CCN -> Net-(U7--INA)",
+   "CF -> Net-(U2-CF)",
+   "CR1 -> Net-(RCR15-Pad2)",
+   "CSET -> Net-(U1-CSET)",
+   "DCOK_NO -> Net-(K1-NO)",
+   "DK1 -> Net-(RDK15-Pad2)",
+   "FC -> Net-(DZFC2-K)",
+   "GATE -> Net-(Q1-G)",
+   "HVG -> Net-(U2-HVG)",
+   "IF -> Net-(U8--INA)",
+   "IMN -> Net-(U7--INB)",
+   "IMO -> Net-(U7-OUTB)",
+   "IS1 -> Net-(DSN1-K)",
+   "LD -> Net-(CLEAD3-Pad1)",
+   "LN1 -> Net-(RLN1-Pad2)",
+   "LN2 -> Net-(RLN2-Pad2)",
+   "LTH -> Net-(RTH2-Pad1)",
+   "LVG -> Net-(U2-LVG)",
+   "MOUT -> Net-(U1-MOUT)",
+   "PFS -> Net-(U2-PFC_STOP)",
+   "RADJ -> Net-(RUP3-Pad2)",
+   "RFMIN -> Net-(U2-RFMIN)",
+   "RSET -> Net-(U1-RSET)",
+   "SS -> Net-(U1-SS)",
+   "SS_SEC -> Net-(DSS3-A)",
+   "T2 -> Net-(DT25-K)",
+   "TL -> Net-(DTL5-K)",
+   "VAOUT -> Net-(DVAC1-A)",
+   "VAZ -> Net-(CF1-Pad1)",
+   "VBOOT -> Net-(U2-VBOOT)",
+   "VDIV -> Net-(RBOT1-Pad1)",
+   "VSNS -> Net-(DVAC1-K)",
+   "XD -> Net-(RDIS1-Pad2)",
+   "ZZ -> Net-(CZ3-Pad1)"
+  ]
+ },
+ "erc_original": {
+  "messages": 0,
+  "errors": 0,
+  "warnings": 0,
+  "report": "erc_original.rpt"
+ },
+ "erc_new": {
+  "messages": 0,
+  "errors": 0,
+  "warnings": 0,
+  "report": "erc_integrated.rpt"
+ },
+ "original_files": {
+  "checked": 122,
+  "changed": [],
+  "missing": [],
+  "new_files_outside_folder": []
+ }
+}
