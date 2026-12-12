@@ -1,0 +1,53 @@
+* S3a characterisation: Schottky forward I-V (27 C)
+Isrc 0 A1 0
+B2 0 A2 I=I(Vm)
+Vm A1 A1x 0
+D1 A1x 0 RB238NS100
+D2 A2 0 MBR20100CT
+.lib C:/Users/pc/AppData/Local/LTspice/lib/cmp/standard.dio
+.dc Isrc 0 30 0.01
+.meas DC v1_0 FIND V(A1) AT=0.05
+.meas DC v1_1 FIND V(A1) AT=0.1
+.meas DC v1_2 FIND V(A1) AT=0.2
+.meas DC v1_3 FIND V(A1) AT=0.5
+.meas DC v1_4 FIND V(A1) AT=1
+.meas DC v1_5 FIND V(A1) AT=2
+.meas DC v1_6 FIND V(A1) AT=3
+.meas DC v1_7 FIND V(A1) AT=4
+.meas DC v1_8 FIND V(A1) AT=5
+.meas DC v1_9 FIND V(A1) AT=6
+.meas DC v1_10 FIND V(A1) AT=8
+.meas DC v1_11 FIND V(A1) AT=10
+.meas DC v1_12 FIND V(A1) AT=12
+.meas DC v1_13 FIND V(A1) AT=14
+.meas DC v1_14 FIND V(A1) AT=16
+.meas DC v1_15 FIND V(A1) AT=18
+.meas DC v1_16 FIND V(A1) AT=20
+.meas DC v1_17 FIND V(A1) AT=22
+.meas DC v1_18 FIND V(A1) AT=24
+.meas DC v1_19 FIND V(A1) AT=26
+.meas DC v1_20 FIND V(A1) AT=28
+.meas DC v1_21 FIND V(A1) AT=30
+.meas DC v2_0 FIND V(A2) AT=0.05
+.meas DC v2_1 FIND V(A2) AT=0.1
+.meas DC v2_2 FIND V(A2) AT=0.2
+.meas DC v2_3 FIND V(A2) AT=0.5
+.meas DC v2_4 FIND V(A2) AT=1
+.meas DC v2_5 FIND V(A2) AT=2
+.meas DC v2_6 FIND V(A2) AT=3
+.meas DC v2_7 FIND V(A2) AT=4
+.meas DC v2_8 FIND V(A2) AT=5
+.meas DC v2_9 FIND V(A2) AT=6
+.meas DC v2_10 FIND V(A2) AT=8
+.meas DC v2_11 FIND V(A2) AT=10
+.meas DC v2_12 FIND V(A2) AT=12
+.meas DC v2_13 FIND V(A2) AT=14
+.meas DC v2_14 FIND V(A2) AT=16
+.meas DC v2_15 FIND V(A2) AT=18
+.meas DC v2_16 FIND V(A2) AT=20
+.meas DC v2_17 FIND V(A2) AT=22
+.meas DC v2_18 FIND V(A2) AT=24
+.meas DC v2_19 FIND V(A2) AT=26
+.meas DC v2_20 FIND V(A2) AT=28
+.meas DC v2_21 FIND V(A2) AT=30
+.end

@@ -1,0 +1,20 @@
+* C7c: PC817B small-signal I_C/I_F, collector at 2.0 V
+If 0 LED DC {Iled} AC 1
+X1 LED 0 C 0 PC817 Igain=1.5m
+Vc CC 0 2.0
+Vm CC C 0
+.lib C:/Users/pc/AppData/Local/LTspice/lib/sub/PC817.sub
+.param Iled=1m
+.step param Iled list 0.5m 1m 2m
+.ac dec 50 10 1Meg
+.meas AC g_100 FIND mag(I(Vm)) AT 100
+.meas AC g_1000 FIND mag(I(Vm)) AT 1000
+.meas AC g_3000 FIND mag(I(Vm)) AT 3000
+.meas AC g_10000 FIND mag(I(Vm)) AT 10000
+.meas AC g_30000 FIND mag(I(Vm)) AT 30000
+.meas AC g_100000 FIND mag(I(Vm)) AT 100000
+.meas AC p_1000 FIND ph(I(Vm)) AT 1000
+.meas AC p_3000 FIND ph(I(Vm)) AT 3000
+.meas AC p_10000 FIND ph(I(Vm)) AT 10000
+.meas AC p_30000 FIND ph(I(Vm)) AT 30000
+.end

@@ -1,0 +1,29 @@
+* L6599A macro unit bench U3: LINE threshold and 13 uA current hysteresis
+XU1 CSS DELAY CF RFMIN STBY ISEN LINE DIS PFS 0 LVG VCC OUT HVG VBOOT L6599A CFV=470p TD=300n
+VVCC VCC 0 15
+VOUT OUT 0 0
+CBOOT VBOOT OUT 100n
+CLG LVG 0 1n
+CHG HVG OUT 1n
+RFMIN RFMIN 0 12k
+RPFS VCC PFS 10k
+CDEL DELAY 0 1u
+RDEL DELAY 0 100k
+RCSS CSS 0 1G
+RSTB STBY RFMIN 1
+VLS LS 0 PWL(0 0 30m 3 60m 0)
+RLS LS LINE 100k
+CLINE LINE 0 1n
+VISEN ISEN 0 0
+VDIS DIS 0 0
+.include ../../Models/L6599A_macro.sub
+.save V(LVG) V(HVG) V(OUT) V(VBOOT) V(DELAY) V(CSS) V(PFS) V(LINE) V(STBY) V(ISEN) V(VCC) V(xu1:fsw) V(xu1:uv) V(xu1:lok) V(xu1:bur) V(xu1:oc1) V(xu1:lat) V(xu1:dfx) V(xu1:dst) V(xu1:run) I(VVCC)
+.options plotwinsize=0 solver=alt
+.meas TRAN t_on WHEN V(xu1:lok)=0.5 RISE=1
+.meas TRAN t_off WHEN V(xu1:lok)=0.5 FALL=1
+.meas TRAN vsrc_on PARAM 3*t_on/30m
+.meas TRAN vsrc_off PARAM 3*(60m-t_off)/30m
+.meas TRAN lvg_run MAX V(LVG) FROM {t_on+0.5m} TO {t_off-0.5m}
+.meas TRAN lvg_pre MAX V(LVG) FROM 0 TO {t_on-0.5m}
+.tran 0 60m 0 200n
+.end

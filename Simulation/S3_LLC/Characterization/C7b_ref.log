@@ -1,0 +1,28 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\Characterization\C7b_ref.net
+Start Time: Thu Dec  3 17:34:49 2026
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+Total elapsed time: 0.068 seconds.
+Total iterations: 2561
+
+Files loaded:
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\Characterization\C7b_ref.net
+C:\Users\pc\AppData\Local\LTspice\lib\sub\LT1431.sub
+
+vk_0: V(K)=1.26184082031 at 2e-05
+vk_1: V(K)=1.44378888607 at 5e-05
+vk_2: V(K)=1.62895059586 at 0.0001
+vk_3: V(K)=1.86600530148 at 0.0002
+vk_4: V(K)=2.49625182152 at 0.0005
+vk_5: V(K)=2.500010252 at 0.001
+vk_6: V(K)=2.50009250641 at 0.002
+vk_7: V(K)=2.50020694733 at 0.005

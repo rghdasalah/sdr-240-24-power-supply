@@ -1,0 +1,35 @@
+* L6599A macro unit bench U2: ISEN 0.85 V -> DELAY charge, forced fmax, stop, restart
+XU1 CSS DELAY CF RFMIN STBY ISEN LINE DIS PFS 0 LVG VCC OUT HVG VBOOT L6599A CFV=470p TD=300n
+VVCC VCC 0 15
+VOUT OUT 0 0
+CBOOT VBOOT OUT 100n
+CLG LVG 0 1n
+CHG HVG OUT 1n
+RFMIN RFMIN 0 12k
+RPFS VCC PFS 10k
+CDEL DELAY 0 1u
+RDEL DELAY 0 100k
+RSS CSS RFMIN 3k
+CSS CSS 0 1u
+RSTB STBY RFMIN 1
+VLINE LINE 0 2.5
+VISEN ISEN 0 PWL(0 0 0.2m 0 0.201m 0.85)
+VDIS DIS 0 0
+.include ../../Models/L6599A_macro.sub
+.save V(LVG) V(HVG) V(OUT) V(VBOOT) V(DELAY) V(CSS) V(PFS) V(LINE) V(STBY) V(ISEN) V(VCC) V(xu1:fsw) V(xu1:uv) V(xu1:lok) V(xu1:bur) V(xu1:oc1) V(xu1:lat) V(xu1:dfx) V(xu1:dst) V(xu1:run) I(VVCC)
+.options plotwinsize=0 solver=alt
+.meas TRAN v1 FIND V(DELAY) AT 1.2m
+.meas TRAN v2 FIND V(DELAY) AT 2.2m
+.meas TRAN ich PARAM 1u*(v2-v1)/1m+(v1+v2)/2/100k
+.meas TRAN t205 WHEN V(DELAY)=2.05 RISE=1
+.meas TRAN t35 WHEN V(DELAY)=3.5 RISE=1
+.meas TRAN t033 WHEN V(DELAY)=0.33 FALL=1
+.meas TRAN tpfs WHEN V(PFS)=7.5 FALL=1
+.meas TRAN tpfsr WHEN V(PFS)=7.5 RISE=1
+.meas TRAN lvg_off MAX V(LVG) FROM {t35+1m} TO {t033-1m}
+.meas TRAN lvg_on MAX V(LVG) FROM {t033+1m} TO {t033+3m}
+.meas TRAN fsw_pre AVG V(xu1:fsw) FROM 0.1m TO 0.2m
+.meas TRAN fsw_oc AVG V(xu1:fsw) FROM 5m TO 6m
+.meas TRAN dmax MAX V(DELAY) FROM 0 TO 0.6
+.tran 0 0.6 0 200n
+.end

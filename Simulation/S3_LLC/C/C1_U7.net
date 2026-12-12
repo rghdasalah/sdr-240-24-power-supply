@@ -1,0 +1,26 @@
+* L6599A macro unit bench U7: soft-start network RSS/CSS
+XU1 CSS DELAY CF RFMIN STBY ISEN LINE DIS PFS 0 LVG VCC OUT HVG VBOOT L6599A CFV=470p TD=300n
+VVCC VCC 0 PWL(0 0 1u 0 2u 15)
+VOUT OUT 0 0
+CBOOT VBOOT OUT 100n
+CLG LVG 0 1n
+CHG HVG OUT 1n
+RFMIN RFMIN 0 12k
+RPFS VCC PFS 10k
+CDEL DELAY 0 1u
+RDEL DELAY 0 100k
+RSS CSS RFMIN 3k
+CSS CSS 0 1u
+RSTB STBY RFMIN 1
+VLINE LINE 0 2.5
+VISEN ISEN 0 0
+VDIS DIS 0 0
+.include ../../Models/L6599A_macro.sub
+.save V(LVG) V(HVG) V(OUT) V(VBOOT) V(DELAY) V(CSS) V(PFS) V(LINE) V(STBY) V(ISEN) V(VCC) V(xu1:fsw) V(xu1:uv) V(xu1:lok) V(xu1:bur) V(xu1:oc1) V(xu1:lat) V(xu1:dfx) V(xu1:dst) V(xu1:run) I(VVCC)
+.options plotwinsize=0 solver=alt
+.meas TRAN f0 FIND V(xu1:fsw) AT 3u
+.meas TRAN f3 FIND V(xu1:fsw) AT 3.002m
+.meas TRAN fend AVG V(xu1:fsw) FROM 25m TO 30m
+.meas TRAN vcss0 FIND V(CSS) AT 1u
+.tran 0 30m 0 100n
+.end

@@ -1,0 +1,77 @@
+* S3a characterisation: Q_oss / E_oss of candidate devices (1 mA charge)
+M0 D0 0 0 SPA11N60C3
+I0 0 D0 0.001
+M1 D1 0 0 R6020PNJ
+I1 0 D1 0.001
+M2 D2 0 0 IPB65R420CFD
+I2 0 D2 0.001
+Dd0 0 K0 RB238NS100
+Id0 0 K0 0.001
+Dd1 0 K1 MBR20100CT
+Id1 0 K1 0.001
+.lib C:/Users/pc/AppData/Local/LTspice/lib/cmp/standard.dio
+.lib C:/Users/pc/AppData/Local/LTspice/lib/cmp/standard.mos
+.meas TRAN t_m0_1 WHEN V(D0)=1
+.meas TRAN t_m0_2 WHEN V(D0)=2
+.meas TRAN t_m0_5 WHEN V(D0)=5
+.meas TRAN t_m0_10 WHEN V(D0)=10
+.meas TRAN t_m0_20 WHEN V(D0)=20
+.meas TRAN t_m0_30 WHEN V(D0)=30
+.meas TRAN t_m0_50 WHEN V(D0)=50
+.meas TRAN t_m0_75 WHEN V(D0)=75
+.meas TRAN t_m0_100 WHEN V(D0)=100
+.meas TRAN t_m0_150 WHEN V(D0)=150
+.meas TRAN t_m0_200 WHEN V(D0)=200
+.meas TRAN t_m0_250 WHEN V(D0)=250
+.meas TRAN t_m0_300 WHEN V(D0)=300
+.meas TRAN t_m0_350 WHEN V(D0)=350
+.meas TRAN t_m0_400 WHEN V(D0)=400
+.meas TRAN t_m1_1 WHEN V(D1)=1
+.meas TRAN t_m1_2 WHEN V(D1)=2
+.meas TRAN t_m1_5 WHEN V(D1)=5
+.meas TRAN t_m1_10 WHEN V(D1)=10
+.meas TRAN t_m1_20 WHEN V(D1)=20
+.meas TRAN t_m1_30 WHEN V(D1)=30
+.meas TRAN t_m1_50 WHEN V(D1)=50
+.meas TRAN t_m1_75 WHEN V(D1)=75
+.meas TRAN t_m1_100 WHEN V(D1)=100
+.meas TRAN t_m1_150 WHEN V(D1)=150
+.meas TRAN t_m1_200 WHEN V(D1)=200
+.meas TRAN t_m1_250 WHEN V(D1)=250
+.meas TRAN t_m1_300 WHEN V(D1)=300
+.meas TRAN t_m1_350 WHEN V(D1)=350
+.meas TRAN t_m1_400 WHEN V(D1)=400
+.meas TRAN t_m2_1 WHEN V(D2)=1
+.meas TRAN t_m2_2 WHEN V(D2)=2
+.meas TRAN t_m2_5 WHEN V(D2)=5
+.meas TRAN t_m2_10 WHEN V(D2)=10
+.meas TRAN t_m2_20 WHEN V(D2)=20
+.meas TRAN t_m2_30 WHEN V(D2)=30
+.meas TRAN t_m2_50 WHEN V(D2)=50
+.meas TRAN t_m2_75 WHEN V(D2)=75
+.meas TRAN t_m2_100 WHEN V(D2)=100
+.meas TRAN t_m2_150 WHEN V(D2)=150
+.meas TRAN t_m2_200 WHEN V(D2)=200
+.meas TRAN t_m2_250 WHEN V(D2)=250
+.meas TRAN t_m2_300 WHEN V(D2)=300
+.meas TRAN t_m2_350 WHEN V(D2)=350
+.meas TRAN t_m2_400 WHEN V(D2)=400
+.meas TRAN t_d0_1 WHEN V(K0)=1
+.meas TRAN t_d0_2 WHEN V(K0)=2
+.meas TRAN t_d0_5 WHEN V(K0)=5
+.meas TRAN t_d0_10 WHEN V(K0)=10
+.meas TRAN t_d0_20 WHEN V(K0)=20
+.meas TRAN t_d0_30 WHEN V(K0)=30
+.meas TRAN t_d0_45 WHEN V(K0)=45
+.meas TRAN t_d0_60 WHEN V(K0)=60
+.meas TRAN t_d1_1 WHEN V(K1)=1
+.meas TRAN t_d1_2 WHEN V(K1)=2
+.meas TRAN t_d1_5 WHEN V(K1)=5
+.meas TRAN t_d1_10 WHEN V(K1)=10
+.meas TRAN t_d1_20 WHEN V(K1)=20
+.meas TRAN t_d1_30 WHEN V(K1)=30
+.meas TRAN t_d1_45 WHEN V(K1)=45
+.meas TRAN t_d1_60 WHEN V(K1)=60
+.options plotwinsize=0
+.tran 0 300u 0 5n uic
+.end

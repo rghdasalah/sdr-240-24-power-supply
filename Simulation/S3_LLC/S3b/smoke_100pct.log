@@ -1,0 +1,40 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\S3b\smoke_100pct.net
+Start Time: Thu Dec  3 18:34:40 2026
+Options:solver=alt plotwinsize=0
+solver = Alternate
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 55.655 seconds.
+Total iterations: 3616674
+
+Files loaded:
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\S3b\smoke_100pct.net
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\Users\pc\AppData\Local\LTspice\lib\sub\LT1431.sub
+C:\Users\pc\AppData\Local\LTspice\lib\sub\PC817.sub
+
+vo: AVG(V(OUT)-V(SGND))=23.9917128675 FROM 0.015 TO 0.02
+vo_prev: AVG(V(OUT)-V(SGND))=24.0040968481 FROM 0.01 TO 0.015
+vo1: AVG(V(OUT1)-V(SGND))=24.0117021128 FROM 0.015 TO 0.02
+vo_pp: PP(V(OUT)-V(SGND))=0.0497760847223 FROM 0.015 TO 0.02
+vo_max: MAX(V(OUT)-V(SGND))=24.0210609562 FROM 0.015 TO 0.02
+vo_min: MIN(V(OUT)-V(SGND))=23.9712848715 FROM 0.015 TO 0.02
+io: AVG((V(OUT)-V(RTNS))/RL)=9.98406694445 FROM 0.015 TO 0.02
+fsw: AVG(V(FSW))=97.8462134698 FROM 0.015 TO 0.02
+fsw_min: MIN(V(FSW))=89.5806274414 FROM 0.015 TO 0.02
+fsw_max: MAX(V(FSW))=107.573158264 FROM 0.015 TO 0.02
+bst_max: MAX(V(BST))=0 FROM 0.015 TO 0.02
+bst_avg: AVG(V(BST))=0 FROM 0.015 TO 0.02
+ik: AVG(I(Rled))=0.00136878202819 FROM 0.015 TO 0.02
+vk: AVG(V(K)-V(SGND))=7.31621553271 FROM 0.015 TO 0.02
+vk_min: MIN(V(K)-V(SGND))=7.08668041221 FROM 0.015 TO 0.02
+vk_max: MAX(V(K)-V(SGND))=7.54423142894 FROM 0.015 TO 0.02
+ibus: AVG(I(VBUS))=-0.634003845071 FROM 0.015 TO 0.02
+pbus: AVG(-V(BUS)*I(VBUS))=249.716878187 FROM 0.015 TO 0.02
+ilr_pk: MAX(abs(I(Lr)))=3.65696382523 FROM 0 TO 0.02
+idss_max: MAX(I(Dss))=3.34067158292e-06 FROM 0.015 TO 0.02

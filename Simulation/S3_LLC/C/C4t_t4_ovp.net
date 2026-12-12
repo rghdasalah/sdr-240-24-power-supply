@@ -1,0 +1,57 @@
+* C4t timing bench t4_ovp: OVP 31 V trip, release, 1 s off, re-trip (R21)
+XU1 CSS DELAY CF RFMIN STBY 0 LINE 0 PFS 0 LVG VCC OUT HVG VBOOT L6599A CFV=1 TD=300n
+VVCC VCC 0 15
+RPFS VCC PFS 10k
+RFMN RFMIN 0 6.04k
+RSTB STBY RFMIN 1
+RSSX RFMIN CSS 2.32k
+CSSX CSS 0 2.2u
+CDLY DELAY 0 2.2u
+RDLY DELAY 0 191k
+VLIN LINE 0 2.5
+CBOOT VBOOT OUT 220n
+ROUT OUT 0 1k
+* fault opto (primary side): collector node clamped at 4.7 V (DELAY abs. max 5 V [A])
+X3 FLA SGND FC DELAY PC817 Igain=1.5m
+RFC VCC FC 3.3k
+DZFC 0 FC 1N750
+* secondary
+VSG SGND 0 0
+VB VB SGND 12
+XS RTNS OUT1 K CCO VB SGND FLA DOK C4SEC TSC=1
+RDOK DOK SGND 100k
+VKS KS SGND 6.8
+RKS KS K 10k
+Dcc K CCO 1N4148
+* output rising 8 V/s while running (LED-open fault, no load); off: decays with tau 3.47 s (no-load bleed, doc 10 s10.5)
+VRTN RTNS SGND 0
+COU OUT1 SGND 1
+ROU OUT1 SGND 3.47
+BOU SGND OUT1 I=V(xu1:run)*(8+V(OUT1)/3.47)
+.lib C:/Users/pc/AppData/Local/LTspice/lib/cmp/standard.dio
+.lib C:/Users/pc/AppData/Local/LTspice/lib/cmp/standard.mos
+.lib C:/Users/pc/AppData/Local/LTspice/lib/sub/PC817.sub
+.lib LTC.lib
+.lib LTC3.lib
+.include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/Models/L6599A_macro.sub
+.include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/S3_LLC/C/C4_secprot.sub
+.options plotwinsize=0 solver=alt
+.save V(DELAY) V(CSS) V(xu1:run) V(xu1:dst) V(xu1:dfx) V(RTNS) V(OUT1) V(K) V(CCO) V(FLA) V(FC) V(DOK) V(xs:if) V(xs:olb) V(xs:ccd) V(xs:tmr) V(xs:to) V(xs:ovo) V(xs:ovs) V(xs:dkc) V(xs:dkd) V(xs:vr) I(RFC)
+.meas TRAN vref AVG V(xs:vr) FROM 0.01 TO 0.1
+.meas TRAN t_stop1 WHEN V(xu1:dst)=0.5 RISE=1
+.meas TRAN t_run1 WHEN V(xu1:dst)=0.5 FALL=1
+.meas TRAN t_stop2 WHEN V(xu1:dst)=0.5 RISE=2
+.meas TRAN t_run2 WHEN V(xu1:dst)=0.5 FALL=2
+.meas TRAN vdel_max MAX V(DELAY)
+.meas TRAN vfc_max MAX V(FC)
+.meas TRAN t_ovp1 WHEN V(xs:ovo)=6 RISE=1
+.meas TRAN v_trip1 FIND V(OUT1) WHEN V(xs:ovo)=6 RISE=1
+.meas TRAN t_ovr1 WHEN V(xs:ovo)=6 FALL=1
+.meas TRAN v_rel1 FIND V(OUT1) WHEN V(xs:ovo)=6 FALL=1
+.meas TRAN d_off1 PARAM t_run1-t_stop1
+.meas TRAN d_stop PARAM t_stop1-t_ovp1
+.meas TRAN v_trip2 FIND V(OUT1) WHEN V(xs:ovo)=6 RISE=2
+.meas TRAN dok_min MIN V(DOK) FROM 0.1 TO 5
+.ic V(OUT1)=24
+.tran 0 5.0 0 1m uic
+.end

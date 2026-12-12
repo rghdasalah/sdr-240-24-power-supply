@@ -1,0 +1,27 @@
+* L6599A macro unit bench U5: VCC UVLO 10.7 / 8.15 V
+XU1 CSS DELAY CF RFMIN STBY ISEN LINE DIS PFS 0 LVG VCC OUT HVG VBOOT L6599A CFV=470p TD=300n
+VVCC VCC 0 PWL(0 0 10m 15 20m 0)
+VOUT OUT 0 0
+CBOOT VBOOT OUT 100n
+CLG LVG 0 1n
+CHG HVG OUT 1n
+RFMIN RFMIN 0 12k
+RPFS VCC PFS 10k
+CDEL DELAY 0 1u
+RDEL DELAY 0 100k
+RCSS CSS 0 1G
+RSTB STBY RFMIN 1
+VLINE LINE 0 2.5
+VISEN ISEN 0 0
+VDIS DIS 0 0
+.include ../../Models/L6599A_macro.sub
+.save V(LVG) V(HVG) V(OUT) V(VBOOT) V(DELAY) V(CSS) V(PFS) V(LINE) V(STBY) V(ISEN) V(VCC) V(xu1:fsw) V(xu1:uv) V(xu1:lok) V(xu1:bur) V(xu1:oc1) V(xu1:lat) V(xu1:dfx) V(xu1:dst) V(xu1:run) I(VVCC)
+.options plotwinsize=0 solver=alt
+.meas TRAN t_on WHEN V(xu1:uv)=0.5 RISE=1
+.meas TRAN t_off WHEN V(xu1:uv)=0.5 FALL=1
+.meas TRAN v_on FIND V(VCC) AT t_on
+.meas TRAN v_off FIND V(VCC) AT t_off
+.meas TRAN icc_pre FIND I(VVCC) AT 5m
+.meas TRAN pfs_uvlo FIND V(PFS) AT 3m
+.tran 0 20m 0 200n
+.end

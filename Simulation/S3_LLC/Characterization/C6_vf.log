@@ -1,0 +1,60 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\Characterization\C6_vf.net
+Start Time: Thu Dec  3 15:32:13 2026
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+.OP point found by inspection.
+Total elapsed time: 0.299 seconds.
+Total iterations: 6024
+
+Files loaded:
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\Characterization\C6_vf.net
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.dio
+
+v1_0: V(A1)=0.383707344532 at 0.05
+v1_1: V(A1)=0.40366256237 at 0.1
+v1_2: V(A1)=0.424479722977 at 0.2
+v1_3: V(A1)=0.454941302538 at 0.5
+v1_4: V(A1)=0.482587426901 at 1
+v1_5: V(A1)=0.517509579659 at 2
+v1_6: V(A1)=0.542710006237 at 3
+v1_7: V(A1)=0.563252210617 at 4
+v1_8: V(A1)=0.580991089344 at 5
+v1_9: V(A1)=0.59685832262 at 6
+v1_10: V(A1)=0.624928593636 at 8
+v1_11: V(A1)=0.649846792221 at 10
+v1_12: V(A1)=0.672737956047 at 12
+v1_13: V(A1)=0.694218635559 at 14
+v1_14: V(A1)=0.714662134647 at 16
+v1_15: V(A1)=0.734310686588 at 18
+v1_16: V(A1)=0.753330528736 at 20
+v1_17: V(A1)=0.77184009552 at 22
+v1_18: V(A1)=0.789926886559 at 24
+v1_19: V(A1)=0.807657241821 at 26
+v1_20: V(A1)=0.825082719326 at 28
+v1_21: V(A1)=0.84224396944 at 30
+v2_0: V(A2)=0.333487898111 at 0.05
+v2_1: V(A2)=0.363941133022 at 0.1
+v2_2: V(A2)=0.397655844688 at 0.2
+v2_3: V(A2)=0.451457053423 at 0.5
+v2_4: V(A2)=0.501243770123 at 1
+v2_5: V(A2)=0.557801008224 at 2
+v2_6: V(A2)=0.593819499016 at 3
+v2_7: V(A2)=0.62099134922 at 4
+v2_8: V(A2)=0.643240988255 at 5
+v2_9: V(A2)=0.662356317043 at 6
+v2_10: V(A2)=0.694652915001 at 8
+v2_11: V(A2)=0.72195905447 at 10
+v2_12: V(A2)=0.746101915836 at 12
+v2_13: V(A2)=0.768059015274 at 14
+v2_14: V(A2)=0.788415372372 at 16
+v2_15: V(A2)=0.807549118996 at 18
+v2_16: V(A2)=0.82571876049 at 20
+v2_17: V(A2)=0.843108654022 at 22
+v2_18: V(A2)=0.85985481739 at 24
+v2_19: V(A2)=0.876060605049 at 26
+v2_20: V(A2)=0.891806185246 at 28
+v2_21: V(A2)=0.90715521574 at 30

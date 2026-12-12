@@ -1,0 +1,69 @@
+* C4_secprot.sub - Phase C4 secondary protection board, real parts (doc 15 s4). SGND reference, 12 V aux (VB).
+* Replaces the behavioural S3c_prot.sub (D1 op-amp, D3/D4 timers and holds, D6 OVP, D7 DC OK).
+* Parts: LT1004-2.5 reference, LT1638 dual op-amp (CC PI + current monitor), 3 x LTC6702 dual comparator.
+* Pins: RTNS = shunt top (3 mOhm to SGND), OUT1 = output sense, K = LT1431 cathode, CCO = CC amp output
+*       (to the existing OR diode Dcc K->CCO), FLA = fault-opto LED anode, DOK = DC OK logic output.
+* TSC scales only the overload/CC timer capacitor (development runs; final timing at TSC = 1).
+.subckt C4SEC RTNS OUT1 K CCO VB SGND FLA DOK params: TSC=1
+* --- 2.5 V reference
+RRF VB VR 22k
+XREF VR SGND LT1004-2.5
+* --- D1 CC loop, topology of S3c kept (10k / 390k + 390p, ref 46.5 mV = 15.5 A on 3 mOhm)
+RCR1 VR CR1 52.3k
+RCR1B CR1 CCR 487
+RCR2 CCR SGND 1k
+RCCIN RTNS CCN 10k
+RCCF CCO CCF1 390k
+CCCF CCF1 CCN 390p
+* anti-wind-up: output held 7.5 V above the virtual ground while CC is idle (keeps the amp linear; F1)
+DZCC CCN CCO BZX84C8V2L
+XA1 CCR CCN VB SGND CCO LT1638
+* --- current monitor 0.1 V/A (gain 33.4) and 1 ms filter (as D3)
+XA2 RTNS IMN VB SGND IMO LT1638
+RIM1 IMN SGND 1k
+RIM2 IMO IMN 32.4k
+RIF IMO IF 10k
+CIF IF SGND 100n
+* --- overload flag, inverted output OLB (high = no overload): 11 A on / ~10.5 A off (hysteresis on the ref side)
+ROR1 VR ORF 13.7k
+ROR2 ORF SGND 10k
+ROH OLB ORF 1.37Meg
+XC1 ORF IF VB SGND OLB LTC6702
+* --- CC-active detect: OR diode conducting <=> CCO < 0.955*K
+RKD1 K KD 47k
+RKD2 KD SGND 1Meg
+XC2 KD CCO VB SGND CCD LTC6702
+* --- one timer, two charge rates: overload alone ~3.1 s (from VB via R_A); overload + CC ~2.05 s (adds R_B);
+* while there is no overload, 2N7002 holds the capacitor at exactly 0 V (v2 diode reset left 0.24-0.45 V -> 2.75 s)
+RTA VB TMR 1.33Meg
+DT2 CCD T2 1N4148
+RTB T2 TMR 2.43Meg
+MRS TMR OLB SGND 2N7002
+CT TMR SGND {10u*TSC}
+RTL TMR SGND 100Meg
+* timer comparator at 2.5 V; latch diode (no load on TMR while counting) holds the trip until the overload clears,
+* then the MOSFET discharges TMR and the comparator releases (v1 resistor hysteresis loaded TMR: removed)
+XC3 TMR VR VB SGND TO LTC6702
+DTL TO TL 1N4148
+RTLT TL TMR 10k
+* --- OVP 31 V (divider of S3c D6), hysteresis ~2 V, auto-recovering
+ROV1 OUT1 OVS 112k
+ROV2 OVS SGND 10k
+ROVH OVO OVS 680k
+XC4 OVS VR VB SGND OVO LTC6702
+* --- fault OR -> fault opto LED (~4.6 mA)
+DF1 TO FL 1N4148
+DF2 OVO FL 1N4148
+RFL FL FLA 2.2k
+* --- DC OK: opens < 21.6 V, closes > 22.08 V (0.90/0.92 Vset), close delay ~10 ms, opening fast (G2)
+RDK1 OUT1 DK1 76.8k
+RDK1B DK1 DKS 1.0k
+RDK2 DKS SGND 10k
+RDKH DKC DKS 1.96Meg
+XC5 DKS VR VB SGND DKC LTC6702
+RDD DKC DKD 430k
+CDD DKD SGND 100n
+DDD DKD DKC 1N4148
+XC6 DKD VR VB SGND DOK LTC6702
+.ends C4SEC
+* the netlist must also contain: .lib LTC.lib / .lib LTC3.lib / standard.dio (1N4148, BZX84C7V5LY)

@@ -1,0 +1,27 @@
+B1a: wall 7 s, warnings: ["WARNING: Node hol is floating and connected to current source xp:BHO.  It's .op solution is defined solely by a .ic statement.", "WARNING: Node hcc is floating and connected to current source xp:BHC.  It's .op solution is defined solely by a .ic statement.", "WARNING: Node tol is floating and connected to current source xp:BTO.  It's .op solution is defined solely by a .ic statement.", "WARNING: Node tcc is floating and connected to current source xp:BTC.  It's .op solution is defined solely by a .ic statement.", "WARNING: Node trs is floating and connected to current source xp:BTR.  It's .op solution is defined solely by a .ic statement."]
+   V(SD): [(0.0551633, 'rise')]
+   V(TOL): [(0.042622, 'rise'), (0.0551637, 'fall')]
+   V(TCC): [(0.0301627, 'rise'), (0.055164, 'fall')]
+   V(OLF): [(0.0051219, 'rise'), (0.0556253, 'fall')]
+   V(CCF): [(0.0051626, 'rise'), (0.0555344, 'fall')]
+   V(HOL): [(0.0051227, 'rise'), (0.055164, 'fall')]
+   V(HCC): [(0.0051634, 'rise'), (0.055164, 'fall')]
+   V(DOK): [(0.005602, 'fall')]
+B1b: wall 6 s, warnings: ["WARNING: Node hol is floating and connected to current source xp:BHO.  It's .op solution is defined solely by a .ic statement.", "WARNING: Node hcc is floating and connected to current source xp:BHC.  It's .op solution is defined solely by a .ic statement.", "WARNING: Node tol is floating and connected to current source xp:BTO.  It's .op solution is defined solely by a .ic statement.", "WARNING: Node tcc is floating and connected to current source xp:BTC.  It's .op solution is defined solely by a .ic statement.", "WARNING: Node trs is floating and connected to current source xp:BTR.  It's .op solution is defined solely by a .ic statement."]
+   V(SD): [(0.0554474, 'rise')]
+   V(TOL): [(0.0304468, 'rise'), (0.055448, 'fall')]
+   V(OLF): [(0.0054466, 'rise'), (0.0584491, 'fall')]
+   V(CCF): [(0.0556043, 'rise'), (0.0567884, 'fall')]
+   V(HOL): [(0.0054475, 'rise'), (0.055448, 'fall')]
+   V(DOK): [(0.0560255, 'fall')]
+Traceback (most recent call last):
+  File "C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\timing_S3c.py", line 146, in <module>
+    log, wall = simulate(net, timeout=2400)
+                ~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\..\Tools\ltspice_run.py", line 27, in simulate
+    subprocess.run([LTSPICE, "-b", os.path.abspath(net)], check=True, timeout=timeout)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Python\pythoncore-3.14-64\Lib\subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['C:\\Users\\pc\\AppData\\Local\\Programs\\ADI\\LTspice\\LTspice.exe', '-b', 'C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Simulation\\S3_LLC\\S3c\\B2ovl.net']' returned non-zero exit status 1.

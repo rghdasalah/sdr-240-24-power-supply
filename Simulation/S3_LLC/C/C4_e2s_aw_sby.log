@@ -1,0 +1,30 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\C\C4_e2s_aw_sby.net
+Start Time: Tue Dec  8 20:31:02 2026
+Options:solver=alt plotwinsize=0
+solver = Alternate
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+Warning: Simulation tolerance relaxed to achieve convergence from 7.3328576737554602e-03 to 7.3328576737554706e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 7.3328576737555703e-03 to 7.3328576737555808e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 7.3328576737556935e-03 to 7.3328576737557031e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 7.3328576737558037e-03 to 7.3328576737558731e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 7.3328576737558835e-03 to 7.3328576737558930e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 7.3328576737559485e-03 to 7.3328576737559589e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 7.3328576737565184e-03 to 7.3328576737565288e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 7.3328576737569390e-03 to 7.3328576737569885e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 7.3328576737570388e-03 to 7.3328576737570492e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 7.3328576737570492e-03 to 7.3328576737570587e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 7.3328576737621892e-03 to 7.3328576737621987e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 7.3328576737621987e-03 to 7.3328576737622091e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 7.3328576737622490e-03 to 7.3328576737622586e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 7.3328576737625188e-03 to 7.3328576737625292e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 7.3328576737627590e-03 to 7.3328576737627686e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 7.3328576737628891e-03 to 7.3328576737628987e-03 seconds.
+Warning: Simulation tolerance relaxed to achieve convergence from 7.3328576737629186e-03 to 7.3328576737629290e-03 seconds.

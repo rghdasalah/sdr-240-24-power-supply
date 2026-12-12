@@ -1,0 +1,17 @@
+* C7b: LT1431 shunt mode (Coll = V+ = K, REF = K)
+Ik 0 K 0
+X2 K NCOMP K NRT 0 0 NRM K LT1431
+Rc NCOMP 0 1G
+Rt NRT 0 1G
+Rm NRM 0 1G
+.lib C:/Users/pc/AppData/Local/LTspice/lib/sub/LT1431.sub
+.dc Ik 0 5.01m 5u
+.meas DC vk_0 FIND V(K) AT 0.02m
+.meas DC vk_1 FIND V(K) AT 0.05m
+.meas DC vk_2 FIND V(K) AT 0.1m
+.meas DC vk_3 FIND V(K) AT 0.2m
+.meas DC vk_4 FIND V(K) AT 0.5m
+.meas DC vk_5 FIND V(K) AT 1m
+.meas DC vk_6 FIND V(K) AT 2m
+.meas DC vk_7 FIND V(K) AT 5m
+.end

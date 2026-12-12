@@ -1,0 +1,12 @@
+* S3c timing bench B1d: S3c_prot.sub (sha256 0f38cd9c689acd06) driven by recorded waveforms [Sim]
+XP SHV CCI OVS DCR SD OLF CCF HOL HCC TOL TCC TRS DOK 0 S3C_PROT TSCALE=0.025 TRST=50m
+.include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/S3_LLC/S3c/S3c_prot.sub
+VSHV SHV 0 PWL file=C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/S3_LLC/S3c/pwl/e4_rst_shv_0_30000.pwl
+VCCI CCI 0 PWL file=C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/S3_LLC/S3c/pwl/e4_rst_cci_0_30000.pwl
+VOVS OVS 0 PWL file=C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/S3_LLC/S3c/pwl/e4_rst_ovs_0_30000.pwl
+VDCR DCR 0 PWL file=C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/S3_LLC/S3c/pwl/e4_rst_dcr_0_30000.pwl
+.ic V(SD)=0 V(OLF)=0 V(CCF)=0 V(HOL)=0 V(HCC)=0 V(TOL)=0 V(TCC)=0 V(TRS)=0 V(DOK)=1
+.save V(SHV) V(CCI) V(OVS) V(DCR) V(SD) V(OLF) V(CCF) V(HOL) V(HCC) V(TOL) V(TCC) V(TRS) V(DOK)
+.tran 0 0.03 0 3e-06
+.options plotwinsize=0
+.end

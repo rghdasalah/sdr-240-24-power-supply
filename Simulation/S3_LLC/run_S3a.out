@@ -1,0 +1,21 @@
+running c1 (400 V, 100 % (2.4 Ohm)) ...
+  c1: 1548 s wall, warnings: none
+running c2 (400 V, 50 % (4.8 Ohm)) ...
+  c2: 1415 s wall, warnings: ['Changing Tseed to 4e-12']
+running c3 (400 V, no load (1 kOhm bleed)) ...
+  c3: 732 s wall, warnings: ['Changing Tseed to 4e-12']
+running c4 (300 V, 100 % (2.4 Ohm), hold-up end) ...
+Traceback (most recent call last):
+  File "C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\run_S3a.py", line 127, in <module>
+    report(run(tags) if "--report" not in tags else json.load(open(STATE)))
+           ~~~^^^^^^
+  File "C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\run_S3a.py", line 74, in run
+    log, wall = simulate(net, timeout=4 * 3600)
+                ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\..\Tools\ltspice_run.py", line 27, in simulate
+    subprocess.run([LTSPICE, "-b", os.path.abspath(net)], check=True, timeout=timeout)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Python\pythoncore-3.14-64\Lib\subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['C:\\Users\\pc\\AppData\\Local\\Programs\\ADI\\LTspice\\LTspice.exe', '-b', 'C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Simulation\\S3_LLC\\S3_T04_c4.net']' returned non-zero exit status 1.

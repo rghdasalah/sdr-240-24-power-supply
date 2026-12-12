@@ -1,0 +1,27 @@
+* L6599A macro unit bench U6: ISEN 1.5 V latch, reset by UVLO
+XU1 CSS DELAY CF RFMIN STBY ISEN LINE DIS PFS 0 LVG VCC OUT HVG VBOOT L6599A CFV=470p TD=300n
+VVCC VCC 0 PWL(0 15 5m 15 5.01m 5 6m 5 6.01m 15)
+VOUT OUT 0 0
+CBOOT VBOOT OUT 100n
+CLG LVG 0 1n
+CHG HVG OUT 1n
+RFMIN RFMIN 0 12k
+RPFS VCC PFS 10k
+CDEL DELAY 0 1u
+RDEL DELAY 0 100k
+RCSS CSS 0 1G
+RSTB STBY RFMIN 1
+VLINE LINE 0 2.5
+VISEN ISEN 0 PWL(0 0 1m 0 1.001m 1.6 1.5m 1.6 1.501m 0)
+VDIS DIS 0 0
+.include ../../Models/L6599A_macro.sub
+.save V(LVG) V(HVG) V(OUT) V(VBOOT) V(DELAY) V(CSS) V(PFS) V(LINE) V(STBY) V(ISEN) V(VCC) V(xu1:fsw) V(xu1:uv) V(xu1:lok) V(xu1:bur) V(xu1:oc1) V(xu1:lat) V(xu1:dfx) V(xu1:dst) V(xu1:run) I(VVCC)
+.options plotwinsize=0 solver=alt
+.meas TRAN t_lat WHEN V(xu1:lat)=0.5 RISE=1
+.meas TRAN lat_hold FIND V(xu1:lat) AT 4m
+.meas TRAN t_clr WHEN V(xu1:lat)=0.5 FALL=1
+.meas TRAN lvg_lat MAX V(LVG) FROM 1.6m TO 4.9m
+.meas TRAN pfs_lat MAX V(PFS) FROM 1.6m TO 4.9m
+.meas TRAN lvg_after MAX V(LVG) FROM 7m TO 10m
+.tran 0 10m 0 100n
+.end

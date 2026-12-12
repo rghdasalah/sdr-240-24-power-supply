@@ -1,0 +1,53 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\S3_T04_c3_noload_long.net
+Start Time: Thu Dec  3 17:08:07 2026
+Options:plotwinsize=0 solver=alt
+
+.step fsw=120000
+solver = Alternate
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step fsw=200000
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 104.530 seconds.
+Total iterations: 12388300
+
+Files loaded:
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\S3_T04_c3_noload_long.net
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.mos
+
+
+Measurement: vo_3
+  step	AVG(V(OUT)-V(SGND))	FROM	TO
+     1	23.342853384	0.0026	0.003
+     2	21.5948378249	0.0026	0.003
+
+Measurement: vo_6
+  step	AVG(V(OUT)-V(SGND))	FROM	TO
+     1	23.451972655	0.0056	0.006
+     2	21.7455514038	0.0056	0.006
+
+Measurement: vo_9
+  step	AVG(V(OUT)-V(SGND))	FROM	TO
+     1	23.5211141232	0.0086	0.009
+     2	21.8517649522	0.0086	0.009
+
+Measurement: vo_12
+  step	AVG(V(OUT)-V(SGND))	FROM	TO
+     1	23.5684767468	0.0116	0.012
+     2	21.9433052789	0.0116	0.012
+
+Measurement: vo_15
+  step	AVG(V(OUT)-V(SGND))	FROM	TO
+     1	23.6044161359	0.0146	0.015
+     2	22.0178225012	0.0146	0.015
+
+Measurement: pin_end
+  step	AVG(-I(VBUS)*400)	FROM	TO
+     1	1.80365943746	0.0146	0.015
+     2	2.43330108927	0.0146	0.015

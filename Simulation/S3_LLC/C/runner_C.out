@@ -1,0 +1,57 @@
+﻿===== launch 2026-12-08T16:43:23 : build_C4 e1b_ovl
+another runner (PID 6572) holds C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\C\run_C.lock; not starting
+===== launch 2026-12-08T16:43:58 : build_C4 e1b_ovl e3a_ovp0 e4_rst t08_start t10_step t09_28v p7_otp p8_line p0_full --wait
+===== launch 2026-12-08T16:44:48 : build_C4 e1_ramp e2_cc12 e2s_short e3b_ovp10 e1b_ovl e3a_ovp0 e4_rst t08_start t10_step t09_28v p7_otp p8_line p0_full --wait
+e1_ramp: SKIP (done 2026-12-08T17:24:36, netlist unchanged)
+e2_cc12: SKIP (done 2026-12-08T18:01:30, netlist unchanged)
+e2s_short: SKIP (done 2026-12-08T18:12:52, netlist unchanged)
+e3b_ovp10: SKIP (done 2026-12-08T18:28:07, netlist unchanged)
+e1b_ovl: START 2026-12-08T18:28:11
+===== queue stopped by user decision 2026-12-08T18:39:40 (STBY fix test first)
+===== launch 2026-12-08T18:40:58 : build_C4 e2s_sby
+e2s_sby: START 2026-12-08T18:40:59
+e2s_sby: wall 733 s, relaxed 4, warnings 9
+   vo = 2.26265578749e-07
+   vo_prev = 2.33220257521e-07
+   vo1 = 2.61098990459e-07
+   vo_pp = 6.84983454268e-09
+   vo_max = 2.29707796849e-07
+   vo_min = 2.22857962306e-07
+   io = 7.23796242674e-08
+   fsw = 189.700866702
+   fsw_min = 189.700866699
+   fsw_max = 189.700866699
+   bur_max = 0.0
+   bur_avg = 0.0
+   ik = 0.000389171269483
+   vk = 9.59492301692
+   vk_min = 9.59492300554
+   vk_max = 9.59492303001
+   ibus = -6.47732772805e-05
+   pbus = 0.0259166941316
+   ilr_pk = 30.0960578918
+   idss_max = -2.47119102958e-09
+   iopto = -1.25927400211e-05
+   vopc_min = 2.02128171921
+   visen_max = 5.42208722365e-10
+   visen_avg = -7.02365775959e-11
+   ivcc = -0.00814731791586
+   vboot_min = 15.4200439453
+   vline = 1.65164613474
+   vdelay_max = 0.0255050826818
+   lat_max = 1.0
+   visen_pk = 1.94291651249
+   fsw_start = 292.217163086
+   pout = 1.25741061655e-14
+   eta = 4.85174000268e-13
+   t_ol1 = 0.0200242762269
+   t_ccd1 = 0.0200226575406
+   t_oc1 = 0.0203253284132
+   t_dokoff1 = 0.000926679193736
+   t_dokon1 = 0.0129386287493
+   vo1_max = 24.1745052284
+   io_max = 1458.90722656
+   tmr_max = 2.70935797691
+   oc1_frac = 0.00170143629393
+   vfc_max = 4.59124517441
+RUNNER DONE

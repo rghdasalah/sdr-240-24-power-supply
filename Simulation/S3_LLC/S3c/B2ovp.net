@@ -1,0 +1,20 @@
+* S3c timing bench B2ovp: S3c_prot.sub (sha256 0f38cd9c689acd06) driven by recorded waveforms [Sim]
+XP SHV CCI OVS DCR SD OLF CCF HOL HCC TOL TCC TRS DOK 0 S3C_PROT TSCALE=1 TRST=50m
+.include C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/S3_LLC/S3c/S3c_prot.sub
+BARM ARM 0 V=time>0.5
+VRISE RISE 0 PWL file=C:/Users/pc/Desktop/SDR-240-24-Project/Simulation/S3_LLC/S3c/pwl/b2_ovs_rise.pwl Trigger=(V(ARM)>0.5)&(V(SD)<0.5)
+BOVS OVS 0 V=if(time<0.5, 24/12.4, if(V(SD)>0.5, V(HOLDV)*exp(-(time-V(TSD))/3.47), V(RISE)))
+BTSD 0 TSD I=if(V(SD)>0.5, 0, 1e3*(time-V(TSD)))
+CTSD TSD 0 1m
+BHLD 0 HOLDV I=if(V(SD)>0.5, 0, 1e3*(V(OVS)-V(HOLDV)))
+CHLD HOLDV 0 1m
+RTSD TSD 0 1T
+RHLD HOLDV 0 1T
+VSHV SHV 0 0
+VCCI CCI 0 0
+BDCR DCR 0 V=V(OVS)*12.4/24
+.ic V(SD)=0 V(OLF)=0 V(CCF)=0 V(HOL)=0 V(HCC)=0 V(TOL)=0 V(TCC)=0 V(TRS)=0 V(DOK)=1
+.save V(SHV) V(CCI) V(OVS) V(DCR) V(SD) V(OLF) V(CCF) V(HOL) V(HCC) V(TOL) V(TCC) V(TRS) V(DOK)
+.tran 0 4 0 1e-05
+.options plotwinsize=0
+.end

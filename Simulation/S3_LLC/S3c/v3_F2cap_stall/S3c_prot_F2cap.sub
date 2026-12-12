@@ -1,0 +1,60 @@
+* S3c_prot.sub - S3c protection logic (behavioural [C], doc 10 s9.3 D3-D7, D3a, D5, approved 2026-12-03).
+* Shared, unchanged, by the switching bench (build_S3c.py) and the timing bench (timing_S3c.py).
+* All signals are referred to G (= SGND, the secondary ground). Logic levels 0 / 1 V.
+* Pins:
+*  SHV  shunt voltage (RTNS, 3 mOhm shunt -> I_out = V(SHV,G)/3m)        input
+*  CCI  CC OR-diode current as a voltage (1 V = 1 A)                      input
+*  OVS  OVP divider tap (2.5 V at V_OUT1 = 31.0 V)                         input
+*  DCR  V_OUT1 / V_set                                                      input
+*  SD   shutdown latch (1 = switching off)                                  output
+*  OLF  overload flag (I_out > 11 A on, < 10.5 A off, 1 ms filtered)        output
+*  CCF  CC flag (CC diode current > 20 uA for 100 us on, < 10 uA off; F2)   output
+*  HOL  overload hold (flag stretched by TRST, D3a)                         output
+*  HCC  CC hold (flag stretched by TRST, D3a)                               output
+*  TOL  overload timer (1 = 3 s x TSCALE reached)                           output
+*  TCC  CC timer (1 = 2 s x TSCALE reached)                                 output
+*  TRS  restart timer (1 = 1 s x TSCALE off-time reached)                   output
+*  DOK  DC OK (1 = contact closed): open < 0.90 V_set, close > 0.92 V_set   output
+*  G    reference
+* Parameters: TSCALE (timer scale, doc 06 s1a), TRST (flag-absence time before a timer resets, D3a)
+.subckt S3C_PROT SHV CCI OVS DCR SD OLF CCF HOL HCC TOL TCC TRS DOK G params: TSCALE=1 TRST=50m
+* --- overload sense: I_out in A as a voltage, 1 ms RC filter
+BIA IA G V=V(SHV,G)/3m
+RIF IA IF 1k
+CIF IF G 1u
+BOL OLN G V=if(V(IF,G)>11, 1, if(V(IF,G)<10.5, 0, V(OLF,G)>0.5))
+ROL OLN OLF 1k
+COL OLF G 1n
+* --- CC flag from the CC OR-diode current
+*     F2 (2026-12-04, approved): set only after the diode current has stayed > 20 uA for 100 us (10 switching
+*     cycles; qualifier ramp CQ 0 -> 1 V, reset within ~1 us when the current falls to 20 uA or below);
+*     release unchanged (< 10 uA). Rejects the 4-10 us OR-diode pulses at fast LT1431 cathode transients.
+CQ CQ G 1u
+BQ G CQ I=if(V(CCI,G)>20u, if(V(CQ,G)<1.2, 1u/100u, 0), -1*V(CQ,G))
+RQL CQ G 1G
+BCC CCN G V=if(V(CQ,G)>1, 1, if(V(CCI,G)<10u, 0, V(CCF,G)>0.5))
+RCC CCN CCF 1k
+CCC CCF G 1n
+* --- holds (D3a): charge to 1 V in ~1 us while the flag is set; ramp down linearly over TRST when it is not;
+*     cleared during shutdown
+CHO HOL G 1u
+BHO G HOL I=if(V(SD,G)>0.5, -1*V(HOL,G), if(V(OLF,G)>0.5, 1*(1-V(HOL,G)), if(V(HOL,G)>1m, -1u/TRST, -1*V(HOL,G))))
+CHC HCC G 1u
+BHC G HCC I=if(V(SD,G)>0.5, -1*V(HCC,G), if(V(CCF,G)>0.5, 1*(1-V(HCC,G)), if(V(HCC,G)>1m, -1u/TRST, -1*V(HCC,G))))
+* --- timers: linear ramps 0 -> 1 V over their time while the hold is active; reset fast otherwise and in shutdown
+CTO TOL G 1u
+BTO G TOL I=if(V(SD,G)<0.5 & V(HOL,G)>1m, 1u/(3*TSCALE), -1*V(TOL,G))
+CTC TCC G 1u
+BTC G TCC I=if(V(SD,G)<0.5 & V(HCC,G)>1m, 1u/(2*TSCALE), -1*V(TCC,G))
+* --- shutdown latch: set by either timer or by OVP (V(OVS) > 2.5 V); cleared when the restart timer completes
+BSD SDN G V=if(V(TOL,G)>1 | V(TCC,G)>1 | V(OVS,G)>2.5, 1, if(V(TRS,G)>1, 0, V(SD,G)>0.5))
+RSD SDN SD 1k
+CSD SD G 1n
+* --- restart timer (D5): counts the off-time 1 s x TSCALE while SD = 1
+CTR TRS G 1u
+BTR G TRS I=if(V(SD,G)>0.5, 1u/(1*TSCALE), -1*V(TRS,G))
+* --- DC OK (D7)
+BDK DKN G V=if(V(DCR,G)>0.92, 1, if(V(DCR,G)<0.90, 0, V(DOK,G)>0.5))
+RDK DKN DOK 1k
+CDK DOK G 1n
+.ends S3C_PROT

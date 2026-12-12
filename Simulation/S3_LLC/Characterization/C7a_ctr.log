@@ -1,0 +1,23 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\Characterization\C7a_ctr.net
+Start Time: Thu Dec  3 17:34:49 2026
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Total elapsed time: 0.036 seconds.
+Total iterations: 1070
+
+Files loaded:
+C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\Characterization\C7a_ctr.net
+C:\Users\pc\AppData\Local\LTspice\lib\sub\PC817.sub
+
+ic_0: I(Vm)=7.25860809325e-05 at 0.0001
+ic_1: I(Vm)=0.000184378674021 at 0.0002
+ic_2: I(Vm)=0.000608078145888 at 0.0005
+ic_3: I(Vm)=0.00144958321471 at 0.001
+ic_4: I(Vm)=0.00237208255567 at 0.0015
+ic_5: I(Vm)=0.00333748036064 at 0.002
+ic_6: I(Vm)=0.00533206900582 at 0.003
+ic_7: I(Vm)=0.0093885101378 at 0.005

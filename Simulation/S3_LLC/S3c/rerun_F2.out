@@ -1,0 +1,19 @@
+FAILED, archived: C:\Users\pc\Desktop\SDR-240-24-Project\Results\Logs\S3c_e2_ref_FAILED_20261204-0320.log
+Traceback (most recent call last):
+  File "C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\run_S3c.py", line 55, in <module>
+    log, wall = simulate(net, timeout=7200)
+                ~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\Desktop\SDR-240-24-Project\Simulation\S3_LLC\..\Tools\ltspice_run.py", line 27, in simulate
+    subprocess.run([LTSPICE, "-b", os.path.abspath(net)], check=True, timeout=timeout)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Python\pythoncore-3.14-64\Lib\subprocess.py", line 557, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Python\pythoncore-3.14-64\Lib\subprocess.py", line 1240, in communicate
+    sts = self.wait(timeout=self._remaining_time(endtime))
+  File "C:\Users\pc\AppData\Local\Python\pythoncore-3.14-64\Lib\subprocess.py", line 1279, in wait
+    return self._wait(timeout=timeout)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\pc\AppData\Local\Python\pythoncore-3.14-64\Lib\subprocess.py", line 1608, in _wait
+    raise TimeoutExpired(self.args, timeout)
+subprocess.TimeoutExpired: Command '['C:\\Users\\pc\\AppData\\Local\\Programs\\ADI\\LTspice\\LTspice.exe', '-b', 'C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Simulation\\S3_LLC\\S3c\\e2_ref.net']' timed out after 7200 seconds

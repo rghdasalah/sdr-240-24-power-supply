@@ -1,0 +1,27 @@
+* L6599A macro unit bench U1b: oscillator RFmin=2.7k CF=470p
+XU1 CSS DELAY CF RFMIN STBY ISEN LINE DIS PFS 0 LVG VCC OUT HVG VBOOT L6599A CFV=470p TD=300n
+VVCC VCC 0 15
+VOUT OUT 0 0
+CBOOT VBOOT OUT 100n
+CLG LVG 0 1n
+CHG HVG OUT 1n
+RFMIN RFMIN 0 2.7k
+RPFS VCC PFS 10k
+CDEL DELAY 0 1u
+RDEL DELAY 0 100k
+RCSS CSS 0 1G
+RSTB STBY RFMIN 1
+VLINE LINE 0 2.5
+VISEN ISEN 0 0
+VDIS DIS 0 0
+.include ../../Models/L6599A_macro.sub
+.save V(LVG) V(HVG) V(OUT) V(VBOOT) V(DELAY) V(CSS) V(PFS) V(LINE) V(STBY) V(ISEN) V(VCC) V(xu1:fsw) V(xu1:uv) V(xu1:lok) V(xu1:bur) V(xu1:oc1) V(xu1:lat) V(xu1:dfx) V(xu1:dst) V(xu1:run) I(VVCC)
+.options plotwinsize=0 solver=alt
+.meas TRAN ta WHEN V(LVG)=7.5 RISE=10
+.meas TRAN tb WHEN V(LVG)=7.5 RISE=30
+.meas TRAN f_khz PARAM 20/(tb-ta)/1k
+.meas TRAN fsw_int AVG V(xu1:fsw) FROM 0.5m TO 1m
+.meas TRAN duty_l AVG V(LVG)/15 FROM ta TO tb
+.meas TRAN vboot_min MIN V(VBOOT,OUT) FROM ta TO tb
+.tran 0 1m 0 50n
+.end

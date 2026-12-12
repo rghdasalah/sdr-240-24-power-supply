@@ -1,0 +1,16 @@
+* C7a: PC817B CTR, collector at 2.0 V
+If 0 LED 0
+X1 LED 0 C 0 PC817 Igain=1.5m
+Vc CC 0 2.0
+Vm CC C 0
+.lib C:/Users/pc/AppData/Local/LTspice/lib/sub/PC817.sub
+.dc If 0 5.01m 10u
+.meas DC ic_0 FIND I(Vm) AT 0.1m
+.meas DC ic_1 FIND I(Vm) AT 0.2m
+.meas DC ic_2 FIND I(Vm) AT 0.5m
+.meas DC ic_3 FIND I(Vm) AT 1m
+.meas DC ic_4 FIND I(Vm) AT 1.5m
+.meas DC ic_5 FIND I(Vm) AT 2m
+.meas DC ic_6 FIND I(Vm) AT 3m
+.meas DC ic_7 FIND I(Vm) AT 5m
+.end

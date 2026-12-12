@@ -1,0 +1,292 @@
+{
+ "c0_reg": {
+  "kw": {
+   "rl": 2.4,
+   "k0": 7.25,
+   "s3b_meas": true,
+   "maxstep": "40n"
+  },
+  "gprof": null,
+  "maxstep": "40n",
+  "meas": {
+   "vo": 23.9979053247,
+   "vo_prev": 23.9979047913,
+   "vo1": 24.0178736526,
+   "vo_pp": 0.0393600666486,
+   "vo_max": 24.0174789433,
+   "vo_min": 23.9781188767,
+   "io": 9.98664391371,
+   "fsw": 101.15992923,
+   "fsw_min": 89.5467529297,
+   "fsw_max": 111.7709198,
+   "bst_max": 0.0,
+   "bst_avg": 0.0,
+   "ik": 0.00139283293972,
+   "vk": 7.24974978975,
+   "vk_min": 7.01397752542,
+   "vk_max": 7.54504393999,
+   "ibus": -0.622000609475,
+   "pbus": 248.702470579,
+   "ilr_pk": 4.80930185318,
+   "idss_max": 5.22788286617e-06
+  },
+  "warnings": [
+   "WARNING: Node hol is floating and connected to current source xp:BHO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node hcc is floating and connected to current source xp:BHC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tol is floating and connected to current source xp:BTO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tcc is floating and connected to current source xp:BTC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node trs is floating and connected to current source xp:BTR.  It's .op solution is defined solely by a .ic statement."
+  ],
+  "wall": 202.864642,
+  "iterations": 9207886,
+  "log": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S3c_c0_reg_20261204-0031.log",
+  "raw": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Simulation\\S3_LLC\\S3c\\c0_reg.raw"
+ },
+ "c1_cal": {
+  "kw": {
+   "rl": 2.4,
+   "k0": 7.25,
+   "s3b_meas": true,
+   "maxstep": null
+  },
+  "gprof": null,
+  "maxstep": null,
+  "meas": {
+   "vo": 23.9979099077,
+   "vo_prev": 23.9978898434,
+   "vo1": 24.0179895348,
+   "vo_pp": 0.0406360539244,
+   "vo_max": 24.0189876444,
+   "vo_min": 23.9783515905,
+   "io": 9.98664582092,
+   "fsw": 99.7002395172,
+   "fsw_min": 88.4442825317,
+   "fsw_max": 110.51058197,
+   "bst_max": 0.0,
+   "bst_avg": 0.0,
+   "ik": 0.00138232148003,
+   "vk": 7.2787921374,
+   "vk_min": 7.03480673029,
+   "vk_max": 7.57165572859,
+   "ibus": -0.623614449391,
+   "pbus": 249.349019035,
+   "ilr_pk": 4.77959823608,
+   "idss_max": 3.66760605175e-06
+  },
+  "warnings": [
+   "WARNING: Node hol is floating and connected to current source xp:BHO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node hcc is floating and connected to current source xp:BHC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tol is floating and connected to current source xp:BTO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tcc is floating and connected to current source xp:BTC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node trs is floating and connected to current source xp:BTR.  It's .op solution is defined solely by a .ic statement."
+  ],
+  "wall": 568.330178,
+  "iterations": 6848698,
+  "log": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S3c_c1_cal_20261203-2343.log",
+  "raw": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Simulation\\S3_LLC\\S3c\\c1_cal.raw"
+ },
+ "e2_ref": {
+  "kw": {
+   "rl": 2.4,
+   "short": 0.03,
+   "tscale": 0.025,
+   "tst": 0.06,
+   "fast_save": true,
+   "maxstep": "40n"
+  },
+  "gprof": [
+   [
+    0,
+    0
+   ],
+   [
+    0.005,
+    0
+   ],
+   [
+    0.00501,
+    0.4166666666666667
+   ],
+   [
+    0.06,
+    0.4166666666666667
+   ]
+  ],
+  "maxstep": "40n",
+  "meas": {},
+  "warnings": [
+   "WARNING: Node hol is floating and connected to current source xp:BHO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node hcc is floating and connected to current source xp:BHC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tol is floating and connected to current source xp:BTO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tcc is floating and connected to current source xp:BTC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node trs is floating and connected to current source xp:BTR.  It's .op solution is defined solely by a .ic statement.",
+   "Warning: Simulation tolerance relaxed to achieve convergence from 3.5578517466458875e-02 to 3.5578517466458973e-02 seconds."
+  ],
+  "wall": 693.887023,
+  "iterations": 25816547,
+  "log": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S3c_e2_ref_20261204-0334.log",
+  "raw": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Simulation\\S3_LLC\\S3c\\e2_ref.raw"
+ },
+ "e1_ramp": {
+  "kw": {
+   "rl": 2.4,
+   "tscale": 1000.0,
+   "tst": 0.085
+  },
+  "gprof": [
+   [
+    0,
+    0
+   ],
+   [
+    0.01,
+    0
+   ],
+   [
+    0.04,
+    0.4166666666666667
+   ],
+   [
+    0.05,
+    0.4166666666666667
+   ],
+   [
+    0.08,
+    0
+   ],
+   [
+    0.085,
+    0
+   ]
+  ],
+  "maxstep": "40n",
+  "meas": {},
+  "warnings": [
+   "WARNING: Node hol is floating and connected to current source xp:BHO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node hcc is floating and connected to current source xp:BHC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tol is floating and connected to current source xp:BTO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tcc is floating and connected to current source xp:BTC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node trs is floating and connected to current source xp:BTR.  It's .op solution is defined solely by a .ic statement."
+  ],
+  "wall": 405.649634,
+  "iterations": 17397348,
+  "log": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S3c_e1_ramp_20261204-0047.log",
+  "raw": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Simulation\\S3_LLC\\S3c\\e1_ramp.raw"
+ },
+ "e1b_ovl": {
+  "kw": {
+   "rl": 2.4,
+   "tscale": 0.016666666666666666,
+   "tst": 0.062
+  },
+  "gprof": [
+   [
+    0,
+    0
+   ],
+   [
+    0.005,
+    0
+   ],
+   [
+    0.00501,
+    0.12499999999999994
+   ],
+   [
+    0.03,
+    0.12499999999999994
+   ],
+   [
+    0.03001,
+    0.20833333333333331
+   ],
+   [
+    0.062,
+    0.20833333333333331
+   ]
+  ],
+  "maxstep": "40n",
+  "meas": {},
+  "warnings": [
+   "WARNING: Node hol is floating and connected to current source xp:BHO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node hcc is floating and connected to current source xp:BHC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tol is floating and connected to current source xp:BTO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tcc is floating and connected to current source xp:BTC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node trs is floating and connected to current source xp:BTR.  It's .op solution is defined solely by a .ic statement."
+  ],
+  "wall": 273.702217,
+  "iterations": 10576509,
+  "log": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S3c_e1b_ovl_20261204-0051.log",
+  "raw": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Simulation\\S3_LLC\\S3c\\e1b_ovl.raw"
+ },
+ "e3a_ovp0": {
+  "kw": {
+   "rl": 1000.0,
+   "k0": 4.7,
+   "ledopen": 0.005,
+   "tscale": 0.01,
+   "tst": 0.035
+  },
+  "gprof": null,
+  "maxstep": "40n",
+  "meas": {},
+  "warnings": [
+   "WARNING: Node hol is floating and connected to current source xp:BHO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node hcc is floating and connected to current source xp:BHC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tol is floating and connected to current source xp:BTO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tcc is floating and connected to current source xp:BTC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node trs is floating and connected to current source xp:BTR.  It's .op solution is defined solely by a .ic statement."
+  ],
+  "wall": 324.304887,
+  "iterations": 12982049,
+  "log": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S3c_e3a_ovp0_20261204-0057.log",
+  "raw": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Simulation\\S3_LLC\\S3c\\e3a_ovp0.raw"
+ },
+ "e3b_ovp10": {
+  "kw": {
+   "rl": 2.4,
+   "k0": 7.25,
+   "ledopen": 0.005,
+   "tscale": 0.01,
+   "tst": 0.03
+  },
+  "gprof": null,
+  "maxstep": "40n",
+  "meas": {},
+  "warnings": [
+   "WARNING: Node hol is floating and connected to current source xp:BHO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node hcc is floating and connected to current source xp:BHC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tol is floating and connected to current source xp:BTO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tcc is floating and connected to current source xp:BTC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node trs is floating and connected to current source xp:BTR.  It's .op solution is defined solely by a .ic statement."
+  ],
+  "wall": 280.614742,
+  "iterations": 8733076,
+  "log": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S3c_e3b_ovp10_20261204-0339.log",
+  "raw": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Simulation\\S3_LLC\\S3c\\e3b_ovp10.raw"
+ },
+ "e4_rst": {
+  "kw": {
+   "rl": 2.4,
+   "short": 0.0,
+   "ic": false,
+   "pss0": 1,
+   "tscale": 0.025,
+   "tst": 0.03
+  },
+  "gprof": null,
+  "maxstep": "40n",
+  "meas": {},
+  "warnings": [
+   "WARNING: Node hol is floating and connected to current source xp:BHO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node hcc is floating and connected to current source xp:BHC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tol is floating and connected to current source xp:BTO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tcc is floating and connected to current source xp:BTC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node trs is floating and connected to current source xp:BTR.  It's .op solution is defined solely by a .ic statement."
+  ],
+  "wall": 538.809332,
+  "iterations": 22374191,
+  "log": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S3c_e4_rst_20261204-0108.log",
+  "raw": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Simulation\\S3_LLC\\S3c\\e4_rst.raw"
+ }
+}

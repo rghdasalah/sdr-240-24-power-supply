@@ -1,0 +1,881 @@
+{
+ "B1a": {
+  "events": {
+   "V(SD)": [
+    [
+     0.0551633,
+     "rise"
+    ]
+   ],
+   "V(TOL)": [
+    [
+     0.042622,
+     "rise"
+    ],
+    [
+     0.0551637,
+     "fall"
+    ]
+   ],
+   "V(TCC)": [
+    [
+     0.0301627,
+     "rise"
+    ],
+    [
+     0.055164,
+     "fall"
+    ]
+   ],
+   "V(TRS)": [],
+   "V(OLF)": [
+    [
+     0.0051219,
+     "rise"
+    ],
+    [
+     0.0556253,
+     "fall"
+    ]
+   ],
+   "V(CCF)": [
+    [
+     0.0051626,
+     "rise"
+    ],
+    [
+     0.0555344,
+     "fall"
+    ]
+   ],
+   "V(HOL)": [
+    [
+     0.0051227,
+     "rise"
+    ],
+    [
+     0.055164,
+     "fall"
+    ]
+   ],
+   "V(HCC)": [
+    [
+     0.0051634,
+     "rise"
+    ],
+    [
+     0.055164,
+     "fall"
+    ]
+   ],
+   "V(DOK)": [
+    [
+     0.005602,
+     "fall"
+    ]
+   ]
+  },
+  "wall": 6.7571,
+  "warnings": [
+   "WARNING: Node hol is floating and connected to current source xp:BHO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node hcc is floating and connected to current source xp:BHC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tol is floating and connected to current source xp:BTO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tcc is floating and connected to current source xp:BTC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node trs is floating and connected to current source xp:BTR.  It's .op solution is defined solely by a .ic statement."
+  ],
+  "log": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S3c_timing_B1a_20261204-0340.log",
+  "prot_sha256": "0f38cd9c689acd06501f4d70bc80ef95299b738b368c7af2e51e6ed71668bdb7",
+  "events_reextracted": "half-open crossing test"
+ },
+ "B1b": {
+  "events": {
+   "V(SD)": [
+    [
+     0.0554474,
+     "rise"
+    ]
+   ],
+   "V(TOL)": [
+    [
+     0.0304468,
+     "rise"
+    ],
+    [
+     0.055448,
+     "fall"
+    ]
+   ],
+   "V(TCC)": [],
+   "V(TRS)": [],
+   "V(OLF)": [
+    [
+     0.0054466,
+     "rise"
+    ],
+    [
+     0.0584491,
+     "fall"
+    ]
+   ],
+   "V(CCF)": [
+    [
+     0.0556043,
+     "rise"
+    ],
+    [
+     0.0567884,
+     "fall"
+    ]
+   ],
+   "V(HOL)": [
+    [
+     0.0054475,
+     "rise"
+    ],
+    [
+     0.055448,
+     "fall"
+    ]
+   ],
+   "V(HCC)": [],
+   "V(DOK)": [
+    [
+     0.0560255,
+     "fall"
+    ]
+   ]
+  },
+  "wall": 6.318774,
+  "warnings": [
+   "WARNING: Node hol is floating and connected to current source xp:BHO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node hcc is floating and connected to current source xp:BHC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tol is floating and connected to current source xp:BTO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tcc is floating and connected to current source xp:BTC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node trs is floating and connected to current source xp:BTR.  It's .op solution is defined solely by a .ic statement."
+  ],
+  "log": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S3c_timing_B1b_20261204-0340.log",
+  "prot_sha256": "0f38cd9c689acd06501f4d70bc80ef95299b738b368c7af2e51e6ed71668bdb7",
+  "events_reextracted": "half-open crossing test"
+ },
+ "B2ovl": {
+  "events": {
+   "V(SD)": [
+    [
+     7.400417,
+     "rise"
+    ],
+    [
+     8.4004184,
+     "fall"
+    ],
+    [
+     11.402304,
+     "rise"
+    ]
+   ],
+   "V(TOL)": [
+    [
+     2.0002294,
+     "rise"
+    ],
+    [
+     3.452232,
+     "fall"
+    ],
+    [
+     5.900413,
+     "rise"
+    ],
+    [
+     7.4004179,
+     "fall"
+    ],
+    [
+     9.9023,
+     "rise"
+    ],
+    [
+     11.4023049,
+     "fall"
+    ]
+   ],
+   "V(TCC)": [],
+   "V(TRS)": [
+    [
+     7.9004172,
+     "rise"
+    ],
+    [
+     8.4004191,
+     "fall"
+    ],
+    [
+     11.9023042,
+     "rise"
+    ]
+   ],
+   "V(OLF)": [
+    [
+     0.5002281,
+     "rise"
+    ],
+    [
+     3.4022811,
+     "fall"
+    ],
+    [
+     4.4004118,
+     "rise"
+    ],
+    [
+     7.40063,
+     "fall"
+    ],
+    [
+     8.4022988,
+     "rise"
+    ],
+    [
+     11.402517,
+     "fall"
+    ]
+   ],
+   "V(CCF)": [],
+   "V(HOL)": [
+    [
+     0.500229,
+     "rise"
+    ],
+    [
+     3.4272811,
+     "fall"
+    ],
+    [
+     4.4004128,
+     "rise"
+    ],
+    [
+     7.4004179,
+     "fall"
+    ],
+    [
+     8.4022997,
+     "rise"
+    ],
+    [
+     11.4023049,
+     "fall"
+    ]
+   ],
+   "V(HCC)": [],
+   "V(DOK)": [
+    [
+     7.4004179,
+     "fall"
+    ],
+    [
+     8.4004191,
+     "rise"
+    ],
+    [
+     11.4023049,
+     "fall"
+    ]
+   ]
+  },
+  "wall": 417.079536,
+  "warnings": [
+   "WARNING: Node hol is floating and connected to current source xp:BHO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node hcc is floating and connected to current source xp:BHC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tol is floating and connected to current source xp:BTO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tcc is floating and connected to current source xp:BTC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node trs is floating and connected to current source xp:BTR.  It's .op solution is defined solely by a .ic statement."
+  ],
+  "log": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S3c_timing_B2ovl_20261204-0348.log",
+  "prot_sha256": "0f38cd9c689acd06501f4d70bc80ef95299b738b368c7af2e51e6ed71668bdb7",
+  "events_reextracted": "half-open crossing test"
+ },
+ "B2cc12": {
+  "events": {
+   "V(SD)": [
+    [
+     2.5001035,
+     "rise"
+    ],
+    [
+     3.5001046,
+     "fall"
+    ],
+    [
+     5.500208,
+     "rise"
+    ],
+    [
+     6.5002093,
+     "fall"
+    ]
+   ],
+   "V(TOL)": [
+    [
+     2.0002029,
+     "rise"
+    ],
+    [
+     2.5001038,
+     "fall"
+    ],
+    [
+     5.00134,
+     "rise"
+    ],
+    [
+     5.5002083,
+     "fall"
+    ]
+   ],
+   "V(TCC)": [
+    [
+     1.5001012,
+     "rise"
+    ],
+    [
+     2.5001042,
+     "fall"
+    ],
+    [
+     4.5002059,
+     "rise"
+    ],
+    [
+     5.5002088,
+     "fall"
+    ]
+   ],
+   "V(TRS)": [
+    [
+     3.000104,
+     "rise"
+    ],
+    [
+     3.5001054,
+     "fall"
+    ],
+    [
+     6.0002081,
+     "rise"
+    ],
+    [
+     6.50021,
+     "fall"
+    ]
+   ],
+   "V(OLF)": [
+    [
+     0.5002018,
+     "rise"
+    ],
+    [
+     2.500495,
+     "fall"
+    ],
+    [
+     3.5013389,
+     "rise"
+    ],
+    [
+     5.5005994,
+     "fall"
+    ],
+    [
+     6.5014435,
+     "rise"
+    ]
+   ],
+   "V(CCF)": [
+    [
+     0.5001007,
+     "rise"
+    ],
+    [
+     2.5001045,
+     "fall"
+    ],
+    [
+     3.5002052,
+     "rise"
+    ],
+    [
+     5.5002088,
+     "fall"
+    ],
+    [
+     6.50031,
+     "rise"
+    ]
+   ],
+   "V(HOL)": [
+    [
+     0.5002026,
+     "rise"
+    ],
+    [
+     2.5001042,
+     "fall"
+    ],
+    [
+     3.5013397,
+     "rise"
+    ],
+    [
+     5.5002088,
+     "fall"
+    ],
+    [
+     6.5014442,
+     "rise"
+    ]
+   ],
+   "V(HCC)": [
+    [
+     0.5001015,
+     "rise"
+    ],
+    [
+     2.5001042,
+     "fall"
+    ],
+    [
+     3.500206,
+     "rise"
+    ],
+    [
+     5.5002088,
+     "fall"
+    ],
+    [
+     6.5003108,
+     "rise"
+    ]
+   ],
+   "V(DOK)": [
+    [
+     2.5001042,
+     "fall"
+    ],
+    [
+     3.5001054,
+     "rise"
+    ],
+    [
+     5.5002088,
+     "fall"
+    ],
+    [
+     6.50021,
+     "rise"
+    ]
+   ]
+  },
+  "wall": 317.360943,
+  "warnings": [
+   "WARNING: Node hol is floating and connected to current source xp:BHO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node hcc is floating and connected to current source xp:BHC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tol is floating and connected to current source xp:BTO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tcc is floating and connected to current source xp:BTC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node trs is floating and connected to current source xp:BTR.  It's .op solution is defined solely by a .ic statement."
+  ],
+  "log": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S3c_timing_B2cc12_20261204-0355.log",
+  "prot_sha256": "0f38cd9c689acd06501f4d70bc80ef95299b738b368c7af2e51e6ed71668bdb7",
+  "events_reextracted": "half-open crossing test"
+ },
+ "B2ccsc": {
+  "events": {
+   "V(SD)": [
+    [
+     2.5001035,
+     "rise"
+    ],
+    [
+     3.5001046,
+     "fall"
+    ],
+    [
+     5.500208,
+     "rise"
+    ],
+    [
+     6.5002091,
+     "fall"
+    ]
+   ],
+   "V(TOL)": [
+    [
+     2.0001892,
+     "rise"
+    ],
+    [
+     2.5001038,
+     "fall"
+    ],
+    [
+     5.0013595,
+     "rise"
+    ],
+    [
+     5.5002084,
+     "fall"
+    ]
+   ],
+   "V(TCC)": [
+    [
+     1.5001012,
+     "rise"
+    ],
+    [
+     2.5001042,
+     "fall"
+    ],
+    [
+     4.500206,
+     "rise"
+    ],
+    [
+     5.5002087,
+     "fall"
+    ]
+   ],
+   "V(TRS)": [
+    [
+     3.000104,
+     "rise"
+    ],
+    [
+     3.5001055,
+     "fall"
+    ],
+    [
+     6.0002082,
+     "rise"
+    ],
+    [
+     6.5002099,
+     "fall"
+    ]
+   ],
+   "V(OLF)": [
+    [
+     0.500188,
+     "rise"
+    ],
+    [
+     2.500494,
+     "fall"
+    ],
+    [
+     3.5013585,
+     "rise"
+    ],
+    [
+     5.5006,
+     "fall"
+    ],
+    [
+     6.5014457,
+     "rise"
+    ]
+   ],
+   "V(CCF)": [
+    [
+     0.5001007,
+     "rise"
+    ],
+    [
+     2.5001044,
+     "fall"
+    ],
+    [
+     3.5002053,
+     "rise"
+    ],
+    [
+     5.500209,
+     "fall"
+    ],
+    [
+     6.5003098,
+     "rise"
+    ]
+   ],
+   "V(HOL)": [
+    [
+     0.5001889,
+     "rise"
+    ],
+    [
+     2.5001042,
+     "fall"
+    ],
+    [
+     3.5013592,
+     "rise"
+    ],
+    [
+     5.5002087,
+     "fall"
+    ],
+    [
+     6.5014466,
+     "rise"
+    ]
+   ],
+   "V(HCC)": [
+    [
+     0.5001015,
+     "rise"
+    ],
+    [
+     2.5001042,
+     "fall"
+    ],
+    [
+     3.500206,
+     "rise"
+    ],
+    [
+     5.5002087,
+     "fall"
+    ],
+    [
+     6.5003105,
+     "rise"
+    ]
+   ],
+   "V(DOK)": [
+    [
+     2.5001042,
+     "fall"
+    ],
+    [
+     3.5001055,
+     "rise"
+    ],
+    [
+     5.5002087,
+     "fall"
+    ],
+    [
+     6.5002099,
+     "rise"
+    ]
+   ]
+  },
+  "wall": 287.169572,
+  "warnings": [
+   "WARNING: Node hol is floating and connected to current source xp:BHO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node hcc is floating and connected to current source xp:BHC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tol is floating and connected to current source xp:BTO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tcc is floating and connected to current source xp:BTC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node trs is floating and connected to current source xp:BTR.  It's .op solution is defined solely by a .ic statement."
+  ],
+  "log": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S3c_timing_B2ccsc_20261204-0402.log",
+  "prot_sha256": "0f38cd9c689acd06501f4d70bc80ef95299b738b368c7af2e51e6ed71668bdb7",
+  "events_reextracted": "half-open crossing test"
+ },
+ "B2ovp": {
+  "info": {
+   "t_x_ms": 17.02251140468003,
+   "slope_V_per_ms": 0.0317066433133506,
+   "v_last": 2.492517
+  },
+  "events": {
+   "V(SD)": [
+    [
+     0.512258,
+     "rise"
+    ],
+    [
+     1.5122592,
+     "fall"
+    ],
+    [
+     1.524517,
+     "rise"
+    ],
+    [
+     2.5245183,
+     "fall"
+    ],
+    [
+     2.5367761,
+     "rise"
+    ],
+    [
+     3.5367774,
+     "fall"
+    ],
+    [
+     3.5490352,
+     "rise"
+    ]
+   ],
+   "V(TOL)": [],
+   "V(TCC)": [],
+   "V(TRS)": [
+    [
+     1.0122637,
+     "rise"
+    ],
+    [
+     1.5122598,
+     "fall"
+    ],
+    [
+     2.0245227,
+     "rise"
+    ],
+    [
+     2.524519,
+     "fall"
+    ],
+    [
+     3.0367818,
+     "rise"
+    ],
+    [
+     3.5367781,
+     "fall"
+    ]
+   ],
+   "V(OLF)": [],
+   "V(CCF)": [],
+   "V(HOL)": [],
+   "V(HCC)": [],
+   "V(DOK)": []
+  },
+  "wall": 6.601433,
+  "warnings": [
+   "WARNING: Node hol is floating and connected to current source xp:BHO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node hcc is floating and connected to current source xp:BHC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tol is floating and connected to current source xp:BTO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tcc is floating and connected to current source xp:BTC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node trs is floating and connected to current source xp:BTR.  It's .op solution is defined solely by a .ic statement."
+  ],
+  "log": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S3c_timing_B2ovp_20261204-0409.log",
+  "prot_sha256": "0f38cd9c689acd06501f4d70bc80ef95299b738b368c7af2e51e6ed71668bdb7"
+ },
+ "B1c": {
+  "info": {},
+  "events": {
+   "V(SD)": [],
+   "V(TOL)": [],
+   "V(TCC)": [],
+   "V(TRS)": [],
+   "V(OLF)": [
+    [
+     0.0140383,
+     "rise"
+    ],
+    [
+     0.0794632,
+     "fall"
+    ]
+   ],
+   "V(CCF)": [
+    [
+     0.0285662,
+     "rise"
+    ],
+    [
+     0.0645569,
+     "fall"
+    ]
+   ],
+   "V(HOL)": [
+    [
+     0.014039,
+     "rise"
+    ]
+   ],
+   "V(HCC)": [
+    [
+     0.028567,
+     "rise"
+    ]
+   ],
+   "V(DOK)": [
+    [
+     0.032077,
+     "fall"
+    ],
+    [
+     0.0593505,
+     "rise"
+    ]
+   ]
+  },
+  "wall": 8.675308,
+  "warnings": [
+   "WARNING: Node hol is floating and connected to current source xp:BHO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node hcc is floating and connected to current source xp:BHC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tol is floating and connected to current source xp:BTO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tcc is floating and connected to current source xp:BTC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node trs is floating and connected to current source xp:BTR.  It's .op solution is defined solely by a .ic statement."
+  ],
+  "log": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S3c_timing_B1c_20261204-0410.log",
+  "prot_sha256": "0f38cd9c689acd06501f4d70bc80ef95299b738b368c7af2e51e6ed71668bdb7"
+ },
+ "B1d": {
+  "info": {},
+  "events": {
+   "V(SD)": [],
+   "V(TOL)": [],
+   "V(TCC)": [
+    [
+     0.0252396,
+     "rise"
+    ]
+   ],
+   "V(TRS)": [],
+   "V(OLF)": [
+    [
+     0.0007334,
+     "rise"
+    ]
+   ],
+   "V(CCF)": [
+    [
+     0.0002396,
+     "rise"
+    ]
+   ],
+   "V(HOL)": [
+    [
+     0.0007342,
+     "rise"
+    ]
+   ],
+   "V(HCC)": [
+    [
+     0.0002404,
+     "rise"
+    ]
+   ],
+   "V(DOK)": [
+    [
+     8e-07,
+     "fall"
+    ]
+   ]
+  },
+  "wall": 3.518935,
+  "warnings": [
+   "WARNING: Node hol is floating and connected to current source xp:BHO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node hcc is floating and connected to current source xp:BHC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tol is floating and connected to current source xp:BTO.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node tcc is floating and connected to current source xp:BTC.  It's .op solution is defined solely by a .ic statement.",
+   "WARNING: Node trs is floating and connected to current source xp:BTR.  It's .op solution is defined solely by a .ic statement."
+  ],
+  "log": "C:\\Users\\pc\\Desktop\\SDR-240-24-Project\\Results\\Logs\\S3c_timing_B1d_20261204-0411.log",
+  "prot_sha256": "0f38cd9c689acd06501f4d70bc80ef95299b738b368c7af2e51e6ed71668bdb7"
+ }
+}
