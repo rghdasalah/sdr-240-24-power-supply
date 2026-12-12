@@ -1,0 +1,42 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\pc\Desktop\SDR-240-24-Project\Phase_2_Final_Presentation\Live_Demo_Files\02_Overvoltage_Protection\SDR240_Demo2_OVP.net
+Start Time: Thu Dec 10 20:30:36 2026
+Options:plotwinsize=0 solver=alt
+solver = Alternate
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Per .tran options, skipping operating point for transient analysis.
+Changing Tseed to 1e-08
+Changing Tseed to 1e-10
+Changing Tseed to 1e-07
+Changing Tseed to 1e-11
+Total elapsed time: 5.268 seconds.
+Total iterations: 28693
+
+Files loaded:
+C:\Users\pc\Desktop\SDR-240-24-Project\Phase_2_Final_Presentation\Live_Demo_Files\02_Overvoltage_Protection\SDR240_Demo2_OVP.net
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\pc\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\Users\pc\AppData\Local\LTspice\lib\sub\PC817.sub
+C:\Users\pc\AppData\Local\LTspice\lib\sub\LTC.lib
+C:\Users\pc\AppData\Local\LTspice\lib\sub\LTC3.lib
+C:\Users\pc\Desktop\SDR-240-24-Project\Phase_2_Final_Presentation\Live_Demo_Files\02_Overvoltage_Protection\L6599A_macro.sub
+C:\Users\pc\Desktop\SDR-240-24-Project\Phase_2_Final_Presentation\Live_Demo_Files\02_Overvoltage_Protection\C4_secprot.sub
+
+vref: AVG(V(xs:vr))=2.50016069412 FROM 0.01 TO 0.1
+t_stop1: V(xu1:dst)=0.5 AT 0.869241504833
+t_run1: V(xu1:dst)=0.5 AT 2.20956923073
+t_stop2: V(xu1:dst)=0.5 AT 3.44942996323
+t_run2: V(xu1:dst)=0.5 AT 4.78975668261
+vdel_max: MAX(V(DELAY))=4.56473350525 FROM 0 TO 5
+vfc_max: MAX(V(FC))=4.59124469757 FROM 0 TO 5
+t_ovp1: V(xs:ovo)=6 AT 2.22220394237e-08
+v_trip1: V(OUT1)=24 at 2.22220394237e-08
+t_ovr1: V(xs:ovo)=6 AT 5.3237538929e-05
+v_rel1: V(OUT1)=24.000415802 at 5.3237538929e-05
+d_off1: t_run1-t_stop1=1.3403277259
+d_stop: t_stop1-t_ovp1=0.869241482611
+v_trip2: V(OUT1)=30.9380264282 at 0.867312797663
+dok_min: MIN(V(DOK))=-0.00637009553611 FROM 0.1 TO 5

@@ -1,0 +1,327 @@
+[
+ [
+  1,
+  "Figures/01_Project_Overview/pcb_3d_iso_title.png",
+  "Project 3D Render"
+ ],
+ [
+  6,
+  "Figures/02_Protection/overload_13A_timer_C4t_t1.png",
+  "Actual LTspice Simulation Result (re-plotted from RAW)"
+ ],
+ [
+  8,
+  "Figures/02_Protection/cc_1p2ohm_overload_C4_e2_timescaled.png",
+  "Actual LTspice Simulation Result (re-plotted from RAW)"
+ ],
+ [
+  8,
+  "Figures/02_Protection/cc_16A_timer_C4t_t3.png",
+  "Actual LTspice Simulation Result (re-plotted from RAW)"
+ ],
+ [
+  10,
+  "Figures/02_Protection/ovp_opto_open_fullload_C4_e3b.png",
+  "Actual LTspice Simulation Result (re-plotted from RAW)"
+ ],
+ [
+  12,
+  "Figures/02_Protection/brownout_100_60_100VAC_T18b.png",
+  "Actual LTspice Simulation Result (re-plotted from RAW)"
+ ],
+ [
+  14,
+  "Figures/03_Integrated_System/integrated_schematic_overview.png",
+  "Actual Project Schematic"
+ ],
+ [
+  15,
+  "Figures/03_Integrated_System/section_1_input_emi_inrush_bridge.png",
+  "Actual Project Schematic"
+ ],
+ [
+  15,
+  "Figures/03_Integrated_System/section_2_pfc_power_stage_and_bus.png",
+  "Actual Project Schematic"
+ ],
+ [
+  16,
+  "Figures/03_Integrated_System/section_3_pfc_controller_LT1248.png",
+  "Actual Project Schematic"
+ ],
+ [
+  16,
+  "Figures/03_Integrated_System/section_5_llc_controller_L6599A.png",
+  "Actual Project Schematic"
+ ],
+ [
+  17,
+  "Figures/03_Integrated_System/section_4_llc_power_transformer_output.png",
+  "Actual Project Schematic"
+ ],
+ [
+  17,
+  "Figures/03_Integrated_System/section_6_secondary_feedback_and_protection.png",
+  "Actual Project Schematic"
+ ],
+ [
+  20,
+  "Figures/03_Integrated_System/D5_output_voltage_regulation.png",
+  "Actual LTspice Simulation Result (re-plotted from RAW)"
+ ],
+ [
+  21,
+  "Figures/03_Integrated_System/D5_input_voltage_current_PF.png",
+  "Actual LTspice Simulation Result (re-plotted from RAW)"
+ ],
+ [
+  22,
+  "Figures/03_Integrated_System/D5_dc_bus_400V.png",
+  "Actual LTspice Simulation Result (re-plotted from RAW)"
+ ],
+ [
+  24,
+  "Figures/04_Individual_Stages/FrontEnd_inrush_230V_S1_T01_case3.png",
+  "Actual LTspice Simulation Result (re-plotted from RAW)"
+ ],
+ [
+  24,
+  "Figures/03_Integrated_System/section_1_input_emi_inrush_bridge.png",
+  "Actual Project Schematic"
+ ],
+ [
+  25,
+  "Figures/04_Individual_Stages/PFC_startup_230V_B_T02c_c1.png",
+  "Actual LTspice Simulation Result (re-plotted from RAW)"
+ ],
+ [
+  25,
+  "Figures/03_Integrated_System/section_3_pfc_controller_LT1248.png",
+  "Actual Project Schematic"
+ ],
+ [
+  26,
+  "Figures/04_Individual_Stages/LLC_C4_p0_full_400V_10A_regulation.png",
+  "Actual LTspice Simulation Result (re-plotted from RAW)"
+ ],
+ [
+  26,
+  "Figures/03_Integrated_System/section_4_llc_power_transformer_output.png",
+  "Actual Project Schematic"
+ ],
+ [
+  27,
+  "Figures/04_Individual_Stages/LLC_ZVS_switching_C4_p0_full.png",
+  "Actual LTspice Simulation Result (re-plotted from RAW)"
+ ],
+ [
+  27,
+  "Figures/03_Integrated_System/section_5_llc_controller_L6599A.png",
+  "Actual Project Schematic"
+ ],
+ [
+  28,
+  "Figures/04_Individual_Stages/LLC_noload_burst_C2_b3_169.png",
+  "Actual LTspice Simulation Result"
+ ],
+ [
+  30,
+  "Figures/05_Live_Demonstrations/SDR240_Demo1_Overload_13A_schematic_full.png",
+  "Actual LTspice Schematic (wired demo copy)"
+ ],
+ [
+  31,
+  "Figures/02_Protection/overload_13A_timer_C4t_t1.png",
+  "Actual LTspice Simulation Result (re-plotted from RAW)"
+ ],
+ [
+  32,
+  "Figures/05_Live_Demonstrations/SDR240_Demo2_OVP_schematic_full.png",
+  "Actual LTspice Schematic (wired demo copy)"
+ ],
+ [
+  33,
+  "Figures/02_Protection/ovp_opto_open_fullload_C4_e3b.png",
+  "Actual LTspice Simulation Result (re-plotted from RAW)"
+ ],
+ [
+  34,
+  "Figures/05_Live_Demonstrations/SDR240_Demo3_LLC_400V_10A_schematic_full.png",
+  "Actual LTspice Schematic (wired demo copy)"
+ ],
+ [
+  35,
+  "Figures/04_Individual_Stages/LLC_C4_p0_full_400V_10A_regulation.png",
+  "Actual LTspice Simulation Result (re-plotted from RAW)"
+ ],
+ [
+  36,
+  "Figures/03_Integrated_System/integrated_schematic_LTspice_window.png",
+  "Actual Project Schematic"
+ ],
+ [
+  37,
+  "Figures/03_Integrated_System/D5_output_voltage_regulation.png",
+  "Actual LTspice Simulation Result (re-plotted from RAW)"
+ ],
+ [
+  38,
+  "Figures/06_Engineering_Decisions/hw_schematic_sheet_2.png",
+  "Actual Project Schematic"
+ ],
+ [
+  39,
+  "Figures/06_Engineering_Decisions/hw_schematic_sheet_3.png",
+  "Actual Project Schematic"
+ ],
+ [
+  40,
+  "Figures/06_Engineering_Decisions/hw_schematic_sheet_4.png",
+  "Actual Project Schematic"
+ ],
+ [
+  41,
+  "Figures/06_Engineering_Decisions/hw_schematic_sheet_5.png",
+  "Actual Project Schematic"
+ ],
+ [
+  42,
+  "Figures/06_Engineering_Decisions/hw_schematic_sheet_6.png",
+  "Actual Project Schematic"
+ ],
+ [
+  44,
+  "Figures/07_Physical_Components/pcb_3d_top.png",
+  "Project 3D Render"
+ ],
+ [
+  45,
+  "Figures/08_PCB_and_Manufacturing/icons/ltspice.png",
+  "Application Icon (installed software)"
+ ],
+ [
+  45,
+  "Figures/08_PCB_and_Manufacturing/icons/python.png",
+  "Application Icon (installed software)"
+ ],
+ [
+  45,
+  "Figures/08_PCB_and_Manufacturing/icons/kicad.png",
+  "Application Icon (installed software)"
+ ],
+ [
+  45,
+  "Figures/08_PCB_and_Manufacturing/icons/kicad.png",
+  "Application Icon (installed software)"
+ ],
+ [
+  45,
+  "Figures/08_PCB_and_Manufacturing/icons/freecad.png",
+  "Application Icon (installed software)"
+ ],
+ [
+  46,
+  "Figures/08_PCB_and_Manufacturing/hw_schematic_sheet_2.png",
+  "Actual Project Schematic"
+ ],
+ [
+  46,
+  "Figures/08_PCB_and_Manufacturing/hw_schematic_sheet_3.png",
+  "Actual Project Schematic"
+ ],
+ [
+  46,
+  "Figures/08_PCB_and_Manufacturing/hw_schematic_sheet_4.png",
+  "Actual Project Schematic"
+ ],
+ [
+  46,
+  "Figures/08_PCB_and_Manufacturing/hw_schematic_sheet_5.png",
+  "Actual Project Schematic"
+ ],
+ [
+  46,
+  "Figures/08_PCB_and_Manufacturing/hw_schematic_sheet_6.png",
+  "Actual Project Schematic"
+ ],
+ [
+  46,
+  "Figures/08_PCB_and_Manufacturing/hw_schematic_sheet_7.png",
+  "Actual Project Schematic"
+ ],
+ [
+  47,
+  "Figures/08_PCB_and_Manufacturing/pcb_copper_both_layers.png",
+  "Actual PCB Design"
+ ],
+ [
+  48,
+  "Figures/08_PCB_and_Manufacturing/pcb_copper_top_F_Cu.png",
+  "Actual PCB Design"
+ ],
+ [
+  48,
+  "Figures/08_PCB_and_Manufacturing/pcb_copper_bottom_B_Cu.png",
+  "Actual PCB Design"
+ ],
+ [
+  49,
+  "Figures/08_PCB_and_Manufacturing/pcb_3d_iso.png",
+  "Project 3D Render"
+ ],
+ [
+  49,
+  "Figures/08_PCB_and_Manufacturing/pcb_3d_top.png",
+  "Project 3D Render"
+ ],
+ [
+  49,
+  "Figures/08_PCB_and_Manufacturing/pcb_3d_bottom.png",
+  "Project 3D Render"
+ ],
+ [
+  51,
+  "Figures/08_PCB_and_Manufacturing/fab_drawing_sheet_1.png",
+  "Actual Manufacturing Drawing"
+ ],
+ [
+  51,
+  "Figures/08_PCB_and_Manufacturing/fab_drawing_sheet_3.png",
+  "Actual Manufacturing Drawing"
+ ],
+ [
+  53,
+  "Figures/09_Mechanical_Design/enclosure_v2_iso_open.png",
+  "Mechanical Design Model"
+ ],
+ [
+  53,
+  "Figures/09_Mechanical_Design/enclosure_v2_iso_closed.png",
+  "Mechanical Design Model"
+ ],
+ [
+  54,
+  "Figures/09_Mechanical_Design/enclosure_drawing_sheet_1.png",
+  "Actual Mechanical Drawing"
+ ],
+ [
+  55,
+  "Figures/09_Mechanical_Design/enclosure_v2_top.png",
+  "Mechanical Design Model"
+ ],
+ [
+  55,
+  "Figures/09_Mechanical_Design/enclosure_v2_side.png",
+  "Mechanical Design Model"
+ ],
+ [
+  55,
+  "Figures/09_Mechanical_Design/enclosure_v2_front_open.png",
+  "Mechanical Design Model"
+ ],
+ [
+  55,
+  "Figures/09_Mechanical_Design/enclosure_drawing_sheet_2.png",
+  "Actual Mechanical Drawing"
+ ]
+]

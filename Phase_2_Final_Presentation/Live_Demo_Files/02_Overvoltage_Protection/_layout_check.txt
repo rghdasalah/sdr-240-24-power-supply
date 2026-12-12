@@ -1,0 +1,23 @@
+source: C:\Users\pc\Desktop\SDR-240-24-Project\RunKits\4_S3_LLC_L6599A\C4t_t4_ovp.net
+elements in source: 26; drawn: 26; directives: 25
+wire segments: 111; labels/ground flags: 43
+geometric check: 0 errors, 19 warnings, 0 wire crossings (no dot = not connected)
+warn  XU1.15: exit stub 16 px
+warn  CBOOT.1: exit stub 24 px
+warn  RPFS.2: exit stub 32 px
+warn  RFMN.1: exit stub 40 px
+warn  RSSX.1: exit stub 40 px
+warn  CDLY.1: exit stub 40 px
+warn  RDLY.1: exit stub 40 px
+warn  RFC.2: exit stub 40 px
+warn  DZFC.2: exit stub 40 px
+warn  XS.2: exit stub 32 px
+warn  VB.1: exit stub 40 px
+warn  VSG.1: exit stub 40 px
+warn  RDOK.1: exit stub 32 px
+warn  RKS.1: exit stub 44 px
+warn  VKS.1: exit stub 20 px
+warn  VRTN.1: exit stub 28 px
+warn  COU.1: exit stub 40 px
+warn  ROU.1: exit stub 40 px
+warn  BOU.2: exit stub 40 px
